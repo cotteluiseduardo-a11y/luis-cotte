@@ -2260,7 +2260,17 @@ body:has(#lcOrder[open]){overflow:hidden}
 #performance .lcSuggestion p{margin:5px 0 0;font-size:16px;line-height:1.45;color:#324735}
 .lcSuggestion button{border:0;border-radius:8px;color:#d1f04d;background:#15271d;min-height:44px;padding:10px 18px;font-weight:700;cursor:pointer}
 #performance [tabindex="-1"]:focus:not(section,.goalRow){outline:3px solid #62852b;outline-offset:3px}
-</style><style>#sampleContent .dose{height:auto;align-items:start}#sampleContent .dose span{display:block;line-height:1.5;margin-top:4px}#sampleContent .doseNote{font-size:14px;line-height:1.5;color:inherit;margin:18px 0 0;opacity:.9}</style><style>#performance .lcCenter22{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:#fff2e2;color:#46280f;padding:clamp(18px,3vw,32px);margin-top:16px;border-radius:16px}#performance .lcCenter22>div{flex:1 1 370px}#performance .lcCenter22 b{font:700 clamp(19px,2vw,26px)/1.18 Arial;letter-spacing:-.035em}#performance .lcCenter22 p{margin:8px 0 0;color:#624124;font-size:16px}#performance .lcCenter22 a{white-space:normal;text-align:center}</style></head>
+</style><style>#sampleContent .dose{height:auto;align-items:start}#sampleContent .dose span{display:block;line-height:1.5;margin-top:4px}#sampleContent .doseNote{font-size:14px;line-height:1.5;color:inherit;margin:18px 0 0;opacity:.9}</style><style>#performance .lcCenter22{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:#fff2e2;color:#46280f;padding:clamp(18px,3vw,32px);margin-top:16px;border-radius:16px}#performance .lcCenter22>div{flex:1 1 370px}#performance .lcCenter22 b{font:700 clamp(19px,2vw,26px)/1.18 Arial;letter-spacing:-.035em}#performance .lcCenter22 p{margin:8px 0 0;color:#624124;font-size:16px}#performance .lcCenter22 a{white-space:normal;text-align:center}</style><style>.swsIntroCopy{max-width:78ch;font:400 clamp(16px,1.25vw,19px)/1.55 Arial;margin:0 0 26px;color:#31483a}
+.swsScreen{width:100%;aspect-ratio:16/9;position:relative;background:#14271e;border-radius:10px;overflow:hidden}
+.swsScreen .swsPlay,.swsScreen iframe,.swsPlay img{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;object-fit:cover}
+.swsScreen .swsPlay{display:grid;place-items:center;background:#14271e;cursor:pointer}
+.swsPlay span{position:relative;background:#d1f04d;color:#14271e;width:60px;height:60px;display:grid;place-items:center;border-radius:50%;font-size:22px}
+.swsNav,.swsMetaFilm{display:flex;align-items:center;gap:8px;margin:12px 0;justify-content:space-between}
+.swsMetaFilm{font:600 14px Arial}
+.swsNav button,.swsNav select,#sw .swsNav select{border:1px solid #b8c2bd;color:#14271e;background:white;border-radius:8px;min-height:44px;min-width:0;cursor:pointer;font:600 15px Arial;padding:8px}
+.swsNav button{width:44px;font-size:21px}.swsNav button:hover{background:#d1f04d}.swsNav select{flex:1;width:0}
+.swsFeature{display:grid;grid-template-columns:1fr minmax(0,1.8fr);gap:32px;margin:36px 0;align-items:center}.swsFeature h3{font-size:clamp(27px,3.4vw,54px);line-height:1.04;margin:15px 0}.swsFeature>div,.swsCols>div{min-width:0}
+@media(max-width:760px){.swsFeature{display:block}.swsFeature>div:first-child{margin-bottom:20px}.hero .kicker{letter-spacing:.08em;text-wrap:balance}} </style></head>
   <body>
     <a class="skip" href="#inicio">Saltar al contenido</a>
     <header class="top">
@@ -2287,7 +2297,7 @@ body:has(#lcOrder[open]){overflow:hidden}
         <img class="cover" src="./campo1.jpg" width="1024" height="1536" alt="Luis Cotté alienta al equipo durante el entrenamiento." fetchpriority="high">
         <div class="wrap hero-grid">
           <div class="hero-copy">
-            <span class="kicker">Fuerza · Resistencia · Velocidad</span>
+            <span class="kicker">Fuerza · Resistencia · Potencia · Nutrición</span>
             <h1 id="claim">El rendimiento<br>no se improvisa,<br><em>se construye.</em></h1>
             <p>Soy Luis Cotté, preparador físico. Diseño rutinas personalizadas para que ganes fuerza, mejores tus hábitos y entrenes con el tiempo que tenés.</p>
             <div class="actions">
@@ -2515,8 +2525,8 @@ body:has(#lcOrder[open]){overflow:hidden}
             <p>Nací en Caracas y desde 2021 trabajo en <strong>Ferro Carril Oeste</strong>, en Buenos Aires. Empecé en las divisiones juveniles y hoy soy <strong>preparador físico de la Reserva</strong>.</p>
             <p>También soy director técnico y periodista deportivo. Cubrí el Mundial de Rusia 2018 y tres ediciones de la Copa América en Chile (2015), Brasil (2019) y Estados Unidos (2024).</p>
             <div class="about-performance">
-              <h3>Trabajo con futbolistas de élite</h3>
-              <p>Formo parte del equipo de <strong>Mark Training Club</strong>, un centro de alto rendimiento especializado en fútbol. Acompaño a los jugadores durante los entrenamientos y hago un seguimiento individual de sus rutinas y de su preparación física.</p>
+              <h3>Trabajo con deportistas profesionales</h3>
+              <p>Formo parte del equipo de un <strong>centro de entrenamiento especializado en el alto rendimiento</strong>. Acompaño a deportistas profesionales durante sus entrenamientos y hago un seguimiento individual de su preparación física.</p>
             </div>
             <button class="linkbutton textlink" data-about aria-haspopup="dialog" aria-controls="dialog">Mi trayectoria <span aria-hidden="true">↗</span></button>
           </div>
@@ -3424,14 +3434,10 @@ const featureList=['rendimiento','pesas-o-carrera','carga-de-sesion'].map((id,i)
  return '<button data-read="'+id+'" class="story" lang="es">'+(i?'':art)+'<div><small>'+item.tag+'</small><h3>'+item.title+'</h3>'+(i?'':'<p>'+item.lead+'</p>')+'</div></button>'
 }).join('');
 home.innerHTML=`<div id="quickMeasures"><a class="accessLC" href="./alumno.html">Mi entrenamiento · Iniciar sesión ↗</a><div class="wrap"><a href="#lab">${tr('Mediciones','Tools · ES','Medições · ES')}</a>${['speed','hydration','load','bmr'].map((id,i)=>'<button data-tool="'+id+'">'+toolsHome[i]+'</button>').join('')}</div></div>
-<div class="wrap editorial"><div class="homeBio"><span class="eyebrow">${labels[3]}</span><h2>Luis Cotté</h2><p>${tr('Soy preparador físico, director técnico y periodista deportivo. Trabajo en Ferro Carril Oeste y formo parte del equipo de Mark Training Club.','I’m a strength and conditioning coach, football coach and sports journalist. I work at Ferro Carril Oeste and Mark Training Club.','Sou preparador físico, treinador de futebol e jornalista esportivo. Trabalho no Ferro Carril Oeste e no Mark Training Club.')}</p><a href="#sobre-mi">${tr('Conocé mi trayectoria','My story · ES','Minha trajetória · ES')}</a></div><div class="edTop"><h2>${tr('Lecturas del mes','This month’s reads · ES','Leituras do mês · ES')}</h2><a href="#journal">${tr('Todo el blog','All articles','Ver blog')}</a></div><div class="stories">${featureList}</div>
-<div class="bottomPair"><div class="swsHeading"><h2>Soccer World Stadiums</h2><a href="#explore">${tr('Ver galería','View gallery','Ver galeria')} ↗</a></div><div class="swsCols"><div><div class="wallTop"><h3>${tr('Maracaná desde el aire','Maracanã from above','Maracanã visto do alto')}</h3></div><div id="homeMovie"></div></div><div id="wallPick" aria-live="polite"></div></div></div></div>`;
+<div class="wrap editorial"><div class="homeBio"><span class="eyebrow">${labels[3]}</span><h2>Luis Cotté</h2><p>${tr('Soy preparador físico, director técnico y periodista deportivo. Trabajo en Ferro Carril Oeste y en un centro de entrenamiento especializado en el alto rendimiento.','I’m a strength and conditioning coach, football coach and sports journalist. I work at Ferro Carril Oeste and at a training center specializing in high performance.','Sou preparador físico, treinador de futebol e jornalista esportivo. Trabalho no Ferro Carril Oeste e em um centro de treinamento especializado em alto rendimento.')}</p><a href="#sobre-mi">${tr('Conocé mi trayectoria','My story · ES','Minha trajetória · ES')}</a></div><div class="edTop"><h2>${tr('Lecturas del mes','This month’s reads · ES','Leituras do mês · ES')}</h2><a href="#journal">${tr('Todo el blog','All articles','Ver blog')}</a></div><div class="stories">${featureList}</div>
+<div class="bottomPair"><div class="swsHeading"><h2>Soccer World Stadiums</h2><a href="#explore">${tr('Ver galería','View gallery','Ver galeria')} ↗</a></div><p class="swsIntroCopy">${tr('Soccer World Stadiums es mi hobby artístico. Combino mi pasión por el fútbol con la fotografía aérea. Cuando el dron se eleva, aparecen las tribunas, las calles y el barrio que le da identidad a cada cancha.','Soccer World Stadiums is my creative hobby. It brings together my passion for football and aerial photography. As my drone rises, the stands, streets and neighbourhood that give each ground its identity come into view.','Soccer World Stadiums é meu hobby artístico. Uno minha paixão pelo futebol à fotografia aérea. Quando o drone sobe, aparecem as arquibancadas, as ruas e o bairro que dá identidade a cada estádio.')}</p><div class="swsCols"><div><div class="wallTop"><h3>${tr('Maracaná desde el aire','Maracanã from above','Maracanã visto do alto')}</h3></div><div id="homeMovie"></div></div><div id="wallPick" aria-live="polite"></div></div></div></div>`;
 const movie=home.querySelector('#homeMovie');
-function resetMovie(){
- movie.innerHTML='<button id="showMovie" aria-label="Maracaná · Soccer World Stadiums"><span>▶</span></button>';
- movie.firstChild.onclick=()=>{const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/Y5vBAMdGB3k?autoplay=1&playsinline=1';frame.title='Maracaná · Soccer World Stadiums';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';movie.replaceChildren(frame)}
-}
-resetMovie();
+function resetMovie(){movie.dispatchEvent(new Event('sws-stop'))}
 document.addEventListener('click',e=>{if(e.target.closest('.story'))movie.querySelector('iframe')&&resetMovie()},true);
 
 const routes=[...document.querySelectorAll('main>section')];
@@ -3494,9 +3500,9 @@ const sections=[...q('#allAreas').children]
 for(const [index,label] of [[0,t('Entrenamiento','Training','Treino')],[3,t('Proyectos y novedades','Projects and news','Projetos e novidades')]]){
  const title=document.createElement('small');title.textContent=label;sections[index].before(title)
 }
-q('.hero .kicker').textContent=t('Fuerza · Resistencia · Velocidad','Strength · Endurance · Speed','Força · Resistência · Velocidade')
+q('.hero .kicker').textContent=t('Fuerza · Resistencia · Potencia · Nutrición','Strength · Endurance · Power · Nutrition','Força · Resistência · Potência · Nutrição')
 q('#claim').innerHTML=t('El rendimiento<br>no se improvisa,<br><em>se construye.</em>','Performance<br>isn’t improvised.<br><em>It’s built.</em>','O desempenho<br>não se improvisa,<br><em>se constrói.</em>')
-q('#claim').insertAdjacentHTML('afterend','<div class="mindset">'+t('Con hábitos de entrenamiento, nutrición y mentalidad fuerte.','With training habits, nutrition and a strong mindset.','Com hábitos de treino, nutrição e uma mentalidade forte.')+'</div>')
+q('#claim').insertAdjacentHTML('afterend','<div class="mindset">'+t('Con hábitos de entrenamiento y convencimiento.','With consistent training habits and conviction.','Com hábitos de treino e convicção.')+'</div>')
 q('.hero-copy p').textContent=t('Soy Luis Cotté. Entrená por salud, por disfrute o para competir, con un plan a tu medida en casa, en el gimnasio o en campo.','I’m Luis Cotté. I help you feel better day to day and reach your goals with a plan for home, the gym or the field.','Sou Luis Cotté. Ajudo você a se sentir melhor no dia a dia e alcançar seus objetivos em casa, na academia ou no campo.')
 const closer=document.createElement('section')
 closer.className='closer'
@@ -3706,7 +3712,7 @@ const formats=[t('Escritorio','Desktop','Desktop'),'Mobile'].map((a,i)=>i?t('Cel
 const sizes=['3840 × 2160','1692 × 3008'],down=t('Descargar','Download','Baixar')
 const sw=document.querySelector('#sw'),box=document.createElement('dialog')
 box.id='swbox';document.body.append(box)
-sw.innerHTML=`<div class="intro"><div><span class="eyebrow">@swstadiums · Luis Cotté</span><h2>Soccer World<br><em>Stadiums</em></h2></div><div><p>${t('Me encanta volar el dron sobre los estadios de fútbol. Cuando empiezo a subir, primero veo la cancha, después las tribunas y, de a poco, todo el barrio. Ahí es donde más me impresiona la inmensidad del fútbol.','I love flying my drone over football stadiums. First I see the pitch, then the stands and slowly the whole neighbourhood comes into view. That’s when the sheer scale of football hits me.','Adoro voar com o drone sobre os estádios. Primeiro vejo o gramado, depois as arquibancadas e, aos poucos, o bairro inteiro. É aí que mais me impressiona a imensidão do futebol.')}</p><p>${t('También me gusta volar sobre los predios de entrenamiento. Como preparador físico, paso muchas horas a ras del césped. Ver esas mismas canchas desde arriba me da otra perspectiva. Soccer World Stadiums es mi hobby y mi manera de compartir lo que significa el fútbol en el mundo y, sobre todo, acá en Argentina.','I also fly over training grounds. As a fitness coach, I spend hours at pitch level. Seeing those fields from above gives me a fresh perspective. Soccer World Stadiums is my hobby and my way of sharing what football means around the world, especially here in Argentina.','Também gosto de sobrevoar centros de treinamento. Como preparador físico, passo horas à beira do campo. Ver esses gramados do alto muda minha perspectiva. Soccer World Stadiums é meu hobby e minha maneira de compartilhar o que o futebol representa no mundo, principalmente aqui na Argentina.')}</p></div></div>
+sw.innerHTML=`<div class="intro"><div><span class="eyebrow">@swstadiums · Luis Cotté</span><h2>Soccer World<br><em>Stadiums</em></h2></div><div><p>${t('Soccer World Stadiums es mi hobby artístico. Combino mi pasión por el fútbol con la fotografía aérea. Cuando el dron se eleva, aparecen las tribunas, las calles y el barrio que le da identidad a cada cancha.','Soccer World Stadiums is my creative hobby. It brings together my passion for football and aerial photography. As my drone rises, the stands, streets and neighbourhood that give each ground its identity come into view.','Soccer World Stadiums é meu hobby artístico. Uno minha paixão pelo futebol à fotografia aérea. Quando o drone sobe, aparecem as arquibancadas, as ruas e o bairro que dá identidade a cada estádio.')}</p></div></div>
 <div class="bar"><div><h3>${t('Fondos de pantalla','Wallpapers','Papéis de parede')}</h3><p>${t('Tocá una foto para ampliarla o elegí el formato para descargarla.','Tap a photo to preview it or choose a format to download.','Toque na foto para ampliar ou escolha o formato para baixar.')}</p></div><select aria-label="${t('Filtrar por lugar','Filter by place','Filtrar por lugar')}"><option value="-1">${t('Todos los lugares','All locations','Todos os lugares')} (${ids.filter(id=>id!==null).length})</option>${places.map((p,i)=>'<option value="'+i+'">'+p+' ('+ids.filter(x=>x===i).length+')</option>').join('')}</select></div><div class="photos"></div>`
 const grid=sw.querySelector('.photos'),sel=sw.querySelector('select'),url=(n,m)=>'sws/'+n+(m?'m':'d'),title=n=>places[ids[n-1]],num=n=>String(n).padStart(2,'0')
 const link=(n,m)=>`data-wall="${n}${m?"m":"d"}" href="${url(n,m)}.jpg" download="SWS-${num(n)}-${title(n).replaceAll(' ','-')}-${m?'9x16':'4K'}.jpg"`
@@ -3925,12 +3931,12 @@ const goalNames=['Salud y bienestar','Fuerza e hipertrofia','Rendimiento deporti
 
 const objectives=t(goalNames,'Health and wellness|Strength and hypertrophy|Sports performance|Football conditioning|Running|Preseason|Youth sports · Ages 11–14'.split('|'),'Saúde e bem-estar|Força e hipertrofia|Desempenho esportivo|Preparação para futebol|Corrida|Pré-temporada|Esporte infantojuvenil · 11 a 14 anos'.split('|'))
 const isPlan=id=>/^(virtual|rutina)[01]$/.test(id)
-const needs=id=>isPlan(id)||['programa1','programa7'].includes(id)
+let signedIn=false;const needs=id=>signedIn&&(isPlan(id)||['programa1','programa7'].includes(id))
 const levels=[t('Inicial','Beginner','Iniciante'),t('Intermedio','Intermediate','Intermediário'),t('Avanzado','Advanced','Avançado'),t('Alto rendimiento','High performance','Alto rendimento')]
 const sports=t('Fútbol|Básquet|Vóley|Hockey|Rugby|Tenis|Pádel|Atletismo|Natación|Handball','Football|Basketball|Volleyball|Hockey|Rugby|Tennis|Padel|Athletics|Swimming|Handball','Futebol|Basquete|Vôlei|Hóquei|Rugby|Tênis|Padel|Atletismo|Natação|Handebol').split('|')
 const answers=new Map()
 const validSport=s=>typeof s==='string'&&/^[\p{L}][\p{L}\p{M} 0-9.-]{1,49}$/u.test(s)
-try{for(const [id,a] of JSON.parse(sessionStorage.getItem('lc-sports')||'[]'))if(needs(id)&&validProfile(id,a))answers.set(id,a)}catch{}
+try{sessionStorage.removeItem('lc-sports')}catch{}
 const survey=document.createElement('dialog')
 survey.id='lcSurvey';survey.setAttribute('aria-labelledby','lcSurveyTitle');document.body.append(survey)
 function askSport(id){
@@ -3987,7 +3993,7 @@ const total=()=>[...cart.values()].reduce((sum,k)=>sum+orders[k].total,0)
 function refresh(){
  revision++
  for(const id of answers.keys())if(cart.get(group(id))!==id)answers.delete(id)
- try{sessionStorage.setItem("lc-sports",JSON.stringify([...answers]))}catch{}
+
  view.textContent=t('Ver mi selección','Review selection','Ver seleção')+' ('+cart.size+') · '+ars(total())
  view.hidden=!cart.size
  try{sessionStorage.setItem('lc-cart-v279',JSON.stringify([...cart.values()]))}catch{}
@@ -4019,7 +4025,7 @@ function display(replaced=false){
  <p class="lcInfo" role="status">${t('Verificando el total…','Checking total…','Verificando o total…')}</p>`
  for(const btn of dlg.querySelectorAll('[data-edit]')){
  const id=btn.dataset.edit,a=answers.get(id)
- btn.previousElementSibling.textContent=[objectives[a.goal],a.sport,levels[a.level]].filter(Boolean).join(' · ')
+ if(!a){btn.onclick=()=>askSport(id);continue}btn.previousElementSibling.textContent=[objectives[a.goal],a.sport,levels[a.level]].filter(Boolean).join(' · ')
  btn.onclick=()=>askSport(id)
  }
  const close=()=>dlg.close()
@@ -4027,8 +4033,17 @@ function display(replaced=false){
  dlg.querySelectorAll('[data-remove]').forEach(btn=>btn.onclick=()=>{cart.delete(group(btn.dataset.remove));refresh();if(cart.size)display();else close()})
  if(!dlg.open)dlg.showModal()
  const info=dlg.querySelector('.lcInfo'),action=dlg.querySelector('.lcMP'),pay=dlg.querySelector('.lcPay')
+ const accountLink=document.createElement('a')
+ accountLink.href='./alumno.html';accountLink.className='lcMP';accountLink.textContent=t('Ingresar o registrarme','Sign in or register','Entrar ou criar conta')+' →'
+ accountLink.onclick=()=>{sessionStorage.setItem('lc-pending',JSON.stringify([...cart.values()].map(k=>orders[k].title)))}
+ pay.after(accountLink)
  const offline=()=>{info.textContent=t('Vista previa. El cobro todavía no está habilitado.','Preview only. Payments are not enabled.','Prévia. O pagamento ainda não está disponível.')}
  getPrice('quote',version).then(data=>{
+ if(!data.account){action.hidden=true;pay.hidden=true;info.textContent=t('Demo sin cobros. Usá los datos ficticios para explorar el panel.','Demo only. Use example data to explore your dashboard.','Demonstração sem cobranças. Use os dados fictícios.');return}
+ accountLink.textContent=t('Ir a mi panel','My dashboard','Meu painel')+' →'
+ signedIn=true
+ const missing=[...cart.values()].find(id=>needs(id)&&!answers.has(id))
+ if(missing){action.disabled=false;action.textContent=t('Completar cuestionario','Complete questionnaire','Responder questionário');action.onclick=()=>{close();askSport(missing)};info.textContent=orders[missing].title;return}
  if(!data.enabled)return offline()
  action.disabled=false
  info.textContent=t('Pago único por el total seleccionado. Coordiná la disponibilidad con Luis antes de pagar.','One payment for your selection. Check availability with Luis first.','Pagamento único. Confirme a disponibilidade com Luis antes de pagar.')
@@ -4042,7 +4057,7 @@ function display(replaced=false){
  }
  }).catch(offline)
 }
-view.onclick=()=>display()
+view.onclick=()=>display();if(location.hash==='#performance'&&cart.size&&sessionStorage.getItem('lc-resume')){sessionStorage.removeItem('lc-resume');display()}
 box.addEventListener('click',e=>{
  const btn=e.target.closest('[data-buy]');if(!btn)return
  const id=btn.dataset.buy;if(needs(id))return askSport(id)
@@ -4081,6 +4096,62 @@ document.addEventListener('submit',e=>{
  out.textContent='Mejor: '+fmt(best)+' s · Media: '+fmt(avg)+' s · Total: '+fmt(sum)+' s · Descenso: '+fmt((avg/best-1)*100)+' %. Compará el promedio y el mejor tiempo con otra sesión del mismo protocolo.'
  }
 })
+})()
+</script><script>(()=>{
+const films=[
+['Y5vBAMdGB3k','Maracaná','Rio de Janeiro','2:20'],
+['p6MLqhGKNc0','Independiente y Racing','Avellaneda','0:46'],
+['hh15A5OnhRc','NRG Stadium','Houston','1:20'],
+['8WjrfcgJUfQ','Cidade do Galo','Atlético Mineiro','0:56'],
+['iK5JNlo0iKU','Eduardo Gallardón','Lomas de Zamora','1:30'],
+['3hG9jJHoqvo','Arena Fonte Nova','Salvador de Bahía','1:24'],
+['EMcFzGj295w','Excursionistas','Bajo Belgrano','1:06'],
+['DgD_fzdctcA','Estadio Bicentenario','San Juan','0:58'],
+['h9Kv0s-E1aE','Q2 Stadium','Austin','1:49'],
+['RxpYRrkulVw','Independiente','Villa Domínico','1:52'],
+['Eww5YB6lYeM','Fenerbahçe','İstanbul','1:40'],
+['rW1XvGr5KDU','Beşiktaş','İstanbul','1:25'],
+['5A_9X7NLw_w','Santos FC','Santos','2:25'],
+['s6r42w-7_iw','Defensores del Chaco','Asunción','2:05'],
+['U9k0khuyKxg','Mercedes-Benz Stadium','Atlanta','2:11'],
+['Sk5hAobdg5c','Ferro Carril Oeste','Pontevedra','2:41'],
+['J-qOMT9SMX4','Levi’s Stadium','Santa Clara','2:42'],
+['6HI9Hj06U40','Aldosivi','Mar del Plata','2:33'],
+['_Yrv-M2nZTY','Newell’s Old Boys','Rosario','2:39']]
+const tr=(es,en,pt)=>({en,pt})[document.documentElement.lang.slice(0,2)]||es
+let first=Math.floor(Math.random()*films.length)
+try{let last=Number(sessionStorage.getItem('sws-last-film')??-1);if(first===last)first=(first+1)%films.length;sessionStorage.setItem('sws-last-film',first)}catch{}
+function player(mount,heading){
+ let i=first
+ mount.classList.add('swsScreen')
+ const nav=document.createElement('div')
+ nav.className='swsNav'
+ nav.innerHTML='<button type="button" aria-label="'+tr('Anterior','Previous','Anterior')+'">←</button><select aria-label="'+tr('Elegí un video','Choose a video','Escolha um vídeo')+'">'+films.map(([,title,city],n)=>'<option value="'+n+'">'+String(n+1).padStart(2,'0')+' · '+title+' — '+city+'</option>').join('')+'</select><button type="button" aria-label="'+tr('Siguiente','Next','Próximo')+'">→</button>'
+ const meta=document.createElement('div');meta.className='swsMetaFilm'
+ mount.after(nav,meta)
+ const select=nav.querySelector('select')
+ function draw(){
+ const [id,title,city,time]=films[i]
+ select.value=String(i)
+ heading.textContent=title
+ meta.innerHTML='<span>'+city+' · '+time+'</span><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v='+id+'">YouTube ↗</a>'
+ const play=document.createElement('button')
+ play.className='swsPlay';play.type='button';play.setAttribute('aria-label',tr('Reproducir','Play','Reproduzir')+' · '+title)
+ play.innerHTML='<img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg"><span>▶</span>'
+ play.onclick=()=>{const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1';frame.title=title+' · Soccer World Stadiums';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';mount.replaceChildren(frame)}
+ mount.replaceChildren(play)
+ }
+ nav.firstChild.onclick=()=>{i=(i+films.length-1)%films.length;draw()}
+ nav.lastChild.onclick=()=>{i=(i+1)%films.length;draw()}
+ select.onchange=()=>{i=+select.value;draw()}
+ window.addEventListener('hashchange',()=>{if(mount.querySelector('iframe'))draw()})
+ mount.addEventListener('sws-stop',draw);draw()
+}
+player(document.querySelector('#homeMovie'),document.querySelector('.swsCols .wallTop h3'))
+const film=document.createElement('div');film.className='swsFeature'
+film.innerHTML='<div><small>SOCCER WORLD STADIUMS &nbsp; / &nbsp; '+films.length+' '+tr('VIDEOS','VIDEOS','VÍDEOS')+'</small><h3></h3><a href="https://www.youtube.com/@swstadiums/videos" target="_blank" rel="noopener noreferrer">'+tr('Ver el canal','View channel','Ver canal')+' ↗</a></div><div><div class="swsScreen"></div></div>'
+document.querySelector('#sw .bar').before(film)
+player(film.querySelector('.swsScreen'),film.querySelector('h3'))
 })()
 </script></body>
 </html>

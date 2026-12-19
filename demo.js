@@ -54,7 +54,13 @@ async function panel(u,admin){
  html='<h2>Suscripción</h2><p>'+(sub?esc(sub.name)+' · '+(sub.status==='Activo'&&sub.until<nowDay()?'Vencido':sub.status)+' · hasta '+sub.until:'Sin plan registrado')+'</p>'
  html+='<h2>Lecturas sugeridas</h2>'+ids.map(id=>'<a class="go" href="./#leer-'+id+'">'+esc(titles[id])+' ↗</a>').join('')
  }
- box.innerHTML='<nav>'+tabsHTML+'</nav><section>'+html+'</section>'
+ let pending=[]
+ if(!admin)try{const saved=JSON.parse(sessionStorage.getItem('lc-pending'));if(Array.isArray(saved))pending=saved.filter(x=>typeof x==='string').slice(0,22)}catch{}
+ const badge='<article><b>'+(sub?esc(sub.name)+' · '+(sub.status==='Activo'&&sub.until<nowDay()?'Vencido':esc(sub.status))+' · '+sub.until:'Sin suscripción activa')+'</b>'+
+ (pending.length?'<p>Selección sin confirmar · '+pending.map(esc).join(' · ')+'</p><a data-resume href="./#performance">Volver a mi selección →</a>':'')+'</article>'
+ if(tab==='Cuenta')html+=kind('purchase').map(x=>'<article>'+esc(x.items.join(' · '))+' · ARS '+x.total.toLocaleString('es-AR')+' · '+esc(x.status)+'</article>').join('')
+ box.innerHTML=badge+'<nav>'+tabsHTML+'</nav><section>'+html+'</section>'
+ const resume=box.querySelector('[data-resume]');if(resume)resume.onclick=()=>sessionStorage.setItem('lc-resume','1')
  const term=box.querySelector('#term')
  if(term){const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
  term.oninput=()=>{box.querySelector('#exercise').innerHTML=items.filter(x=>norm(x.id+' '+x.n).includes(norm(term.value))).map(x=>'<option value="'+x.id+'">'+x.id+' · '+esc(x.n)+'</option>').join('')};term.oninput()}
