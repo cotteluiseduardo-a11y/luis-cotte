@@ -3901,7 +3901,8 @@ show(current)
 
 </script><script>(()=>{
 const lang=document.querySelector('#language')?.value,t=(a,b,c)=>lang==='en'?b:lang==='pt-BR'?c:a
-const places=['Independiente','Maracaná','Barracas Central','Belgrano','Racing','River Camp','Único de La Plata']
+// Estadio o predio en cada nombre, pedido de Luis (Botia 20/12/2026). Mismo orden: los índices de ids no cambian.
+const places=[t('Estadio de Independiente','Independiente Stadium','Estádio do Independiente'),t('Estadio Maracaná','Maracanã Stadium','Estádio do Maracanã'),t('Predio de Barracas Central','Barracas Central training ground','Centro de treinamento do Barracas Central'),t('Predio de Belgrano','Belgrano training ground','Centro de treinamento do Belgrano'),t('Estadio de Racing','Racing Stadium','Estádio do Racing'),t('Predio de River Plate (River Camp)','River Plate training ground (River Camp)','Centro de treinamento do River Plate (River Camp)'),t('Estadio Único de La Plata','La Plata Stadium','Estádio Único de La Plata')]
 const ids=[0,0,0,0,1,1,1,1,null,2,3,3,null,null,null,null,4,5,5,5,4,6,6,6,6]
 const formats=[t('Escritorio','Desktop','Desktop'),'Mobile'].map((a,i)=>i?t('Celular','Mobile','Celular'):a)
 const sizes=['3840 × 2160','1692 × 3008'],down=t('Descargar','Download','Baixar')
@@ -4473,26 +4474,66 @@ document.addEventListener('submit',e=>{
 })
 })()
 </script><script>(()=>{
+// Videos de Soccer World Stadiums · fuente: lista "Todos los estadios y predios desde el DRONE"
+// https://www.youtube.com/playlist?list=PLfa2VwtU_vWiiFmQ6i1XrzIdDlVr4zAsn (54 visibles al 20/12/2026).
+// Quinto dato: 'e' estadio, 'p' predio o centro de entrenamiento (lista "Predios y centros de entrenamiento").
+// Maracaná va primero porque el enlace "▶ Ver video" abre el índice 0.
 const films=[
-['Y5vBAMdGB3k','Maracaná','Rio de Janeiro','2:20'],
-['p6MLqhGKNc0','Independiente y Racing','Avellaneda','0:46'],
-['hh15A5OnhRc','NRG Stadium','Houston','1:20'],
-['8WjrfcgJUfQ','Cidade do Galo','Atlético Mineiro','0:56'],
-['iK5JNlo0iKU','Eduardo Gallardón','Lomas de Zamora','1:30'],
-['3hG9jJHoqvo','Arena Fonte Nova','Salvador de Bahía','1:24'],
-['EMcFzGj295w','Excursionistas','Bajo Belgrano','1:06'],
-['DgD_fzdctcA','Estadio Bicentenario','San Juan','0:58'],
-['h9Kv0s-E1aE','Q2 Stadium','Austin','1:49'],
-['RxpYRrkulVw','Independiente','Villa Domínico','1:52'],
-['Eww5YB6lYeM','Fenerbahçe','İstanbul','1:40'],
-['rW1XvGr5KDU','Beşiktaş','İstanbul','1:25'],
-['5A_9X7NLw_w','Santos FC','Santos','2:25'],
-['s6r42w-7_iw','Defensores del Chaco','Asunción','2:05'],
-['U9k0khuyKxg','Mercedes-Benz Stadium','Atlanta','2:11'],
-['Sk5hAobdg5c','Ferro Carril Oeste','Pontevedra','2:41'],
-['J-qOMT9SMX4','Levi’s Stadium','Santa Clara','2:42'],
-['6HI9Hj06U40','Aldosivi','Mar del Plata','2:33'],
-['_Yrv-M2nZTY','Newell’s Old Boys','Rosario','2:39']]
+['Y5vBAMdGB3k','Maracaná','Río de Janeiro, Brasil','2:20','e'],
+['U9k0khuyKxg','Mercedes-Benz Stadium','Atlanta, Estados Unidos','2:11','e'],
+['X-BGO-IEa2k','La Bombonera','Boca Juniors, Buenos Aires','1:35','e'],
+['Eww5YB6lYeM','Şükrü Saracoğlu','Fenerbahçe, Estambul','1:40','e'],
+['3hG9jJHoqvo','Arena Fonte Nova','Salvador de Bahía, Brasil','1:24','e'],
+['h9Kv0s-E1aE','Q2 Stadium','Austin FC, Estados Unidos','1:49','e'],
+['vrs3sdm_XVA','León Kolbowski','Atlanta, Villa Crespo','1:24','e'],
+['3_0m9IRWsOM','Hardtwaldstadion','SV Sandhausen, Alemania','1:35','e'],
+['S1BBAXRS8GY','Estadio Centenario','Montevideo, Uruguay','3:35','e'],
+['J-qOMT9SMX4','Levi’s Stadium','Santa Clara, Estados Unidos','2:42','e'],
+['mk0SFqWtBRo','El Cilindro','Racing Club, Avellaneda','1:45','e'],
+['9wlg-n_ISdU','Bremer Brücke','VfL Osnabrück, Alemania','1:19','e'],
+['Sk5hAobdg5c','Ferro Carril Oeste','Pontevedra, Buenos Aires','2:41','p'],
+['sha9_3_f25U','Ciudad de Vicente López','Platense, Buenos Aires','1:18','e'],
+['EMcFzGj295w','Excursionistas','Bajo Belgrano, Buenos Aires','1:06','e'],
+['bppkXMgZ9rY','Mercedes-Benz Arena','Berlín, Alemania','1:34','e'],
+['hh15A5OnhRc','NRG Stadium','Houston, Estados Unidos','1:20','e'],
+['rW1XvGr5KDU','Tüpraş Stadyumu','Beşiktaş, Estambul','1:25','e'],
+['mvqO7UxqXN4','La Bombonera · otro vuelo','Boca Juniors, Buenos Aires','0:59','e'],
+['DgD_fzdctcA','Estadio Bicentenario','San Juan, Argentina','0:58','e'],
+['hLw-OHtg0IM','Estadio Olímpico de Berlín','Hertha BSC, Alemania','1:58','e'],
+['s6r42w-7_iw','Defensores del Chaco','Asunción, Paraguay','2:05','e'],
+['O5cE3fojzzg','José Dellagiovanna','Tigre, Victoria','1:27','e'],
+['q0cFOEm8pww','Estadio Único Diego Armando Maradona','La Plata, Argentina','2:03','e'],
+['iK5JNlo0iKU','Eduardo Gallardón','Los Andes, Lomas de Zamora','1:30','e'],
+['KQQhtzhFmQg','São Januário','Vasco da Gama, Río de Janeiro','1:23','e'],
+['8WjrfcgJUfQ','Cidade do Galo','Atlético Mineiro, Brasil','0:56','p'],
+['Qq4FJ_64snI','Morumbí','São Paulo FC, Brasil','2:08','e'],
+['HRNmzpjtoIU','José Amalfitani','Vélez Sarsfield, Liniers','1:36','e'],
+['6HI9Hj06U40','Aldosivi','Mar del Plata, Argentina','2:33','p'],
+['PTBaEt4ZfUI','De Kuip','Feyenoord, Róterdam','1:41','e'],
+['d1wAKyoUPKA','Estadio UNO','Estudiantes de La Plata','1:06','e'],
+['_ylQWSroQ64','Son Moix','RCD Mallorca, España','1:44','e'],
+['SuXzUX0WR6I','Libertadores de América','Independiente, Avellaneda','1:48','e'],
+['nz8TCFQ4Brs','Estadio Monumental','River Plate, Buenos Aires','2:02','e'],
+['p6MLqhGKNc0','Independiente y Racing','Los estadios vecinos de Avellaneda','0:46','e'],
+['6mDn7_cg_mk','Johan Cruyff Arena','Ajax, Ámsterdam','2:13','e'],
+['mhwiZGIXGpM','Jan Breydel','Brujas, Bélgica','1:50','e'],
+['kCTRHJs17WE','Estadio de Beşiktaş · otro vuelo','Estambul, Turquía','2:47','e'],
+['cBEaWoV4TFE','Allianz Parque','Palmeiras, São Paulo','1:57','e'],
+['1sn1Y4sH-cw','Ciudad de Lanús','Lanús, Buenos Aires','1:03','e'],
+['solxW6YDeW0','Florencio Sola','Banfield, Buenos Aires','1:50','e'],
+['RxpYRrkulVw','Independiente','Villa Domínico, Avellaneda','1:52','p'],
+['I8e_IpsQs1o','Libertadores de América · otro vuelo','Independiente, Avellaneda','0:53','e'],
+['e74C1h8ZOoo','Nuevo Gasómetro','San Lorenzo, Bajo Flores','1:56','e'],
+['asNtV7SEa9k','Ferro Carril Oeste','Caballito, Buenos Aires','1:37','e'],
+['_Yrv-M2nZTY','Newell’s Old Boys','Rosario, Argentina','2:39','e'],
+['FZzozRC_tPE','Metropolitano','Atlético de Madrid, España','1:44','e'],
+['6W5E96R9DrQ','Estadio 15 de Abril','Unión de Santa Fe','1:03','e'],
+['fAAoa5Z17QQ','SchücoArena','Arminia Bielefeld, Alemania','1:22','e'],
+['TzHvjueHJOY','Estadio Diego Armando Maradona','Argentinos Juniors, La Paternal','1:11','e'],
+['TySsQdhwwaQ','Brigadier López','Colón de Santa Fe','1:06','e'],
+['cpRmOU5l8Fc','Gimnasia y Esgrima La Plata','La Plata, Argentina','1:16','e'],
+['_oczx92OqhE','Tomás Adolfo Ducó','Huracán, Parque Patricios','1:32','e']]
+const kindName=k=>k==='p'?tr('Predio de entrenamiento','Training ground','Centro de treinamento'):tr('Estadio','Stadium','Estádio')
 const tr=(es,en,pt)=>({en,pt})[document.documentElement.lang.slice(0,2)]||es
 let first=Math.floor(Math.random()*films.length)
 try{let last=Number(sessionStorage.getItem('sws-last-film')??-1);if(first===last)first=(first+1)%films.length;sessionStorage.setItem('sws-last-film',first)}catch{}
@@ -4501,7 +4542,7 @@ function player(mount,heading){
  mount.classList.add('swsScreen')
  const nav=document.createElement('div')
  nav.className='swsNav'
- nav.innerHTML='<button type="button" aria-label="'+tr('Anterior','Previous','Anterior')+'">←</button><select aria-label="'+tr('Elegí un video','Choose a video','Escolha um vídeo')+'">'+films.map(([,title,city],n)=>'<option value="'+n+'">'+String(n+1).padStart(2,'0')+' · '+title+' — '+city+'</option>').join('')+'</select><button type="button" aria-label="'+tr('Siguiente','Next','Próximo')+'">→</button>'
+ nav.innerHTML='<button type="button" aria-label="'+tr('Anterior','Previous','Anterior')+'">←</button><select aria-label="'+tr('Elegí un video','Choose a video','Escolha um vídeo')+'">'+films.map(([,title,city,,kind],n)=>'<option value="'+n+'">'+String(n+1).padStart(2,'0')+' · '+kindName(kind)+' · '+title+' — '+city+'</option>').join('')+'</select><button type="button" aria-label="'+tr('Siguiente','Next','Próximo')+'">→</button>'
  const meta=document.createElement('div');meta.className='swsMetaFilm'
  mount.after(nav,meta)
  const select=nav.querySelector('select')
@@ -4509,7 +4550,7 @@ function player(mount,heading){
  const [id,title,city,time]=films[i]
  select.value=String(i)
  heading.textContent=title
- meta.innerHTML='<span>'+city+' · '+time+'</span><span>'+(i+1)+' / '+films.length+'</span>'
+ meta.innerHTML='<span>'+kindName(films[i][4])+' · '+city+' · '+time+'</span><span>'+(i+1)+' / '+films.length+'</span>'
  const play=document.createElement('button')
  play.className='swsPlay';play.type='button';play.setAttribute('aria-label',tr('Reproducir','Play','Reproduzir')+' · '+title)
  play.innerHTML='<img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg"><span>▶</span>'
