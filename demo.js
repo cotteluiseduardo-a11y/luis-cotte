@@ -129,7 +129,7 @@ function login(mode=code?(reset?'reset':'activar'):'login'){
 
 function demoStart(mode){
  if(mode==='reset'){login();msg.textContent='Simulación completada. Podés volver a ingresar.';return}
- exit.hidden=false;exit.textContent='Cerrar sesión';exit.onclick=()=>location.reload()
+ exit.hidden=false;exit.textContent='Cerrar sesión';exit.onclick=()=>{for(const k of ['lc-pending','lc-cart-v279','lc-resume','lc-sports'])try{sessionStorage.removeItem(k)}catch{};location.reload()}
  if(mode==='registro'){records.length=0;profile.plan='Tu entrenador todavía no asignó una rutina.';profile.interests=''}
  root.innerHTML='<h1>Hola, Usuario</h1><p>Vista de alumno · Datos ficticios. Los mensajes no se envían y los cambios son temporales.</p><div id="space"></div>'
 root.onsubmit=e=>{e.preventDefault();const f=e.target,x=Object.fromEntries(new FormData(f));for(const k of ['sets','reps','kg','task'])if(k in x)x[k]=Number(x[k]);action(f.dataset.action||f.id,x)}
