@@ -4180,7 +4180,7 @@ const programs=[
 ["Fuerza, potencia y técnica de carrera para corredores","Strength, power and running technique for runners","Força, potência e técnica de corrida para corredores","Combiná trabajo de fuerza a una pierna, saltos y ejercicios de técnica de carrera con tus días de rodaje.","Combine single-leg strength work, jumps and running drills with your regular runs.","Combine exercícios de força unilateral, saltos e educativos de corrida com seus treinos de rodagem."],
 ['Entrenamiento con material limitado','Minimal equipment','Treino com pouco material','Entrená con tu peso corporal y pocos elementos.','Train with your body weight and a few basic items.','Treine com o peso corporal e poucos acessórios.'],
 ['Deporte infantojuvenil · 11 a 14 años','Youth sports · Ages 11–14','Esporte infantojuvenil · 11 a 14 anos','Juegos y ejercicios de coordinación, equilibrio y agilidad para practicar con supervisión adulta.','Coordination, balance and agility games and exercises with adult supervision.','Jogos e exercícios de coordenação, equilíbrio e agilidade com supervisão adulta.']]
-catalog.innerHTML=`<span class="eyebrow">${t('Próximamente · Vista previa','Coming soon · Preview','Em breve · Prévia')}</span><h3>${t('Programas de entrenamiento','Training programs','Programas de treino')}</h3><p>${t('Cada programa está pensado para 21 o 30 días, según el objetivo, con 3 sesiones por semana y una progresión a lo largo de ese período. Al terminar, tenemos que evaluar los avances, modificar ejercicios y ajustar las cargas.','Each program lasts 21 or 30 days depending on the goal, with three sessions per week and progressive training. At the end, assess progress, change exercises and adjust loads.','Cada programa dura 21 ou 30 dias conforme o objetivo, com 3 sessões semanais e progressão ao longo do período. Ao final, precisamos avaliar o progresso, modificar exercícios e ajustar as cargas.')}</p><p>${t('Recibís un PDF con la entrada en calor, los ejercicios, las series, las repeticiones y las pausas, más una planilla para registrar cargas. Son programas prediseñados, sin clases en vivo ni seguimiento individual.','The PDF includes warm-ups, exercises, sets, reps, rest periods and a training log. These are ready-made programs without live classes or individual coaching.','O PDF inclui aquecimento, exercícios, séries, repetições, pausas e uma planilha de cargas. Os programas são predefinidos, sem aulas ao vivo ou acompanhamento individual.')}</p><div class="lcPrograms">${programs.map((p,i)=>{
+catalog.innerHTML=`<span class="eyebrow">${t('Próximamente · Vista previa','Coming soon · Preview','Em breve · Prévia')}</span><h3>${t('Programas de entrenamiento','Training programs','Programas de treino')}</h3><p>${t('Cada programa está pensado para 21 o 30 días, según el objetivo, con 4 sesiones por semana y una progresión a lo largo de ese período. Al terminar, tenemos que evaluar los avances, modificar ejercicios y ajustar las cargas.','Each program lasts 21 or 30 days depending on the goal, with four sessions per week and progressive training. At the end, assess progress, change exercises and adjust loads.','Cada programa dura 21 ou 30 dias conforme o objetivo, com 4 sessões semanais e progressão ao longo do período. Ao final, precisamos avaliar o progresso, modificar exercícios e ajustar as cargas.')}</p><p>${t('Recibís un PDF con la entrada en calor, los ejercicios, las series, las repeticiones y las pausas, más una planilla para registrar cargas. Son programas prediseñados, sin clases en vivo ni seguimiento individual.','The PDF includes warm-ups, exercises, sets, reps, rest periods and a training log. These are ready-made programs without live classes or individual coaching.','O PDF inclui aquecimento, exercícios, séries, repetições, pausas e uma planilha de cargas. Os programas são predefinidos, sem aulas ao vivo ou acompanhamento individual.')}</p><div class="lcPrograms">${programs.map((p,i)=>{
  const name=t(...p),desc=t(...p.slice(3))
  return `<article><small>0${i+1}</small><h4>${name}</h4><p>${desc}</p><b>${ars(35000)} · ${once}</b>${buy('programa'+[1,2,3,4,6,7][i],name,35000,desc,(i===0||i===5)?t('Elegir deporte y nivel','Choose sport and level','Escolher esporte e nível'):t('Agregar al carrito','Add to cart','Adicionar'))}</article>`}).join('')}</div>`
 
@@ -4434,7 +4434,7 @@ body:has(#lcQuiz[open]){overflow:hidden}
 const top=document.createElement('section');top.id='lc-top';top.tabIndex=-1
 const cards=[
  {tag:t('Por tu cuenta','On your own','Por conta própria'),title:t('Programa de entrenamiento','Training program','Programa de treino'),price:per('programa3'),unit:t('pago único','one payment','pagamento único'),
-  text:t('Un PDF de 21 o 30 días, con 3 sesiones por semana, progresión y planilla de cargas. Elegís el programa según tu objetivo.','A 21 or 30-day PDF with three sessions a week, progression and a load log. Pick the one for your goal.','Um PDF de 21 ou 30 dias, com 3 sessões por semana, progressão e planilha de cargas. Escolha conforme seu objetivo.'),
+  text:t('Un PDF de 21 o 30 días, con 4 sesiones por semana, progresión y planilla de cargas. Elegís el programa según tu objetivo.','A 21 or 30-day PDF with four sessions a week, progression and a load log. Pick the one for your goal.','Um PDF de 21 ou 30 dias, com 4 sessões por semana, progressão e planilha de cargas. Escolha conforme seu objetivo.'),
   cta:`<button type="button" class="lcBuy" data-go="lc-programs">${t('Elegir programa','Choose a program','Escolher programa')} <span>↓</span></button>`},
  {tag:t('A tu medida','Tailored to you','Sob medida'),title:t('Rutina personalizada','Custom routine','Treino personalizado'),price:per('rutina0'),unit:t('4 semanas','4 weeks','4 semanas'),
   text:t('Una rutina de 4 semanas según tu objetivo, nivel y material, con una charla a los 12 días. También hay un paquete de 3 meses.','A four-week routine for your goal, level and equipment, with a check-in after 12 days. Also available as a 3-month pack.','Uma rotina de 4 semanas para seu objetivo, nível e equipamento, com uma conversa após 12 dias. Também há pacote de 3 meses.'),
@@ -4471,7 +4471,7 @@ const qa=[
  [t('¿Necesito ir al gimnasio?','Do I need a gym?','Preciso de academia?'),t('No. Adapto el plan a lo que tengas: gimnasio, casa con poco material o campo. También hay un programa para entrenar con material limitado.','No. I adapt the plan to what you have: a gym, a home setup with little equipment or a field. There is also a minimal-equipment program.','Não. Adapto o plano ao que você tem: academia, casa com pouco material ou campo. Também há um programa com pouco material.')],
  [t('¿Cómo recibo mi plan?','How do I get my plan?','Como recebo meu plano?'),t('El seguimiento y la rutina llegan a tu panel «Mi entrenamiento», con el video de cada ejercicio, las series, las repeticiones y un registro de lo que hacés. Los programas llegan en un PDF con entrada en calor, ejercicios, pausas y planilla de cargas.','Coaching and routines arrive in your “My training” dashboard, with a video of each exercise, sets, reps and a log. Programs come as a PDF with warm-up, exercises, rest periods and a load sheet.','Acompanhamento e treino chegam ao seu painel «Meu treino», com vídeo de cada exercício, séries, repetições e registro. Os programas chegam em PDF com aquecimento, exercícios, pausas e planilha de cargas.')],
  [t('¿Cuándo empiezo?','When do I start?','Quando começo?'),t('Después de elegir tu plan completás la encuesta. La reviso y te envío tu primera sesión dentro de las 24 h hábiles.','After choosing your plan you complete the questionnaire. I review it and send your first session within 1 business day.','Depois de escolher o plano você responde o questionário. Eu reviso e envio sua primeira sessão em até 1 dia útil.')],
- [t('¿Se renueva solo? ¿Puedo cancelar?','Does it renew automatically? Can I cancel?','Renova automaticamente? Posso cancelar?'),t('No hay renovación automática: pagás el período que elegís y después decidís si seguís.','There is no automatic renewal: you pay for the period you choose and then decide whether to continue.','Não há renovação automática: você paga o período escolhido e depois decide se continua.')],
+ [t('¿Se renueva solo? ¿Puedo cancelar?','Does it renew automatically? Can I cancel?','Renova automaticamente? Posso cancelar?'),t('Los planes mensuales y trimestrales (seguimiento virtual, híbrido y rutina personalizada) se pueden renovar solos con tu tarjeta en Mercado Pago: lo activás desde tu panel. Te avisamos 3 días antes de cada cobro y cancelás cuando quieras desde tu panel; tu plan sigue hasta el fin del período pagado. Programas, clases y consultas se pagan una sola vez.','Monthly and quarterly plans (virtual coaching, hybrid and custom routine) can renew on their own with your card in Mercado Pago: you turn it on from your panel. We remind you 3 days before each charge and you can cancel anytime from your panel; your plan stays active until the end of the paid period. Programs, classes and consultations are one-time payments.','Os planos mensais e trimestrais (acompanhamento virtual, híbrido e rotina personalizada) podem renovar sozinhos com seu cartão no Mercado Pago: você ativa no seu painel. Avisamos 3 dias antes de cada cobrança e você cancela quando quiser pelo painel; seu plano continua até o fim do período pago. Programas, aulas e consultas são pagos uma única vez.')],
  [t('¿Sirve si juego al fútbol u otro deporte?','Does it work if I play football or another sport?','Serve se eu jogo futebol ou outro esporte?'),t('Sí. Organizo el gimnasio alrededor de tus prácticas y partidos, y ajusto las cargas según lo que hacés en la cancha.','Yes. I organize gym work around your practices and matches and adjust loads to what you do on the field.','Sim. Organizo a academia em torno dos seus treinos e jogos e ajusto as cargas ao que você faz em campo.')],
  [t('¿Y si tengo una molestia o una lesión?','What if I have pain or an injury?','E se eu tiver um desconforto ou lesão?'),t('Contalo en la encuesta o en tu registro. Las propuestas nuevas se frenan hasta que conversemos. El entrenamiento no reemplaza la consulta médica ni la kinesiológica.','Tell me in the questionnaire or your log. New sessions are paused until we talk. Training does not replace medical or physiotherapy care.','Conte no questionário ou no registro. As novas propostas ficam pausadas até conversarmos. O treino não substitui a consulta médica nem a fisioterapia.')],
  [t('¿Puedo pagar en dólares?','Can I pay in US dollars?','Posso pagar em dólares?'),t('Podés ver los precios en dólares como referencia. Por ahora el cobro se hace en pesos argentinos con Mercado Pago.','You can view prices in US dollars as a reference. For now payment is charged in Argentine pesos through Mercado Pago.','Você pode ver os preços em dólares como referência. Por enquanto a cobrança é em pesos argentinos pelo Mercado Pago.')],
@@ -4707,10 +4707,13 @@ document.querySelector('#language')?.addEventListener('change',e=>window.lcTrack
 </script><script>
 // Turnero de la charla gratis de 22 min (decisión de Luis, 20/12/2026): la persona elige día y horario y el pedido le llega a Luis por WhatsApp.
 // La web es estática: no guarda reservas ni ve la agenda de Luis. El horario queda pedido hasta que Luis lo confirma por WhatsApp.
-// Horarios de referencia en hora de Argentina (UTC-3). Luis puede cambiarlos acá: día de la semana (0 = domingo) → [desde, hasta].
+// Horarios de Luis (20/12/2026), hora de Argentina (UTC-3): miércoles, viernes, sábados y domingos, turnos de 14:00 a 21:00 cada 30 min (22 de charla + 8 de margen).
+// Día de la semana (0 = domingo) → [primer turno, fin]: el último turno empieza 30 min antes del fin. Todo queda a confirmar por Luis.
 ;(()=>{
-const HORARIOS={1:['09:00','20:00'],2:['09:00','20:00'],3:['09:00','20:00'],4:['09:00','20:00'],5:['09:00','20:00'],6:['09:00','13:00']}
+const HORARIOS={0:['14:00','21:30'],3:['14:00','21:30'],5:['14:00','21:30'],6:['14:00','21:30']}
 const PASO=30,AVISO_HORAS=3,DIAS=14,PHONE='5491123017942'
+// Cupos: dirección de la aplicación web de Google de Luis (ver turnero-google/TURNERO-GOOGLE.md). Vacía = sin control de cupos.
+const CUPOS_URL='https://script.google.com/macros/s/AKfycbwa7QRjUdW5u2rcKzTPWJsqf95pZ5YetJSJH0NVp6fSBwPc-YPxMlHSjEHZtjXPPZqo/exec',CUPO=4
 const L=()=>{let l=document.querySelector('#language')?.value;try{l=l||localStorage.getItem('lcLang')}catch{};return l==='en'?'en':l==='pt-BR'?'pt':'es'}
 const T=(es,en,pt)=>({es,en,pt})[L()]
 const loc=()=>({es:'es-AR',en:'en-US',pt:'pt-BR'})[L()]
@@ -4719,6 +4722,16 @@ const away=!!myTz&&!/^America\/(Argentina\/|Buenos_Aires$|Cordoba$|Catamarca$|Ju
 // Fecha en Argentina para un instante; los turnos se arman en UTC sumando 3 h a la hora local de Argentina.
 const arParts=d=>{const x=new Date(d.getTime()+AR*3600000);return {y:x.getUTCFullYear(),m:x.getUTCMonth(),d:x.getUTCDate(),w:x.getUTCDay()}}
 const slot=(p,hm)=>{const [h,mi]=hm.split(':').map(Number);return new Date(Date.UTC(p.y,p.m,p.d,h-AR,mi))}
+const key=t=>{const x=new Date(t.getTime()+AR*3600000),z=n=>String(n).padStart(2,'0');return {dia:x.getUTCFullYear()+'-'+z(x.getUTCMonth()+1)+'-'+z(x.getUTCDate()),hora:z(x.getUTCHours())+':'+z(x.getUTCMinutes())}}
+const full=x=>(busy.porDia[key(x.times[0]).dia]||0)>=CUPO,taken=t=>busy.tomados.has(key(t).dia+' '+key(t).hora)
+let busy={porDia:{},tomados:new Set()},load='off'
+async function refresh(){
+ if(!CUPOS_URL){load='off';return}
+ load='cargando';if(dlg?.open)render()
+ try{const l=days(),r=await fetch(CUPOS_URL+'?desde='+key(l[0].times[0]).dia+'&hasta='+key(l.at(-1).times[0]).dia,{cache:'no-store'}),j=await r.json();if(!j.ok)throw Error();busy={porDia:j.porDia||{},tomados:new Set(j.tomados||[])};load='ok'}catch{load='error'}
+ if(state&&state.day!=null){const l=days();if(l[state.day]&&full(l[state.day])){state.day=l.findIndex(x=>!full(x));if(state.day<0)state.day=0;state.time=null}else if(state.time!=null&&l[state.day]&&taken(l[state.day].times[state.time]))state.time=null}
+ if(dlg?.open)render()
+}
 function days(){
  const out=[],now=Date.now(),min=now+AVISO_HORAS*3600000
  for(let i=0;i<DIAS;i++){
@@ -4742,6 +4755,7 @@ document.head.insertAdjacentHTML('beforeend',`<style>
 #lcTurnero .tDays{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
 #lcTurnero .tDays button{flex:0 0 66px;scroll-snap-align:start;border:1px solid #cdd5c7;background:#fff;border-radius:10px;padding:8px 4px;cursor:pointer;text-align:center;color:#14231b;font:600 12px Arial}
 #lcTurnero .tDays b{display:block;font-size:20px;margin:2px 0}
+#lcTurnero .tDays .tFull,#lcTurnero .tTimes .tTaken{background:#ecefe8;color:#8a978a;border-style:dashed;cursor:not-allowed}#lcTurnero .tTimes .tTaken{text-decoration:line-through}#lcTurnero .tErr{border-left-color:#c4532d;background:#fbefe9}
 #lcTurnero .tTimes{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px;margin-bottom:6px}
 #lcTurnero .tTimes button{border:1px solid #cdd5c7;background:#fff;border-radius:8px;padding:10px 0;cursor:pointer;font:700 14px Arial;color:#14231b}
 #lcTurnero [aria-pressed=true]{background:#14271e!important;color:#d1f04d!important;border-color:#14271e!important}
@@ -4753,14 +4767,17 @@ document.head.insertAdjacentHTML('beforeend',`<style>
 </style>`)
 let dlg,state
 function render(){
- const list=days(),cur=state.day??0,d=list[cur]
+ const list=days(),cur=state.day??0,d=list[cur],allFull=load==='ok'&&list.every(full)
+ const note=load==='cargando'?'<p class="tNote">'+T('Consultando cupos…','Checking availability…','Consultando vagas…')+'</p>':load==='error'?'<p class="tNote">'+T('No pudimos consultar los cupos. Podés pedir igual: Luis te confirma.','We couldn’t check availability. You can still request: Luis will confirm.','Não conseguimos consultar as vagas. Pode pedir mesmo assim: Luis confirma.')+'</p>':''
+ if(allFull){dlg.innerHTML=`<div class="tHead"><small>${T('CHARLA GRATIS · 22 MIN','FREE CHAT · 22 MIN','CONVERSA GRÁTIS · 22 MIN')}</small><h2>${T('Agenda completa','Fully booked','Agenda cheia')}</h2><p>${T('Los cupos de los próximos 14 días están completos.','All slots for the next 14 days are taken.','As vagas dos próximos 14 dias estão preenchidas.')}</p><button type="button" class="tClose" aria-label="${T('Cerrar','Close','Fechar')}">×</button></div><div class="tDone"><p>${T('Escribile a Luis y te avisa cuando se libere un lugar.','Message Luis and he’ll let you know when a slot opens.','Escreva para Luis e ele avisa quando abrir uma vaga.')}</p><a class="tCal" href="https://wa.me/${PHONE}?text=${encodeURIComponent(T('¡Hola, Luis! Quería agendar la charla gratis de 22 minutos, pero la agenda está completa. ¿Me avisás cuando haya un lugar?','Hi Luis! I wanted to book the free 22-minute chat, but it’s fully booked. Can you let me know when a slot opens?','Oi, Luis! Queria agendar a conversa grátis de 22 minutos, mas a agenda está cheia. Pode me avisar quando abrir uma vaga?'))}" target="_blank" rel="noopener noreferrer">${T('Escribir a Luis','Message Luis','Escrever para Luis')} ↗</a></div>`;return}
  dlg.innerHTML=`<div class="tHead"><small>${T('CHARLA GRATIS · 22 MIN','FREE CHAT · 22 MIN','CONVERSA GRÁTIS · 22 MIN')}</small><h2>${T('Elegí día y horario','Pick a day and time','Escolha dia e horário')}</h2><p>${T('En vivo, mano a mano con Luis, por videollamada o WhatsApp.','Live, one-on-one with Luis, by video call or WhatsApp.','Ao vivo, só você e Luis, por vídeo ou WhatsApp.')}</p><button type="button" class="tClose" aria-label="${T('Cerrar','Close','Fechar')}">×</button></div>
- <form novalidate><h3>${T('Día','Day','Dia')}</h3><div class="tDays" role="group" aria-label="${T('Día','Day','Dia')}">${list.map((x,i)=>`<button type="button" data-d="${i}" aria-pressed="${i===cur}">${esc(fmtDay(x.times[0],{weekday:'short'}))}<b>${x.p.d}</b>${esc(fmtDay(x.times[0],{month:'short'}))}</button>`).join('')}</div>
- <h3>${T('Horario','Time','Horário')} · ${T('hora de Argentina','Argentina time','horário da Argentina')}</h3><div class="tTimes" role="group" aria-label="${T('Horario','Time','Horário')}">${d?d.times.map((t,i)=>`<button type="button" data-t="${i}" aria-pressed="${state.time===i}">${fmtAR(t)}</button>`).join(''):''}</div>
+ <form novalidate><h3>${T('Día','Day','Dia')}</h3><div class="tDays" role="group" aria-label="${T('Día','Day','Dia')}">${list.map((x,i)=>{const f=load==='ok'&&full(x);return `<button type="button" data-d="${i}" aria-pressed="${i===cur}"${f?' disabled class="tFull"':''}>${esc(fmtDay(x.times[0],{weekday:'short'}))}<b>${x.p.d}</b>${f?T('Completo','Full','Cheio'):esc(fmtDay(x.times[0],{month:'short'}))}</button>`}).join('')}</div>
+ <h3>${T('Horario','Time','Horário')} · ${T('hora de Argentina','Argentina time','horário da Argentina')}</h3><div class="tTimes" role="group" aria-label="${T('Horario','Time','Horário')}">${d?d.times.map((t,i)=>{const x=load==='ok'&&taken(t);return `<button type="button" data-t="${i}" aria-pressed="${state.time===i}"${x?' disabled class="tTaken" aria-label="'+fmtAR(t)+' · '+T('ocupado','taken','ocupado')+'"':''}>${fmtAR(t)}</button>`}).join(''):''}</div>${load==='ok'&&d?'<p class="tNote">'+T('Quedan ','','Restam ')+Math.max(0,CUPO-(busy.porDia[key(d.times[0]).dia]||0))+T(' de 4 cupos este día.',' of 4 slots left this day.',' de 4 vagas neste dia.')+'</p>':''}${note}${state.err?'<p class="tPick tErr">'+esc(state.err)+'</p>':''}
  ${state.time!=null&&d?`<p class="tPick">${esc(fmtDay(d.times[state.time],{weekday:'long',day:'numeric',month:'long'}))} · ${fmtAR(d.times[state.time])} ${T('(Argentina)','(Argentina)','(Argentina)')}${away?'<br>'+T('En tu zona horaria: ','Your local time: ','No seu fuso horário: ')+esc(fmtMine(d.times[state.time])):''}</p>`:''}
  <label>${T('Tu nombre','Your name','Seu nome')}<input name="name" maxlength="60" autocomplete="given-name" value="${esc(state.name||'')}" required></label>
  <label>${T('¿Sobre qué querés hablar? (opcional)','What would you like to talk about? (optional)','Sobre o que você quer conversar? (opcional)')}<select name="topic">${[['',T('Elegí una opción','Choose an option','Escolha uma opção')],['plan',T('Qué plan me conviene','Which plan suits me','Qual plano combina comigo')],['futbol',T('Fútbol y rendimiento','Football and performance','Futebol e desempenho')],['fuerza',T('Ganar fuerza o volver a entrenar','Get stronger or get back to training','Ganhar força ou voltar a treinar')],['carrera',T('Running','Running','Corrida')],['otro',T('Otro tema','Something else','Outro assunto')]].map(([v,n])=>`<option value="${v}"${state.topic===v?' selected':''}>${esc(n)}</option>`).join('')}</select></label>
- <button class="tGo" ${state.time==null?'disabled':''}>${T('Pedir este horario por WhatsApp','Request this time on WhatsApp','Pedir este horário pelo WhatsApp')} ↗</button>
+ <input name="web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+ <button class="tGo" ${state.time==null||state.sending?'disabled':''}>${T('Pedir este horario por WhatsApp','Request this time on WhatsApp','Pedir este horário pelo WhatsApp')} ↗</button>
  <p class="tNote">${T('Tu pedido le llega a Luis por WhatsApp. El horario queda reservado cuando Luis te lo confirma.','Your request reaches Luis on WhatsApp. The time is booked once Luis confirms it.','Seu pedido chega ao Luis pelo WhatsApp. O horário fica reservado quando Luis confirmar.')}</p></form>`
 }
 function message(){
@@ -4783,19 +4800,32 @@ function open(){
   dlg.addEventListener('click',e=>{
    const b=e.target.closest('button');if(e.target===dlg||b?.classList.contains('tClose'))return dlg.close()
    if(!b)return
-   if(b.dataset.d!=null){keep();state.day=+b.dataset.d;state.time=null;render()}
-   else if(b.dataset.t!=null){keep();state.time=+b.dataset.t;render()}
+   if(b.disabled)return
+   if(b.dataset.d!=null){keep();state.day=+b.dataset.d;state.time=null;state.err='';render()}
+   else if(b.dataset.t!=null){keep();state.time=+b.dataset.t;state.err='';render()}
    else if(b.hasAttribute('data-again')){state.time=null;render()}
   })
   dlg.addEventListener('submit',e=>{
    e.preventDefault();keep()
    const name=dlg.querySelector('[name=name]');if(!state.name||!state.name.trim()){name.setCustomValidity(T('Escribí tu nombre','Enter your name','Escreva seu nome'));name.reportValidity();name.setCustomValidity('');return}
-   if(state.time==null)return
+   if(state.time==null||state.sending)return
+   if(dlg.querySelector('[name=web]')?.value)return
    try{window.lcTrack&&window.lcTrack('turnero/whatsapp')}catch{}
-   window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(message()),'_blank','noopener');done()
+   const wa='https://wa.me/'+PHONE+'?text='+encodeURIComponent(message())
+   if(!CUPOS_URL||load==='error'){window.open(wa,'_blank','noopener');done();return}
+   // La ventana se abre ya (dentro del clic) para que el navegador no la bloquee; se completa al confirmar el cupo.
+   const win=window.open('','_blank');state.sending=true;state.err='';render()
+   const k=key(days()[state.day??0].times[state.time])
+   fetch(CUPOS_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({dia:k.dia,hora:k.hora,nombre:state.name.trim(),tema:state.topic?dlg.querySelector('[name=topic]')?.selectedOptions[0]?.text||'':'',zona:myTz})}).then(r=>r.json()).then(async j=>{
+    state.sending=false
+    if(j.ok){busy.tomados.add(k.dia+' '+k.hora);busy.porDia[k.dia]=(busy.porDia[k.dia]||0)+1;if(win){win.opener=null;win.location.href=wa}else window.open(wa,'_blank','noopener');done();return}
+    if(win)win.close()
+    state.err=j.error==='completo'?T('Ese día se acaba de completar. Elegí otro día.','That day just filled up. Pick another day.','Esse dia acabou de lotar. Escolha outro dia.'):j.error==='tomado'?T('Ese horario se acaba de ocupar. Elegí otro.','That time was just taken. Pick another.','Esse horário acabou de ser ocupado. Escolha outro.'):T('No pudimos anotar el pedido. Revisá los datos o escribile a Luis.','We couldn’t save the request. Check your details or message Luis.','Não conseguimos registrar o pedido. Revise os dados ou escreva para Luis.')
+    state.time=null;await refresh();render()
+   }).catch(()=>{state.sending=false;if(win){win.opener=null;win.location.href=wa}else window.open(wa,'_blank','noopener');done()})
   })
  }
- state={day:0,time:null,name:state?.name||''};render();dlg.showModal();try{window.lcTrack&&window.lcTrack('turnero/abierto')}catch{}
+ state={day:0,time:null,name:state?.name||''};render();dlg.showModal();refresh();try{window.lcTrack&&window.lcTrack('turnero/abierto')}catch{}
  return true
 }
 function keep(){const n=dlg.querySelector('[name=name]'),t=dlg.querySelector('[name=topic]');if(n)state.name=n.value;if(t)state.topic=t.value}
