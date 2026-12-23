@@ -2599,22 +2599,6 @@ body:has(#lcOrder[open]){overflow:hidden}
         <p>Con La Pizarra del DT cubrí los Sudamericanos Sub-15, Sub-17 y Sub-20. Entre 2025 y 2026, como jefe de contenidos, coordiné la producción de cursos de fútbol para entrenadores.</p>
         <p>Me formé como director técnico en ATFA y estudié Educación Física en el Instituto Universitario River Plate.</p>
       </template>
-
-      <section class="newsletter" id="newsletter">
-        <div class="wrap newsletter-grid">
-          <div>
-            <span class="eyebrow">Pasión deportiva / Newsletter</span>
-            <h2>Sigamos aprendiendo.</h2>
-            <p>Rendimiento, ciencia, tecnología y cultura deportiva en un solo lugar.</p>
-          </div>
-          <form id="newsletterform">
-            <label class="sr-only" for="email">Correo electrónico</label>
-            <input type="email" id="email" placeholder="Tu correo electrónico" required>
-            <button class="button dark" type="submit">Suscribirme ↗</button>
-            <p class="notice" id="newsnotice" role="status">Demostración sin envío ni almacenamiento de datos.</p>
-          </form>
-        </div>
-      </section>
     </main>
 
     <footer class="footer" id="contacto">
@@ -2639,7 +2623,6 @@ body:has(#lcOrder[open]){overflow:hidden}
           <div>
             <h3>Información</h3>
             <a href="#sobre-mi">Sobre mí</a>
-            <a href="#newsletter">Newsletter</a>
             <button class="linkbutton" data-credits>Créditos de imágenes</button>
             <button class="linkbutton" data-privacy>Información del prototipo</button>
           </div>
@@ -2953,12 +2936,7 @@ window.addEventListener('resize', scheduleNavigation);
 window.addEventListener('load', scheduleNavigation);
 scheduleNavigation();
 
-// Suscripción de demostración
 
-$('#newsletterform').onsubmit = e => {
-  e.preventDefault();
-  $('#newsnotice').textContent = 'Suscripción simulada correctamente. No se ha guardado ni enviado el correo.';
-};
 
 // Versión local. El formulario prepara una consulta sin transmitir datos.
 const paths = [
@@ -3675,7 +3653,7 @@ const labels=tr('Inicio|Planes|Blog|Sobre mí|Rutinas|Biblioteca|Mi semana|Entre
 const keys=['inicio','performance','journal','sobre-mi','rutinas','biblioteca','alumno','entrenador','lab','explore','projects','newsletter'];
 const link=i=>'<a href="#'+keys[i]+'">'+labels[i]+'</a>';
 document.querySelector('.nav .button').addEventListener('click',e=>{e.stopPropagation();document.querySelector('#guideButton').click()});const directory=tr('Secciones','Sections','Seções');
-nav.innerHTML=[0,1,2,3].map(link).join('')+'<a href="./alumno.html">Mi entrenamiento</a>'+'<button id="directory" aria-expanded="false" aria-controls="allAreas">'+directory+' ⌄</button><div id="allAreas" hidden>'+[4,5,8,9,10,11].map(link).join('')+'</div>';
+nav.innerHTML=[0,1,2,3].map(link).join('')+'<a href="./alumno.html">Mi entrenamiento</a>'+'<button id="directory" aria-expanded="false" aria-controls="allAreas">'+directory+' ⌄</button><div id="allAreas" hidden>'+[4,5,8,9,10].map(link).join('')+'</div>';
 const button=document.querySelector('#directory'),areas=document.querySelector('#allAreas');
 function open(v){button.setAttribute('aria-expanded',String(v));areas.hidden=!v}
 button.onclick=()=>open(areas.hidden);
@@ -3687,7 +3665,7 @@ toggle.addEventListener('click',()=>open(false));
 hero.querySelector('.discover').remove();
 const blog=hero.querySelector('.more');blog.href='#journal';blog.textContent=tr('Leer el blog','Read the blog','Ler o blog');
 hero.querySelector('.hero-copy p').textContent=tr('Soy Luis Cotté, preparador físico. Diseño tu entrenamiento según tus objetivos y el tiempo que tenés.','I’m Luis Cotté, a strength and conditioning coach. I build training plans around your goals and schedule.','Sou Luis Cotté, preparador físico. Crio treinos de acordo com seus objetivos e horários.');
-footer.innerHTML='<div class="wrap miniFooter"><a href="#inicio">Luis Cotté</a><a href="#newsletter">Newsletter</a><button data-contact>'+tr('Contacto','Contact','Contato')+'</button></div>';
+footer.innerHTML='<div class="wrap miniFooter"><a href="#inicio">Luis Cotté</a><button data-contact>'+tr('Contacto','Contact','Contato')+'</button></div>';
 const home=document.createElement('div');home.id='homeFeatures';hero.after(home);
 const toolsHome=tr(['Velocidad','Sudoración','Carga de sesión','Gasto en reposo'],['Speed','Sweat rate','Session load','Resting energy use'],['Velocidade','Sudorese','Carga da sessão','Gasto em repouso']);
 const stepsHome=`<div id="howSteps"><div class="wrap"><div class="howHead"><h2>${tr('Empezar es simple','Getting started is simple','Começar é simples')}</h2><button type="button" class="lcHeroQuiz" data-quiz="pasos">${tr('Entrená conmigo','Train with me','Treine comigo')} →</button></div><ol><li><b>1</b><span><strong>${tr('Contás tu objetivo','Tell me your goal','Conte seu objetivo')}</strong>${tr('5 preguntas cortas, 1 minuto.','5 short questions, 1 minute.','5 perguntas curtas, 1 minuto.')}</span></li><li><b>2</b><span><strong>${tr('Te recomiendo un plan','I recommend a plan','Eu recomendo um plano')}</strong>${tr('El que encaja con tu tiempo y tu material.','The one that fits your time and equipment.','O que se encaixa no seu tempo e material.')}</span></li><li><b>3</b><span><strong>${tr('Entrenás con tu app','You train with your app','Você treina com seu app')}</strong>${tr('Cada día sabés qué hacer y yo sigo tu progreso.','Every day you know what to do and I follow your progress.','Todo dia você sabe o que fazer e eu acompanho seu progresso.')}</span></li></ol></div></div>`;
