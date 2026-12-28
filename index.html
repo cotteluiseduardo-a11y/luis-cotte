@@ -3655,7 +3655,7 @@ const labels=tr('Inicio|Planes|Blog|Sobre mí|Rutinas|Biblioteca|Mi semana|Entre
 const keys=['inicio','performance','journal','sobre-mi','rutinas','biblioteca','alumno','entrenador','lab','explore','projects','newsletter'];
 const link=i=>'<a href="#'+keys[i]+'">'+labels[i]+'</a>';
 document.querySelector('.nav .button').addEventListener('click',e=>{e.stopPropagation();document.querySelector('#guideButton').click()});const directory=tr('Secciones','Sections','Seções');
-nav.innerHTML=[0,1,2,3].map(link).join('')+'<a href="./alumno.html">Mi entrenamiento</a>'+'<button id="directory" aria-expanded="false" aria-controls="allAreas">'+directory+' ⌄</button><div id="allAreas" hidden>'+[4,5,8,9,10].map(link).join('')+'</div>';
+nav.innerHTML=[0,1,2,3].map(link).join('')+'<a href="https://luiscottepf.vercel.app/cuenta">Mi entrenamiento</a>'+'<button id="directory" aria-expanded="false" aria-controls="allAreas">'+directory+' ⌄</button><div id="allAreas" hidden>'+[4,5,8,9,10].map(link).join('')+'</div>';
 const button=document.querySelector('#directory'),areas=document.querySelector('#allAreas');
 function open(v){button.setAttribute('aria-expanded',String(v));areas.hidden=!v}
 button.onclick=()=>open(areas.hidden);
@@ -3675,7 +3675,7 @@ const featureList=['rendimiento','pesas-o-carrera','carga-de-sesion'].map((id,i)
  const item=reads[id],art=document.querySelector('#articlegrid [data-read="'+id+'"] .article-img').outerHTML;
  return '<button data-read="'+id+'" class="story" lang="es">'+art+'<div><small>'+item.tag+'</small><h3>'+item.title+'</h3>'+(i?'':'<p>'+item.lead+'</p>')+'</div></button>'
 }).join('');
-home.innerHTML=`${stepsHome}<div id="quickMeasures"><a class="accessLC" href="./alumno.html">Mi entrenamiento · Iniciar sesión ↗</a><div class="wrap"><a href="#lab">${tr('Mediciones','Tools · ES','Medições · ES')}</a>${['speed','hydration','load','bmr'].map((id,i)=>'<button data-tool="'+id+'">'+toolsHome[i]+'</button>').join('')}</div></div>
+home.innerHTML=`${stepsHome}<div id="quickMeasures"><a class="accessLC" href="https://luiscottepf.vercel.app/cuenta">Mi entrenamiento · Iniciar sesión ↗</a><div class="wrap"><a href="#lab">${tr('Mediciones','Tools · ES','Medições · ES')}</a>${['speed','hydration','load','bmr'].map((id,i)=>'<button data-tool="'+id+'">'+toolsHome[i]+'</button>').join('')}</div></div>
 <div class="wrap editorial"><div class="homeBio"><span class="eyebrow">${labels[3]}</span><h2>Luis Cotté</h2><p>${tr('Soy preparador físico, director técnico y periodista deportivo. Trabajo en Ferro Carril Oeste y en un centro de entrenamiento especializado en el alto rendimiento.','I’m a strength and conditioning coach, football coach and sports journalist. I work at Ferro Carril Oeste and at a training center specializing in high performance.','Sou preparador físico, treinador de futebol e jornalista esportivo. Trabalho no Ferro Carril Oeste e em um centro de treinamento especializado em alto rendimento.')}</p><a href="#sobre-mi">${tr('Conocé mi trayectoria','My story','Minha trajetória')}</a></div><div class="edTop"><h2>${tr('Lecturas del mes','This month’s reads','Leituras do mês')}</h2><a href="#journal">${tr('Todo el blog','All articles','Ver blog')}</a></div><div class="stories">${featureList}</div>
 <div class="bottomPair"><div class="swsHeading"><h2>Soccer World Stadiums</h2><a href="#explore">${tr('Ver galería','View gallery','Ver galeria')} ↗</a></div><p class="swsIntroCopy">${tr('Soccer World Stadiums es mi hobby artístico. Combino mi pasión por el fútbol con la fotografía aérea. Cuando el dron se eleva, aparecen las tribunas, las calles y el barrio que le da identidad a cada cancha.','Soccer World Stadiums is my creative hobby. It brings together my passion for football and aerial photography. As my drone rises, the stands, streets and neighbourhood that give each ground its identity come into view.','Soccer World Stadiums é meu hobby artístico. Uno minha paixão pelo futebol à fotografia aérea. Quando o drone sobe, aparecem as arquibancadas, as ruas e o bairro que dá identidade a cada estádio.')}</p><div class="swsCols"><div><div class="wallTop"><h3>${tr('Maracaná desde el aire','Maracanã from above','Maracanã visto do alto')}</h3></div><div id="homeMovie"></div></div><div id="wallPick" aria-live="polite"></div></div></div></div>`;
 const movie=home.querySelector('#homeMovie');
@@ -3684,7 +3684,7 @@ document.addEventListener('click',e=>{if(e.target.closest('.story'))movie.queryS
 
 const routes=[...document.querySelectorAll('main>section')];
 let started=false,previous='';
-function route(){if(['#alumno','#entrenador'].includes(location.hash)){location.replace('./alumno.html');return}
+function route(){if(['#alumno','#entrenador'].includes(location.hash)){location.replace('https://luiscottepf.vercel.app/cuenta');return}
  let key=location.hash.slice(1)||'inicio';
  if(key.startsWith('leer-'))key='journal';
  if(key==='sws-channel')key='explore';
@@ -3724,7 +3724,7 @@ document.querySelector('#dialog').addEventListener('close',()=>{if(location.hash
 
 </script><script>if(['speed','load','hydration','bmr'].includes(location.search.slice(1)))calculator(location.search.slice(1))</script><script>(()=>{
 const q=s=>document.querySelector(s),lang=q('#language').value,i=lang==='en'?1:lang.startsWith('pt')?2:0,t=(...a)=>a[i]
-const btn=q('.nav .button'),nav=q('#navlinks'),access=q('#navlinks a[href="./alumno.html"]'),directory=q('#directory')
+const btn=q('.nav .button'),nav=q('#navlinks'),access=q('#navlinks a[href="https://luiscottepf.vercel.app/cuenta"]'),directory=q('#directory')
 access.textContent=t('Iniciar sesión','Sign in','Entrar');access.title=t('Iniciar sesión o registrarse','Sign in or register','Entrar ou cadastrar-se')
 directory.textContent=t('Recursos','Resources','Recursos')+' ⌄'
 q('.menu-toggle').setAttribute('aria-label',t('Menú','Menu','Menu'))
@@ -4328,12 +4328,12 @@ function display(replaced=false){
  if(!dlg.open)dlg.showModal()
  const info=dlg.querySelector('.lcInfo'),action=dlg.querySelector('.lcMP'),pay=dlg.querySelector('.lcPay')
  const accountLink=document.createElement('a')
- accountLink.href='./alumno.html';accountLink.className='lcMP';accountLink.textContent=t('Ingresar o registrarme','Sign in or register','Entrar ou criar conta')+' →'
+ accountLink.href='https://luiscottepf.vercel.app/cuenta';accountLink.className='lcMP';accountLink.textContent=t('Ingresar o registrarme','Sign in or register','Entrar ou criar conta')+' →'
  accountLink.onclick=()=>{sessionStorage.setItem('lc-pending',JSON.stringify([...cart.values()].map(k=>orders[k].title)))}
  pay.after(accountLink)
  const offline=()=>{info.textContent=t('Vista previa. El cobro todavía no está habilitado.','Preview only. Payments are not enabled.','Prévia. O pagamento ainda não está disponível.')}
  getPrice('quote',version).then(data=>{
- if(!data.account){action.hidden=true;pay.hidden=true;info.textContent=t('Demo sin cobros. Usá los datos ficticios para explorar el panel.','Demo only. Use example data to explore your dashboard.','Demonstração sem cobranças. Use os dados fictícios.');return}
+ if(!data.account){action.hidden=true;pay.hidden=true;info.textContent=t('Acá no se cobra nada. Creá tu cuenta en la app para seguir con Luis.','Nothing is charged here. Create your account in the app to continue with Luis.','Nada é cobrado aqui. Crie sua conta no app para continuar com Luis.');return}
  accountLink.textContent=t('Ir a mi panel','My dashboard','Meu painel')+' →'
  signedIn=true
  const missing=[...cart.values()].find(id=>needs(id)&&!answers.has(id))
