@@ -3688,6 +3688,7 @@ function route(){if(['#alumno','#entrenador'].includes(location.hash)){location.
  let key=location.hash.slice(1)||'inicio';
  if(key.startsWith('leer-'))key='journal';
  if(key==='sws-channel')key='explore';
+ if(key.startsWith('plan-'))key='performance'; // Enlace directo a un plan, desde Cuenta (27/12/2026).
  if(!keys.includes(key))key='inicio';
  home.hidden=key!=='inicio';if(home.hidden&&movie.querySelector('iframe'))resetMovie();const need=['biblioteca','alumno','entrenador'].includes(key);
  if(need&&!started){
@@ -4512,6 +4513,19 @@ quiz.addEventListener('click',e=>{
  if(d.add){track('test/agregar/'+d.add);quiz.close();const buy=box.querySelector('[data-buy="'+d.add+'"]');if(buy)buy.click()}
 })
 document.addEventListener('click',e=>{const b=e.target.closest('[data-quiz]');if(!b)return;e.preventDefault();ans=[];drawQuiz();quiz.showModal();track('test/inicio/'+(b.dataset.quiz||'web'))})
+}
+// Enlace directo a un plan: #plan-rutina0 abre Planes, despliega lo que haga falta y marca ese plan (27/12/2026).
+{
+document.head.insertAdjacentHTML('beforeend','<style>.lcLinked{outline:3px solid #7a9a1f;outline-offset:4px;border-radius:12px;scroll-margin-top:120px}</style>')
+const planFromLink=()=>{
+ const id=/^#plan-(\w+)$/.exec(location.hash)?.[1],btn=id&&Object.hasOwn(orders,id)&&box.querySelector('[data-buy="'+id+'"]');if(!btn)return
+ const more=btn.closest('details');if(more)more.open=true
+ box.querySelectorAll('.lcLinked').forEach(x=>x.classList.remove('lcLinked'))
+ const card=btn.closest('article')||btn.closest('.secondary275>div')||btn.parentElement
+ card.classList.add('lcLinked');const go=()=>card.scrollIntoView({block:innerHeight>card.offsetHeight+140?'center':'start'})
+ go();setTimeout(go,300);btn.focus({preventScroll:true})}
+addEventListener('hashchange',planFromLink)
+if(document.readyState==='complete')planFromLink();else addEventListener('load',()=>setTimeout(planFromLink,50))
 }
 view.onclick=()=>display();if(location.hash==='#performance'&&cart.size&&sessionStorage.getItem('lc-resume')){sessionStorage.removeItem('lc-resume');display()}
 box.addEventListener('click',e=>{
