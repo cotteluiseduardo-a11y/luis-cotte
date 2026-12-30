@@ -2096,6 +2096,10 @@ body[data-area=alumno] .nav .button,body[data-area=entrenador] .nav .button,body
 .hero-grid>.hero-copy{grid-area:1/1;transition:opacity .42s}
 .hero .off{opacity:0;visibility:hidden;pointer-events:none}
 .hero .cover,.slidePhoto{transition:opacity .55s}
+#inicio .hero video.cover{pointer-events:none;opacity:0;object-position:50% 65%;filter:brightness(.87)}
+#inicio .hero[data-scene="0"] video.cover.ready{opacity:1}
+#inicio .hero img.cover.filming{opacity:0}
+@media(max-width:760px){#inicio .hero video.cover{object-position:50% 71%}}
 .slidePhoto{position:absolute;inset:0 0 0 auto;width:67%;height:100%;object-fit:cover;object-position:50% 50%;z-index:-2;mask-image:linear-gradient(90deg,transparent 0%,#0004 22%,black 43%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#0004 22%,black 43%)}
 #inicio .extra h2{font:400 min(6.8vw,110px)/.98 "Bebas Neue",Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em;margin:22px 0;color:#fff}
 .extra h2 em{font-style:normal;color:var(--lime)}
@@ -2288,7 +2292,7 @@ body:has(#lcOrder[open]){overflow:hidden}
 #performance .lcSuggestion p{margin:5px 0 0;font-size:16px;line-height:1.45;color:#324735}
 .lcSuggestion button{border:0;border-radius:8px;color:#d1f04d;background:#15271d;min-height:44px;padding:10px 18px;font-weight:700;cursor:pointer}
 #performance [tabindex="-1"]:focus:not(section,.goalRow){outline:3px solid #62852b;outline-offset:3px}
-</style><style>#sampleContent .dose{height:auto;align-items:start}#sampleContent .dose span{display:block;line-height:1.5;margin-top:4px}#sampleContent .doseNote{font-size:14px;line-height:1.5;color:inherit;margin:18px 0 0;opacity:.9}</style><style>#performance .lcCenter22{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:#fff2e2;color:#46280f;padding:clamp(18px,3vw,32px);margin-top:16px;border-radius:16px}#performance .lcCenter22>div{flex:1 1 370px}#performance .lcCenter22 b{font:700 clamp(19px,2vw,26px)/1.18 Arial;letter-spacing:-.035em}#performance .lcCenter22 p{margin:8px 0 0;color:#624124;font-size:16px}#performance .lcCenter22 a{white-space:normal;text-align:center}</style><style>.swsIntroCopy{max-width:78ch;font:400 clamp(16px,1.25vw,19px)/1.55 Arial;margin:0 0 26px;color:#31483a}
+</style><style>#sampleContent .dose{height:auto;align-items:start}#sampleContent .dose span{display:block;line-height:1.5;margin-top:4px}#sampleContent{align-items:start}.smp{border-top:1px solid #2a3a2e;padding:16px 0 4px}.smp h4{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 6px;font-size:16px}.smp h4 small{font:600 13px/1.3 inherit;font-size:13px;white-space:nowrap}#sampleContent .smp p{font-size:14px;margin:0 0 8px;line-height:1.5}.smp ul,.smpMore ul{list-style:none;margin:0;padding:0}.smp li,.smpMore li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;font-size:15px;line-height:1.4}.smp li b,.smpMore li b{font-weight:600}.smp li span,.smpMore li span{flex:none;max-width:48%;text-align:right;color:#d1f04d}.smp.chain,.smp.pair{border-left:3px solid #d1f04d;padding-left:14px}.smpMore{border-top:1px solid #2a3a2e;margin-top:10px}.smpMore summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:#fff}.smpMore summary:after{content:'+';margin-left:auto;font-size:22px;color:#d1f04d}.smpMore[open] summary:after{content:'–'}#sampleContent .doseNote{font-size:14px;line-height:1.5;color:inherit;margin:18px 0 0;opacity:.9}</style><style>#performance .lcCenter22{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:#fff2e2;color:#46280f;padding:clamp(18px,3vw,32px);margin-top:16px;border-radius:16px}#performance .lcCenter22>div{flex:1 1 370px}#performance .lcCenter22 b{font:700 clamp(19px,2vw,26px)/1.18 Arial;letter-spacing:-.035em}#performance .lcCenter22 p{margin:8px 0 0;color:#624124;font-size:16px}#performance .lcCenter22 a{white-space:normal;text-align:center}</style><style>.swsIntroCopy{max-width:78ch;font:400 clamp(16px,1.25vw,19px)/1.55 Arial;margin:0 0 26px;color:#31483a}
 .swsScreen{width:100%;aspect-ratio:16/9;position:relative;background:#14271e;border-radius:10px;overflow:hidden}
 .swsScreen .swsPlay,.swsScreen iframe,.swsPlay img{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;object-fit:cover}
 .swsScreen .swsPlay{display:grid;place-items:center;background:#14271e;cursor:pointer}
@@ -2310,7 +2314,7 @@ body:has(#lcOrder[open]){overflow:hidden}
 #inicio .hero img.cover[data-training]{object-position:center 42%}
 @media(max-width:760px){
  #inicio .slidePhoto.noteArt{width:100%;height:58vw;max-height:310px;mask-image:linear-gradient(black 75%,transparent);-webkit-mask-image:linear-gradient(black 75%,transparent)}
- #inicio .hero[data-scene="2"] .hero-grid{padding-top:min(57vw,308px)}
+ #inicio .hero[data-scene="1"] .hero-grid{padding-top:min(57vw,308px)}
  #inicio .extra.noteCopy h2{font-size:clamp(32px,9vw,55px)}
  #inicio .extra.noteCopy p{max-width:100%}
  #inicio .hero img.cover[data-training]{object-position:center 48%}
@@ -2333,7 +2337,7 @@ body:has(#lcOrder[open]){overflow:hidden}
 .dialog .reading .lcPaper{display:inline-block;max-width:100%;margin:0 .2em;vertical-align:baseline;font:600 14px/1.55 Arial,sans-serif;color:#245037;text-decoration:underline;text-underline-offset:3px}
 .dialog .reading .lcPaper:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .dialog .reading .lcPause+ h3{margin-top:32px}
-@media(max-width:760px){.lcShelves{grid-template-columns:1fr}#inicio .hero[data-scene="2"] .sliderNav{top:min(53vw,280px)}#inicio .hero[data-scene="2"] .hero-grid{padding-top:calc(min(53vw,280px) + 58px);align-items:start}}
+@media(max-width:760px){.lcShelves{grid-template-columns:1fr}#inicio .hero[data-scene="1"] .sliderNav{top:min(53vw,280px)}#inicio .hero[data-scene="1"] .hero-grid{padding-top:calc(min(53vw,280px) + 58px);align-items:start}}
 @media(min-width:761px){#inicio .extra.noteCopy h2,#inicio .hero .extra.noteCopy p{max-width:40vw}}
 </style>
 </head>
@@ -2348,9 +2352,7 @@ body:has(#lcOrder[open]){overflow:hidden}
         <button class="menu-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Menú de navegación"><span></span><span></span></button>
         <nav class="links" id="navlinks" aria-label="Navegación principal">
           <a href="#performance">Planes</a>
-          <a href="#biblioteca">Biblioteca</a>
           <a href="#journal">Blog</a>
-          <a href="#lab">Lab</a>
           <a href="#explore">Explore</a>
           <a href="#sobre-mi">Sobre mí</a>
         </nav><select id="language" aria-label="Idioma / Language"><option value="es">ES</option><option value="en">EN</option><option value="pt-BR">PT</option></select>
@@ -2368,7 +2370,7 @@ body:has(#lcOrder[open]){overflow:hidden}
             <p>Soy Luis Cotté, preparador físico. Diseño rutinas personalizadas para que ganes fuerza, mejores tus hábitos y entrenes con el tiempo que tenés.</p>
             <div class="actions">
               <a class="button" href="#performance">Ver planes <span class="arrow" aria-hidden="true">↗</span></a>
-              <a class="more" href="#biblioteca">Ver biblioteca <span aria-hidden="true">→</span></a>
+              <a class="more" href="#journal">Leer el blog <span aria-hidden="true">→</span></a>
             </div>
           </div>
           <a class="discover" href="#universos" aria-label="Explorar las cinco secciones"><span aria-hidden="true">↓</span></a>
@@ -2395,14 +2397,6 @@ body:has(#lcOrder[open]){overflow:hidden}
               </div>
               <span class="world-arrow" aria-hidden="true">↗</span>
             </a>
-            <a class="world" href="#lab">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6m-5 0v6L4 19a1.35 1.35 0 0 0 1 2h14a1.35 1.35 0 0 0 1-2L14 9V3M7 14h10"/></svg>
-              <div>
-                <h3>Lab</h3>
-                <p>Calculadoras deportivas</p>
-              </div>
-              <span class="world-arrow" aria-hidden="true">↗</span>
-            </a>
             <a class="world" href="#explore">
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5Q3 12 12 21.5Q21 12 12 2.5"/></svg>
               <div>
@@ -2426,34 +2420,13 @@ body:has(#lcOrder[open]){overflow:hidden}
       <section class="section" id="performance">
   <div class="wrap"><div class="section-head"><div><span class="eyebrow">01 / Entrenamiento personalizado</span><h2>Tu rutina empieza<br>por tu semana.</h2></div><p>¿Querés retomar el gimnasio, mejorar en tu deporte o preparar la temporada? Elegí tu objetivo y contame qué lugar tiene hoy el entrenamiento en tu vida.</p></div>
   <div class="performance-grid"><div class="performance-intro"><div class="rings"></div><span class="eyebrow">Trabajo individual</span><h3>Un plan que cambia con vos.</h3><p>Revisamos tu punto de partida y elegimos ejercicios, cargas y descansos. Me contás cómo salió cada sesión y ajustamos el plan según tus avances.</p>
-  <a class="button dark" href="#rutinas">Ver una sesión de ejemplo ↓</a></div><div class="services"><button class="service" data-contact="Fuerza y hábitos"><span class="num">01 <span>↗</span></span><h3>Fuerza y hábitos</h3><p>Sesiones con peso para mejorar tu fuerza específica. También trabajamos los hábitos del entrenamiento invisible, como el descanso, la hidratación y la alimentación.</p></button><button class="service" data-contact="Deporte amateur"><span class="num">02 <span>↗</span></span><h3>Deporte amateur</h3><p>Ya sea que juegues con amigos o practiques cualquier otro deporte, combinamos sesiones de fuerza y resistencia según tu semana y la actividad que realices.</p></button><button class="service" data-contact="Fútbol competitivo"><span class="num">03 <span>↗</span></span><h3>Fútbol competitivo</h3><p>Si jugás en competencias oficiales o en el fútbol profesional, revisamos el trabajo que hacés en tu club y ajustamos la preparación según las cargas de entrenamiento y competencia.</p></button><button class="service" data-contact="Nutrición y recuperación"><span class="num">04 <span>↗</span></span><h3>Nutrición y recuperación</h3><p>Te acompaño y te aconsejo sobre cómo organizar el descanso, la hidratación y la recuperación entre sesiones. Las pautas alimentarias individuales se trabajan con un profesional de nutrición.</p></button></div></div>
+  <a class="button dark" href="#rutinas">Ver un día de ejemplo ↓</a></div><div class="services"><button class="service" data-contact="Fuerza y hábitos"><span class="num">01 <span>↗</span></span><h3>Fuerza y hábitos</h3><p>Sesiones con peso para mejorar tu fuerza específica. También trabajamos los hábitos del entrenamiento invisible, como el descanso, la hidratación y la alimentación.</p></button><button class="service" data-contact="Deporte amateur"><span class="num">02 <span>↗</span></span><h3>Deporte amateur</h3><p>Ya sea que juegues con amigos o practiques cualquier otro deporte, combinamos sesiones de fuerza y resistencia según tu semana y la actividad que realices.</p></button><button class="service" data-contact="Fútbol competitivo"><span class="num">03 <span>↗</span></span><h3>Fútbol competitivo</h3><p>Si jugás en competencias oficiales o en el fútbol profesional, revisamos el trabajo que hacés en tu club y ajustamos la preparación según las cargas de entrenamiento y competencia.</p></button><button class="service" data-contact="Nutrición y recuperación"><span class="num">04 <span>↗</span></span><h3>Nutrición y recuperación</h3><p>Te acompaño y te aconsejo sobre cómo organizar el descanso, la hidratación y la recuperación entre sesiones. Las pautas alimentarias individuales se trabajan con un profesional de nutrición.</p></button></div></div>
   <div class="method" aria-label="Etapas del acompañamiento"><div><span>01</span>Conversar</div><div><span>02</span>Evaluar</div><div><span>03</span>Planificar</div><div><span>04</span>Entrenar</div><div><span>05</span>Ajustar</div></div>
   </div></section>
-  <section id="rutinas" class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Rutinas / Una sesión por dentro</span><h2>¿Cómo entrenarías?</h2></div><p>Explorá los ejemplos y fijate qué pregunta haríamos antes de armar tu plan.</p></div><a href="#biblioteca" class="more" style="margin-bottom:22px;color:#d1f04d">Explorar la biblioteca y armar mi sesión ↓</a><div class="pathbar" role="group" aria-label="Elegir un ejemplo"><button data-path="0" aria-pressed="true">Fuerza y hábitos</button><button data-path="1" aria-pressed="false">Deporte amateur</button><button data-path="2" aria-pressed="false">Fútbol competitivo</button></div><div id="sampleContent" aria-live="polite"></div>
-  <p class="scope">Ejemplos de organización para adultos. La selección final, el volumen y la intensidad dependen de una evaluación. Para deportistas menores trabajamos con un adulto responsable y supervisión profesional. <button class="linkbutton" data-contact="Juvenil">Consultar por formación juvenil ↗</button></p></div></section>
-  
-<section id="entrenador" aria-label="Entrenador / Coach"></section><section id="alumno" aria-label="Alumno / Student"></section><section id="biblioteca" aria-labelledby="gymtitle">
-<div class="wrap">
-<div class="libtop"><div><span class="eyebrow">Laboratorio de entrenamiento · V2.7.9 privada</span>
-<h2 id="gymtitle">Biblioteca de movimiento</h2></div>
-<p>Buscá un ejercicio, mirá el video y sumalo a tu sesión. Las fichas están en revisión técnica y científica.</p></div>
-<div class="libtabs"><button data-view="find">Ejercicios</button><button data-view="sets">Rutinas</button><button data-view="plan">Mi sesión <b id="nplan">0</b></button></div>
-<div class="liblayout"><div class="libside">
-<div id="find"><input type="search" id="query" aria-label="Buscar por ejercicio, función o código" placeholder="Buscar por ejercicio, función o código…">
-<div class="libfilters"><select id="pattern" aria-label="Patrón"></select><select id="equip" aria-label="Material indicado por el nombre"></select><select id="purpose" aria-label="Objetivo"></select><select id="host" aria-label="Video"><option value="">Todos los videos</option><option>YouTube</option><option>Sin video directo</option></select></div>
-<div class="libline"><span id="count" role="status"></span><button id="clean">Limpiar filtros</button></div>
-<div id="matches"></div><div class="libline"><button id="prev">← Anterior</button><span id="page"></span><button id="next">Siguiente →</button></div>
-</div>
-<div id="sets" hidden></div>
-<div id="plan" hidden><h3>Mi sesión</h3><p>Usá los valores acordados con tu entrenador. Los campos vacíos quedan sin definir.</p><div id="queue"></div>
-<div class="libline"><button id="saveplan">Descargar sesión ↓</button><button id="undo" hidden>Deshacer cambio</button></div><small id="saved"></small></div>
-</div>
-<article id="viewer" tabindex="-1"></article>
-</div>
-<div class="libfoot"><p>Uso interno · Las fuentes contextualizan cada familia. Falta contrastar los videos con las fichas y recibir el dictamen de Claude. El material se infiere del nombre. Las rutinas son ejemplos para explorar, sin dosis prescritas.</p>
-<button data-contact="Evaluación física" class="button dark">Consultar con Luis ↗</button></div>
-</div></section>
-<section class="section journal" id="journal"><div class="wrap"><div class="section-head"><div><span class="eyebrow">02 / Universo Periodístico</span><h2>Entrená con criterio.</h2></div><p>Una pregunta de la vida diaria o de la cancha. Qué estudiaron los investigadores, qué aprendimos y cómo aplicarlo a tu semana.</p></div>
+  <section id="rutinas" class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Rutinas / Una sesión por dentro</span><h2>¿Cómo entrenarías?</h2></div><p>Elegí tu objetivo y mirá un día de entrenamiento de ejemplo.</p></div><div class="pathbar" role="group" aria-label="Elegir un ejemplo"></div><div id="sampleContent" aria-live="polite"></div>
+  <p class="scope">Ejemplos para adultos sin lesiones. Tu plan se arma con tu encuesta y lo reviso yo antes de que lo recibas. Si sos menor, trabajamos con un adulto responsable. <button class="linkbutton" data-contact="Juvenil">Consultar por formación juvenil ↗</button></p></div></section>
+
+<section id="entrenador" aria-label="Entrenador / Coach"></section><section id="alumno" aria-label="Alumno / Student"></section><section class="section journal" id="journal"><div class="wrap"><div class="section-head"><div><span class="eyebrow">02 / Universo Periodístico</span><h2>Entrená con criterio.</h2></div><p>Una pregunta de la vida diaria o de la cancha. Qué estudiaron los investigadores, qué aprendimos y cómo aplicarlo a tu semana.</p></div>
 <div class="filters" role="group" aria-label="Filtrar artículos"><button class="filter active" data-filter="all" aria-pressed="true">Todos</button><button class="filter" data-filter="agenda" aria-pressed="false">Fuerza y hábitos</button><button class="filter" data-filter="comida" aria-pressed="false">Nutrición</button><button class="filter" data-filter="sprint" aria-pressed="false">Fútbol</button><button class="filter" data-filter="mediciones" aria-pressed="false">Mediciones</button><label class="sr-only" for="search">Buscar artículos</label><input class="search" id="search" type="search" placeholder="Buscar artículos…"></div><div class="article-grid" id="articlegrid"><button type="button" class="article" lang="es" data-read="primeros-metros" data-category="sprint mediciones"><div class="article-img"><svg viewBox="0 0 380 200" aria-hidden="true"><rect width="380" height="200" fill="#143c34"/><g fill="none" stroke="#d1f04d" stroke-width="5" stroke-linecap="round"><path d="M15 160L125 45M145 160L255 45M275 160L385 45M26 101H329l-25-24m25 24-25 24"/></g></svg></div><div class="meta"><span>Velocidad</span><span>Del dato al entrenamiento · 01</span></div><h3>¿Te ganan en la salida o cuando ya estás corriendo?</h3><p>Llegás tarde a una pelota a cinco metros, pero alcanzás al rival si la cancha se abre. ¿Qué parte de la carrera entrenamos el martes?</p></button><button type="button" class="article" lang="es" data-read="salto-y-potencia" data-category="sprint mediciones"><div class="article-img"><svg viewBox="0 0 380 200" aria-hidden="true"><rect width="380" height="200" fill="#233f31"/><g fill="none" stroke="#d1f04d" stroke-width="5" stroke-linecap="round"><path d="M25 163Q161 -119 320 163H25M160 162V48m-12 14 12-14 12 14"/></g></svg></div><div class="meta"><span>Potencia</span><span>Del dato al entrenamiento · 02</span></div><h3>Saltaste menos hoy. ¿Hay que cambiar la sesión?</h3><p>El lunes saltaste 38 cm. El jueves, después de dos prácticas intensas, llegaste a 35. Antes de agregar saltos, revisemos cómo llegaste a la prueba.</p></button><button type="button" class="article" lang="es" data-read="fuerza-relativa" data-category="agenda mediciones"><div class="article-img"><svg viewBox="0 0 380 200" aria-hidden="true"><rect width="380" height="200" fill="#142d29"/><g fill="none" stroke="#d1f04d" stroke-width="5" stroke-linecap="round"><path d="M44 100H336M80 58v84m20-99v114m180-114v114m20-99v84" stroke-width="13"/></g></svg></div><div class="meta"><span>Fuerza</span><span>Del dato al entrenamiento · 03</span></div><h3>¿Tenés que levantar el doble de tu peso?</h3><p>Pesás 70 kg y hacés sentadilla con 70. En hip thrust movés 105. ¿Ese 50 % de diferencia dice algo sobre qué ejercicio te falta entrenar?</p></button><button type="button" class="article" lang="es" data-read="energia-para-entrenar" data-category="comida agenda"><div class="article-img"><svg viewBox="0 0 380 200" aria-hidden="true"><rect width="380" height="200" fill="#28413d"/><g fill="none" stroke="#d1f04d" stroke-width="5" stroke-linecap="round"><path d="M18 105h82l35-63 47 119 38-88 26 32h110"/><circle cx="190" cy="100" r="87" opacity=".35"/></g></svg></div><div class="meta"><span>Nutrición</span><span>Del dato al entrenamiento · 04</span></div><h3>¿Te falta fuerza o llegás sin energía al gimnasio?</h3><p>Salís del trabajo a las seis, entrenás a las siete y desde el almuerzo solo tomaste mate. Hace dos semanas que la última serie se te hace cuesta arriba.</p></button><button type="button" class="article" lang="es" data-read="repetir-sprints" data-category="sprint mediciones"><div class="article-img"><svg viewBox="0 0 380 200" aria-hidden="true"><rect width="380" height="200" fill="#192d29"/><g fill="none" stroke="#d1f04d" stroke-width="5" stroke-linecap="round"><path d="M38 150v-110" stroke-width="22"/><path d="M98 150v-101" stroke-width="22"/><path d="M158 150v-92" stroke-width="22"/><path d="M218 150v-83" stroke-width="22"/><path d="M278 150v-74" stroke-width="22"/><path d="M338 150v-65" stroke-width="22"/></g></svg></div><div class="meta"><span>Resistencia</span><span>Del dato al entrenamiento · 05</span></div><h3>Ganás la primera pelota. ¿Y la tercera?</h3><p>El domingo llegaste primero al pase largo. Volviste a defender y, cuando tocó salir otra vez, sentiste que te quedabas sin piernas.</p></button><button class="article" data-read="pesas-o-carrera" data-category="agenda sprint"><div class="article-img"><svg viewBox="0 0 380 200" aria-hidden="true"><rect width="380" height="200" fill="#10281e"/><g fill="none" stroke="#829c86" stroke-width="2" transform="rotate(-25 190 100)"><rect x="-150" y="12" width="505" height="176" rx="88"/><rect x="-150" y="26" width="491" height="148" rx="74"/><rect x="-150" y="40" width="477" height="120" rx="60"/><path d="M250 12v28m0 120v28" stroke="white" stroke-width="5"/></g><g transform="rotate(-25 190 100)" fill="#d6f564"><rect x="69" y="93" width="242" height="14" rx="5"/><rect x="88" y="70" width="17" height="60" rx="5"/><rect x="111" y="54" width="24" height="92" rx="6"/><rect x="245" y="54" width="24" height="92" rx="6"/><rect x="275" y="70" width="17" height="60" rx="5"/></g></svg></div><div class="meta"><span>Fuerza y fútbol</span><span>4 min</span></div><h3>¿Pesas o carrera primero? La respuesta empieza en la cancha</h3><p>Dos martes, veinte minutos de gimnasio y dos trabajos distintos en cancha. Cómo ajustar la fuerza si después toca resistencia o velocidad.</p></button><button class="article" data-read="rendimiento" data-category="mediciones"><div class="article-img"><svg viewBox="0 0 380 200" aria-hidden="true"><rect width="380" height="200" fill="#10281e"/><g stroke="#486152" fill="none"><path d="M0 35H380M0 100H380M0 165H380M55 0V200M190 0V200M325 0V200"/><circle cx="190" cy="100" r="65"/></g><path d="M0 139H68L98 98L126 127L182 51L211 105L256 79L283 100L334 45H380" fill="none" stroke="#d6f564" stroke-width="6"/><circle cx="334" cy="45" r="9" fill="white"/></svg></div><div class="meta"><span>Rendimiento deportivo</span><span>Guía interactiva</span></div><h3>¿Qué entrenar después de medir tu rendimiento?</h3><p>Ganaste velocidad en los primeros diez metros, pero llegás tarde a la tercera pelota. ¿Qué conviene trabajar ahora? Compará tus pruebas y elegí una prioridad para la próxima semana.</p></button><button class="article" data-category="mediciones" data-read="velocidad-media"><div class="article-img"><svg aria-hidden="true" viewBox="0 0 380 200"><rect width="380" height="200" fill="#dbe5dc"/><g fill="none" stroke="#426547" stroke-width="4" stroke-linejoin="round"><path d="M45 65H335M45 100H335M45 135H335M74 50V150M306 50V150"/><path stroke-width="9" d="M75 100H239L219 80M239 100L219 120"/></g></svg></div><div class="meta"><span>Velocidad media</span><span>2 min</span></div><h3>¿Corrés más rápido o cambió la forma de medirlo?</h3><p>El martes hiciste 30 metros en 5 segundos. El viernes tardaste 4,8. Antes de atribuirle esas dos décimas al entrenamiento, te haría una pregunta. ¿Cuándo empezó a correr el reloj cada día?</p></button><button class="article" data-category="mediciones" data-read="tasa-de-sudoracion"><div class="article-img"><svg aria-hidden="true" viewBox="0 0 380 200"><rect width="380" height="200" fill="#233f31"/><g fill="none" stroke="#d1f04d" stroke-width="4" stroke-linejoin="round"><path d="M190 25Q134 96 142 124A50 50 0 0 0 238 124Q246 96 190 25Z"/><path stroke-width="7" d="M161 117Q163 142 187 145"/><path d="M90 112H122M258 112H290M96 136H124M256 136H284"/></g></svg></div><div class="meta"><span>Tasa de sudoración</span><span>2 min</span></div><h3>¿Cuánto sudás en una hora de entrenamiento?</h3><p>Saliste a entrenar con una botella de medio litro. La terminaste y, al volver, pesabas medio kilo menos. ¿Perdiste medio litro de sudor o un litro entero?</p></button><button class="article" data-category="mediciones" data-read="carga-de-sesion"><div class="article-img"><svg aria-hidden="true" viewBox="0 0 380 200"><rect width="380" height="200" fill="#dbe5dc"/><g fill="none" stroke="#426547" stroke-width="4" stroke-linejoin="round"><path d="M62 155H318"/><path stroke-width="30" d="M94 149V64M138 149V64M182 149V64M261 149V31"/><path stroke-dasharray="6 6" d="M65 41H212"/></g></svg></div><div class="meta"><span>Carga de sesión</span><span>2 min</span></div><h3>¿Puede exigirte tanto media hora como una hora entera?</h3><p>El lunes entrenaste fuerza durante una hora a un ritmo cómodo. El miércoles jugaste media hora de fútbol y terminaste agotado. ¿Cómo registrarías esa diferencia en tu semana?</p></button><button class="article" data-category="mediciones" data-read="gasto-en-reposo"><div class="article-img"><svg aria-hidden="true" viewBox="0 0 380 200"><rect width="380" height="200" fill="#233f31"/><g fill="none" stroke="#d1f04d" stroke-width="4" stroke-linejoin="round"><circle cx="190" cy="100" r="67"/><path stroke-width="6" d="M62 101H145L163 80L185 135L209 57L226 101H318"/></g></svg></div><div class="meta"><span>Gasto en reposo</span><span>2 min</span></div><h3>¿Las calorías que gastás en reposo son las que deberías comer?</h3><p>Cargaste tus datos y la pantalla dice 1.377 kcal por día. Si hoy tenés gimnasio y mañana descansás, ¿por qué la calculadora te devuelve el mismo número?</p></button><button class="article" data-category="agenda" data-read="agenda"><div class="article-img"><svg aria-hidden="true" viewBox="0 0 380 200"><rect width="380" height="200" fill="#dbe5dc"/><g stroke="#4f7054" stroke-width="2" fill="none"><rect x="95" y="28" width="188" height="145" rx="12"/><path d="M95 65H283M131 13v28m110-28v28" stroke-width="6"/><path d="M108 99H270M108 130H270M147 73V162M187 73V162M227 73V162" opacity=".5"/></g><rect x="151" y="74" width="32" height="22" rx="3" fill="#344f37"/><rect x="231" y="107" width="32" height="19" rx="3" fill="#344f37"/></svg></div><div class="meta"><span>Fuerza y hábitos</span><span>3 min</span></div><h3>¿Qué hago si solo tengo dos días para entrenar?</h3><p>Cómo planificar una semana complicada y decidir qué mantener si cambia tu horario.</p><span class="textlink">Leer artículo <span>↗</span></span></button><button class="article" data-category="comida" data-read="comida"><div class="article-img"><svg aria-hidden="true" viewBox="0 0 380 200"><rect width="380" height="200" fill="#273b2c"/><circle cx="188" cy="99" r="77" fill="none" stroke="#90a08a" stroke-width="1.5"/><circle cx="188" cy="99" r="61" stroke="#d1f04d" stroke-width="3" fill="none"/><path d="M188 51V99L224 118" fill="none" stroke="#d1f04d" stroke-width="7" stroke-linecap="round"/><path d="M73 67V145M64 46V80Q73 96 82 80V46M298 46V145M298 46Q277 69 283 96H298" fill="none" stroke="#eceee2" stroke-width="5"/></svg></div><div class="meta"><span>Nutrición y recuperación</span><span>2 min</span></div><h3>Después del partido, ¿qué conviene organizar primero?</h3><p>La comida, el viaje de vuelta y la próxima práctica en una misma conversación.</p><span class="textlink">Leer artículo <span>↗</span></span></button><button class="article" data-category="sprint" data-read="sprint"><div class="article-img"><svg aria-hidden="true" viewBox="0 0 380 200"><rect width="380" height="200" fill="#d1f04d"/><g fill="none" stroke="#51643f" stroke-width="1.7"><rect x="56" y="23" width="266" height="154"/><circle cx="189" cy="100" r="34"/><path d="M189 23V177M56 59H96V141H56M322 59H282V141H322"/></g><path d="M85 136L148 68L235 65L277 44" fill="none" stroke="#1b341f" stroke-dasharray="8 5" stroke-width="5"/><path d="M256 41L281 42L267 62" fill="none" stroke="#1b341f" stroke-width="5"/><circle cx="85" cy="136" r="8" fill="#1b341f"/></svg></div><div class="meta"><span>Fútbol y preparación física</span><span>4 min</span></div><h3>¿Cuánto sprint hay en un reducido intenso?</h3><p>Qué mirar cuando un lateral termina agotado y querés saber cuánto corrió.</p><span class="textlink">Leer artículo <span>↗</span></span></button></div><p id="noarticles" hidden>Probá con otro término o elegí Todos.</p></div></section>
 <section class="section explore" id="explore">
         <div class="wrap">
@@ -2496,44 +2469,6 @@ body:has(#lcOrder[open]){overflow:hidden}
                 <button class="button secondary" id="sws-play" hidden>Reproducir video ↗</button>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="lab">
-        <div class="wrap">
-          <div class="section-head">
-            <div>
-              <span class="eyebrow">Herramientas gratuitas</span>
-              <h2>Mediciones</h2>
-            </div>
-            <p>Elegí qué querés conocer. Cada herramienta incluye un ejemplo y una guía para interpretar tu resultado.</p>
-          </div>
-          <div class="lab-grid"><button class="tool-card" data-read="rendimiento"><span class="tool-icon">Δ</span><h3>Evaluación del rendimiento deportivo</h3><p>Compará dos registros de velocidad, fuerza o salto y analizá seis sprints repetidos.</p><span class="textlink">Evaluar mi rendimiento</span></button>
-            <button class="tool-card" data-tool="speed">
-              <span class="tool-icon">v</span>
-              <h3>Velocidad media</h3>
-              <p>¿Estás corriendo más rápido? Compará tus tiempos en un mismo recorrido.</p>
-              <span class="textlink">Usar herramienta ↗</span>
-            </button>
-            <button class="tool-card" data-tool="hydration">
-              <span class="tool-icon">H₂O</span>
-              <h3>Tasa de sudoración</h3>
-              <p>¿Cuánto líquido perdés cuando entrenás? Conocerlo te ayuda a planificar la hidratación.</p>
-              <span class="textlink">Usar herramienta ↗</span>
-            </button>
-            <button class="tool-card" data-tool="load">
-              <span class="tool-icon">R×t</span>
-              <h3>Carga de sesión</h3>
-              <p>¿Qué tan exigente fue tu entrenamiento? Compará sesiones de distinta duración e intensidad.</p>
-              <span class="textlink">Usar herramienta ↗</span>
-            </button>
-            <button class="tool-card" data-tool="bmr">
-              <span class="tool-icon">kcal</span>
-              <h3>Gasto en reposo</h3>
-              <p>¿Cuánta energía usa tu cuerpo en reposo? Es una parte de tu gasto diario.</p>
-              <span class="textlink">Usar herramienta ↗</span>
-            </button>
           </div>
         </div>
       </section>
@@ -2628,7 +2563,6 @@ body:has(#lcOrder[open]){overflow:hidden}
             <h3>Universos</h3>
             <a href="#performance">Planes</a>
             <a href="#journal">Journal</a>
-            <a href="#lab">Lab</a>
             <a href="#explore">Explore</a>
             <a href="#projects">Projects</a>
           </div>
@@ -2845,12 +2779,12 @@ document.addEventListener('click', e => {
   }
 
   if (b.dataset.tool) {
-    calculator(b.dataset.tool);
+    location.href='https://luiscottepf.vercel.app/cuenta?lang='+(document.documentElement.lang||'es');
     return;
   }
   if (b.dataset.project) {
     let p = projects[b.dataset.project];
-    openDialog(heading('Projects / ' + p[1], p[0]) + `<p>${p[2]}</p><p class="fine">${p[3]}</p>${b.dataset.project === 'technology' ? '<a class="button dark" href="#lab" data-dismiss>Ver herramientas ↗</a>' : b.dataset.project === 'stadiums' ? '<a class="button dark" href="#explore" data-dismiss>Ver fondos de pantalla ↗</a>' : ''}`);
+    openDialog(heading('Projects / ' + p[1], p[0]) + `<p>${p[2]}</p><p class="fine">${p[3]}</p>${b.dataset.project === 'stadiums' ? '<a class="button dark" href="#explore" data-dismiss>Ver fondos de pantalla ↗</a>' : ''}`);
     return;
   }
   if (b.dataset.explore) {
@@ -2961,16 +2895,19 @@ paths[1][3]='Combinamos el trabajo de fuerza con tus salidas a correr, en bici o
 paths.push(['Salud y bienestar','Quiero sentirme mejor en mi día a día','¿Qué te gustaría poder hacer con más facilidad?','Partimos de tu rutina actual. Podemos empezar en casa, salir a caminar o combinar ambas opciones.','Casa y aire libre',[['Inicio','Movilidad y marcha suave'],['Fuerza','Levantarse de una silla y volver a sentarse'],['Empuje','Flexiones contra la pared'],['Caminata','Una vuelta a tu ritmo'],['Cierre','Contame cómo te sentiste']]],
 ['Resistencia y velocidad','Quiero sostener el ritmo y ganar velocidad','¿Querés sostener el ritmo, mejorar tu aceleración o alcanzar una velocidad máxima mayor?','Elegimos un espacio en campo, pista o parque. Según tu experiencia, adaptamos las distancias, el ritmo y las pausas.','Pista, campo o parque',[['Preparación','Caminata y movilidad en movimiento'],['Aceleración','Salidas cortas con recuperación completa'],['Velocidad máxima','Tramos lanzados tras una entrada progresiva'],['Resistencia','Tramos de trote alternados con caminata'],['Cierre','Caminata suave y registro del esfuerzo']]])
 paths.push(['Pre temporada','Prepararme para competir','¿Cuándo volvés a competir y cuántos días entrenás con tu equipo?','Adaptamos la sesión a tu deporte y a las semanas que quedan hasta la primera competencia.','Campo o gimnasio',[['Entrada en calor','Movilidad y desplazamientos progresivos'],['Aceleración','Salidas cortas con recuperación completa'],['Fuerza','Sentadilla y empuje con carga adaptada'],['Cierre','Registro del esfuerzo y la recuperación']]])
-const demoBlocks=[[["Activación","Puente de glúteos isométrico","3 × 20 s · peso corporal"],["Piernas","Sentadilla de copa","3 × 8 · mancuerna liviana"],["Empuje","Flexiones en banco","3 × 8 · peso corporal"],["Tronco","Bicho muerto","3 × 6 por lado · sin carga externa"]],[["Activación","Caminata lateral","2 × 10 pasos por lado · banda suave"],["Fuerza","Sentadilla de copa","3 × 8 · carga moderada"],["Bisagra","Peso muerto rumano","3 × 8 · dos mancuernas livianas"],["Tracción","Remo de pie","3 × 10 · banda media"],["Tronco","Press Pallof","3 × 8 por lado · banda suave"]],[["Activación","Movilidad y marcha técnica","2 × 10 m · peso corporal"],["Fuerza explosiva","Saltos verticales con pausa","3 × 3 · sin carga externa"],["Campo · aceleración","Salidas desde parado","3 × 10 m · sin lastre, recuperación completa"],["Campo · velocidad","Entrada progresiva y tramo lanzado","2 × 1 pasada de 10 m lanzados · sin lastre, recuperación completa"]],[["Inicio","Movilidad de tobillo","2 × 6 por lado · sin carga externa"],["Fuerza","Levantarse de una silla","2 × 8 · peso corporal"],["Empuje","Flexiones contra la pared","2 × 6 · peso corporal"],["Cierre","Caminata cómoda","2 × 5 min · sin lastre"]],[["Preparación","Marcha y movilidad","2 × 3 min · ritmo suave"],["Aceleración","Salidas progresivas","3 × 10 m · sin lastre, recuperación completa"],["Velocidad","Tramos lanzados tras una entrada progresiva","2 × 10 m lanzados · sin lastre, recuperación completa"],["Resistencia","Trote y caminata","2 × 3 repeticiones de 1 min de trote cómodo y 1 min caminando"]],[["Entrada en calor","Movilidad y desplazamientos","2 × 10 m · sin carga externa"],["Fuerza","Sentadilla de copa","3 × 6 · carga moderada"],["Empuje","Flexiones en banco","3 × 8 · peso corporal"],["Campo","Carrera a ritmo sostenido","2 × 3 pasadas de 30 s · esfuerzo moderado, 1 min de caminata entre pasadas"]]];
-const bar=document.querySelector('.pathbar')
-bar.innerHTML=[3,0,4,1,2,5].map(j=>'<button data-path="'+j+'" aria-pressed="false">'+paths[j][0]+'</button>').join('')
-const choose = (i) => {
- const path = [...paths[i]];path[4]=['Banco y mancuerna','Mancuernas y banda','Gimnasio y campo','Silla y pared','Pista, campo o parque','Banco, mancuerna y campo'][i];const reading=reads[['agenda','comida','sprint','agenda','velocidad-media','sprint'][i]];
- document.querySelectorAll('[data-path]').forEach(b=>b.setAttribute('aria-pressed',String(i===+b.dataset.path)));
- document.querySelector('#sampleContent').innerHTML='<div><span class="eyebrow">'+path[0]+'</span><h3>'+path[1]+'</h3><p>'+path[3]+'</p><strong>'+path[2]+'</strong><button type="button" class="button" data-contact="'+path[0]+'">Quiero mi rutina <span aria-hidden="true">↗</span></button><button type="button" class="related" data-read="'+reading.key+'"><small>Del blog</small>'+reading.title+' ↗</button></div><div class="day"><div class="daytop"><b>Sesión de ejemplo</b><span>'+path[4]+'</span></div>'+demoBlocks[i].map(([block,exercise,dose],j)=>'<div class="item dose"><small>0'+(j+1)+'</small><div><b>'+block+' · '+exercise+'</b><span>'+dose+'</span></div></div>').join('')+'<p class="doseNote">Por bloque · series × repeticiones, tiempo o distancia. Cargas ilustrativas. Adaptá el peso a tu técnica y experiencia.</p></div>';
-};
-document.querySelectorAll('[data-path]').forEach(b=>b.onclick=()=>choose(+b.dataset.path));
-choose(0);
+// Sesiones de ejemplo. Los datos los escribe herramientas/generar-muestras.cjs desde el motor: no se editan a mano.
+/*MUESTRAS*/const samples=[{"min":55,"place":["Gimnasio","Gym","Academia"],"blocks":[["mov",10,0,[[["Movilidad general, 4 o 5 movimientos","General mobility, 4 or 5 moves","Mobilidade geral, 4 ou 5 movimentos"],[2,5,"rep",1]]]],["act",45,0,[[["Puente de cadera a una pierna","Single-leg hip bridge","Ponte de quadril em uma perna"],[3,6,"rep",1]],[["Brazo y pierna contrarios","Bird dog","Perdigueiro"],[3,6,"rep",1]]]],["chain",150,7,[[["Peso muerto rumano con mancuernas","Dumbbell romanian deadlift","Terra romeno com halteres"],[3,6,"rep",0]],[["Salto vertical","Vertical jump","Salto vertical"],[3,3,"rep",0]],[["Swing con pesa rusa","Kettlebell swing","Swing com kettlebell"],[3,5,"rep",0]],[["Rebotes suaves de tobillo","Ankle bounces","Saltitos de tornozelo"],[3,6,"rep",0]]]],["str",120,7,[[["Press de pecho con mancuernas","Dumbbell bench press","Supino com halteres"],[3,6,"rep",0]]]]],"extra":[[["Vuelos laterales","Lateral raises","Elevação lateral"],[2,8,"rep",0]],[["Bíceps alternado","Alternating biceps curl","Rosca alternada"],[2,8,"rep",0]],[["Press Pallof","Pallof press","Pallof press"],[2,6,"rep",1]],[["Elevación de gemelos de pie","Standing calf raise","Elevação de panturrilhas em pé"],[2,6,"rep",0]],[["Abducción acostado con banda","Side-lying band abduction","Abdução deitado com elástico"],[2,6,"rep",1]]]},{"min":50,"place":["Mancuernas y bandas","Dumbbells and bands","Halteres e elásticos"],"blocks":[["mov",10,0,[[["Movilidad general, 4 o 5 movimientos","General mobility, 4 or 5 moves","Mobilidade geral, 4 ou 5 movimentos"],[2,5,"rep",1]]]],["act",45,0,[[["Sentadilla en pared + abducción con banda","Wall sit + band abduction","Agachamento na parede + abdução com elástico"],[3,20,"s",0]],[["Brazo y pierna contrarios","Bird dog","Perdigueiro"],[3,6,"rep",1]]]],["chain",150,7,[[["Sentadilla de copa","Goblet squat","Agachamento goblet"],[3,6,"rep",0]],[["Salto vertical","Vertical jump","Salto vertical"],[3,3,"rep",0]],[["Swing con banda","Banded swing","Swing com elástico"],[3,5,"rep",0]],[["Rebotes suaves de tobillo","Ankle bounces","Saltitos de tornozelo"],[3,6,"rep",0]]]],["str",105,7,[[["Remo con banda de pie","Standing band row","Remada em pé com elástico"],[3,10,"rep",0]]]]],"extra":[[["Estocada hacia atrás","Reverse lunge","Avanço para trás"],[3,8,"rep",1]],[["Vuelos laterales","Lateral raises","Elevação lateral"],[2,8,"rep",0]],[["Bíceps alternado","Alternating biceps curl","Rosca alternada"],[2,8,"rep",0]]]},{"min":50,"place":["Gimnasio","Gym","Academia"],"blocks":[["mov",10,0,[[["Movilidad general, 4 o 5 movimientos","General mobility, 4 or 5 moves","Mobilidade geral, 4 ou 5 movimentos"],[2,5,"rep",1]]]],["act",45,0,[[["Serratos con banda","Banded serratus","Serráteis com elástico"],[3,6,"rep",0]],[["Brazo y pierna contrarios","Bird dog","Perdigueiro"],[3,6,"rep",1]]]],["chain",150,6,[[["Sentadilla con barra","Barbell squat","Agachamento com barra"],[3,6,"rep",0]],[["Dos saltos largos seguidos","Double broad jump","Dois saltos longos seguidos"],[3,3,"rep",0]],[["Puente de cadera explosivo","Explosive hip bridge","Ponte de quadril explosiva"],[3,4,"rep",0]],[["Zancadas con salto","Forward bounds","Passadas com salto"],[3,3,"rep",1]]]],["pair",120,6,[[["Press plano","Bench press","Supino reto"],[3,6,"rep",0]],[["Lanzamiento de pelota al piso","Medicine ball slam","Arremesso de bola no chão"],[3,5,"rep",0]]]]],"extra":[[["Tríceps en polea con barra","Cable bar pushdown","Tríceps na polia com barra"],[2,8,"rep",0]],[["Vuelo frontal","Front raise","Elevação frontal simples"],[2,8,"rep",0]],[["Plancha lateral","Side plank","Prancha lateral"],[2,10,"s",1]]]},{"min":40,"place":["Casa","Home","Casa"],"blocks":[["mov",10,0,[[["Movilidad general, 4 o 5 movimientos","General mobility, 4 or 5 moves","Mobilidade geral, 4 ou 5 movimentos"],[2,5,"rep",1]]]],["act",45,0,[[["Sentadilla en pared + abducción con banda","Wall sit + band abduction","Agachamento na parede + abdução com elástico"],[2,20,"s",0]],[["Brazo y pierna contrarios","Bird dog","Perdigueiro"],[2,6,"rep",1]]]],["str",120,6,[[["Sentarse y levantarse de silla","Chair sit-to-stand","Sentar e levantar da cadeira"],[3,5,"rep",0]],[["Remo con mochila","Backpack row","Remada com mochila"],[3,5,"rep",0]]]]],"extra":[[["Vuelos laterales","Lateral raises","Elevação lateral"],[2,8,"rep",0]],[["Bíceps alternado","Alternating biceps curl","Rosca alternada"],[2,8,"rep",0]],[["Abducción acostado con banda","Side-lying band abduction","Abdução deitado com elástico"],[2,6,"rep",1]],[["Plancha alta","High plank","Prancha alta"],[2,10,"s",0]]]},{"min":75,"place":["Gimnasio y pista","Gym and track","Academia e pista"],"blocks":[["mov",10,0,[[["Movilidad general, 4 o 5 movimientos","General mobility, 4 or 5 moves","Mobilidade geral, 4 ou 5 movimentos"],[2,5,"rep",1]]]],["act",45,0,[[["Puente de cadera a una pierna","Single-leg hip bridge","Ponte de quadril em uma perna"],[2,6,"rep",1]],[["Press Pallof","Pallof press","Pallof press"],[2,6,"rep",1]]]],["mix",90,5,[[["Hip thrust con mancuerna","Dumbbell hip thrust","Elevação pélvica com halter"],[3,6,"rep",0]],[["Press de pecho con mancuernas","Dumbbell bench press","Supino com halteres"],[3,6,"rep",0]],[["Press landmine con rotación","Landmine rotational press","Press landmine com rotação"],[3,3,"rep",0]]]],["run",60,0,[[["Trote suave continuo","Easy continuous jog","Trote leve contínuo"],[1,10,"min",0]],[["Pasadas de carrera a ritmo fuerte","Fast running intervals","Tiros de corrida em ritmo forte"],[6,60,"s",0]]]]],"extra":[[["Bíceps alternado","Alternating biceps curl","Rosca alternada"],[2,8,"rep",0]],[["Tríceps en polea con barra","Cable bar pushdown","Tríceps na polia com barra"],[2,8,"rep",0]],[["Curl de isquios con fitball","Stability ball hamstring curl","Flexão de joelhos na bola suíça"],[2,6,"rep",0]],[["Plancha lateral","Side plank","Prancha lateral"],[2,10,"s",1]]]},{"min":50,"place":["Gimnasio y campo","Gym and pitch","Academia e campo"],"blocks":[["mov",10,0,[[["Movilidad general, 4 o 5 movimientos","General mobility, 4 or 5 moves","Mobilidade geral, 4 ou 5 movimentos"],[2,5,"rep",1]]]],["act",45,0,[[["Bisagra de cadera activando la espalda","Hip hinge with lat activation","Dobradiça de quadril ativando as costas"],[3,6,"rep",0]],[["Press Pallof","Pallof press","Pallof press"],[3,6,"rep",1]]]],["mix",90,6,[[["Hip thrust","Hip thrust","Elevação pélvica"],[3,6,"rep",0]],[["Remo con mancuernas, boca abajo en banco","Seal row with dumbbells","Remada com halteres deitado no banco"],[3,6,"rep",0]],[["Salto vertical","Vertical jump","Salto vertical"],[3,3,"rep",0]]]],["run",45,0,[[["Pasadas en recta","Straight-line strides","Tiros em linha reta"],[2,20,"m",0]]]]],"extra":[[["Vuelo frontal","Front raise","Elevação frontal simples"],[2,8,"rep",0]],[["Caminata con banda","Band walk","Caminhada com elástico"],[2,8,"rep",1]],[["Bíceps alternado","Alternating biceps curl","Rosca alternada"],[2,6,"rep",0]],[["Bicho muerto","Dead bug","Inseto morto"],[2,6,"rep",1]]]}]/*FIN MUESTRAS*/
+{const L={en:1,'pt-BR':2}[(()=>{try{return localStorage.getItem('lcLang')}catch{}})()]||0,T=(...v)=>v[L]
+const titles={mov:T('Movilidad','Mobility','Mobilidade'),act:T('Activación y zona media','Activation and core','Ativação e core'),chain:T('Fuerza y potencia','Strength and power','Força e potência'),pair:T('Fuerza y potencia','Strength and power','Força e potência'),str:T('Fuerza','Strength','Força'),mix:T('Fuerza y potencia','Strength and power','Força e potência'),run:T('Para cerrar','To finish','Para fechar')}
+const units={rep:'',s:' s',min:' min',m:' m'},dose=(s,r,u,side)=>(s>1?s+' × ':'')+r+units[u]+(side?' '+T('por lado','per side','por lado'):'')
+const pause=s=>s>=60?Math.floor(s/60)+' min'+(s%60?' '+s%60+' s':''):s+' s'
+const line=x=>'<li><b>'+x[0][L]+'</b><span>'+dose(...x[1])+'</span></li>'
+const box=([kind,rest,rpe,list])=>'<section class="smp '+kind+'"><h4>'+titles[kind]+(rpe?'<small>'+T('Esfuerzo ','Effort ','Esforço ')+rpe+T(' de 10',' out of 10',' de 10')+'</small>':'')+'</h4>'+(kind==='chain'?'<p>'+T('Método francés: los hacés seguidos y después descansás ','French contrast: do them back to back, then rest ','Método francês: faça em sequência e depois descanse ')+pause(rest)+'.</p>':kind==='pair'?'<p>'+T('Uno detrás del otro. Después descansás ','One after the other. Then rest ','Um depois do outro. Depois descanse ')+pause(rest)+'.</p>':'')+'<ul>'+list.map(line).join('')+'</ul></section>'
+document.querySelector('.pathbar').innerHTML=[3,0,4,1,2,5].map(j=>'<button data-path="'+j+'" aria-pressed="false">'+paths[j][0]+'</button>').join('')
+var choose=i=>{const path=paths[i],s=samples[i],reading=reads[['agenda','comida','sprint','agenda','velocidad-media','sprint'][i]];if(!s)return
+ document.querySelectorAll('[data-path]').forEach(b=>b.setAttribute('aria-pressed',String(i===+b.dataset.path)))
+ document.querySelector('#sampleContent').innerHTML='<div><span class="eyebrow">'+path[0]+'</span><h3>'+path[1]+'</h3><p>'+path[3]+'</p><strong>'+path[2]+'</strong><button type="button" class="button" data-contact="'+path[0]+'">'+T('Quiero mi rutina','I want my routine','Quero meu treino')+' <span aria-hidden="true">↗</span></button><button type="button" class="related" data-read="'+reading.key+'"><small>'+T('Del blog','From the blog','Do blog')+'</small>'+reading.title+' ↗</button></div><div class="day"><div class="daytop"><b>'+T('Un día de ejemplo','A sample day','Um dia de exemplo')+'</b><span>'+T('Unos ','About ','Cerca de ')+s.min+' min · '+s.place[L]+'</span></div>'+s.blocks.filter(b=>b[0]!=='run').map(box).join('')+'<details class="smpMore"><summary>'+T('Accesorios','Accessory work','Acessórios')+' · '+s.extra.length+T(' ejercicios',' exercises',' exercícios')+'</summary><ul>'+s.extra.map(line).join('')+'</ul></details>'+s.blocks.filter(b=>b[0]==='run').map(box).join('')+'<p class="doseNote">'+T('Series × repeticiones. En tu plan sumamos el peso, el video de cada ejercicio y los cambios semana a semana.','Sets × reps. Your plan adds the weight, a video for each exercise and week-by-week changes.','Séries × repetições. Seu plano inclui a carga, o vídeo de cada exercício e as mudanças semana a semana.')+'</p></div>'}
+document.querySelectorAll('[data-path]').forEach(b=>b.onclick=()=>choose(+b.dataset.path));choose(0)}
 function createRequest(origin){
  const goals=[...paths.map(p=>p[0]),'Evaluación física','Hábitos y nutrición','Formación juvenil'];
  const days=['lunes','martes','miércoles','jueves','viernes','sábado','domingo'];
@@ -3067,26 +3004,15 @@ document.addEventListener('click',event=>{
  const article=reads[link.dataset.read];
  if(location.hash!=='#leer-'+link.dataset.read)location.hash='leer-'+link.dataset.read;
  if(article.tool){
- openDialog(heading('Blog · '+article.tag,article.title)+'<div class="reading"><p class="standfirst">'+article.lead+'</p>'+article.body+'</div><button class="button dark" data-tool="'+article.tool+'">'+lcEdition.T('Calcular','Calculate','Calcular')+' · '+article.tag+' ↗</button>');
+ openDialog(heading('Blog · '+article.tag,article.title)+'<div class="reading"><p class="standfirst">'+article.lead+'</p>'+article.body+'</div><button class="button dark" data-tool="'+article.tool+'">'+lcEdition.T('Calcularlo en la app','Calculate it in the app','Calcular no app')+' ↗</button>');
  $('.dialog-close').focus({preventScroll:true});return
  }
- openDialog(heading('Journal · '+article.tag,article.title)+'<div class="reading"><p class="standfirst">'+article.lead+'</p>'+article.body+'</div><button type="button" class="button dark" data-contact="'+(link.matches('.related')?paths[Number(document.querySelector('[data-path][aria-pressed=true]').dataset.path)][0]:article.path)+'">'+lcEdition.T('Consultar por mi plan','Ask about my plan','Conversar sobre meu plano')+' ↗</button>');$('.dialog-close').focus({preventScroll:true});
+ openDialog(heading('Journal · '+article.tag,article.title)+'<div class="reading"><p class="standfirst">'+article.lead+'</p>'+article.body+'</div><button type="button" class="button dark" data-contact="'+article.path+'">'+lcEdition.T('Consultar por mi plan','Ask about my plan','Conversar sobre meu plano')+' ↗</button>');$('.dialog-close').focus({preventScroll:true});
  }
 });
 reads["pesas-o-carrera"]={"title":"¿Pesas o carrera primero? La respuesta empieza en la cancha","lead":"Tenés una hora para entrenar y te toca hacer fuerza y correr. En el fútbol, mi primera decisión es empezar por la fuerza. La segunda, y la que más cambia la sesión, es saber qué les espera a los jugadores cuando salgan del gimnasio.","body":"<p><small>Por Luis Cotté · 19 de diciembre de 2026</small></p><h3>La pregunta que hago antes de elegir los ejercicios</h3>\n<p>Imaginá dos martes de entrenamiento. En los dos, el plantel tiene veinte minutos de gimnasio antes de pisar el césped. El primer martes hay bloques de carrera para sostener el ritmo. El segundo hay pasadas de velocidad máxima con pausas largas. ¿Usarías esos veinte minutos de la misma manera?</p>\n<p>En mi planificación, primero miro la carga prevista en el campo. Según el objetivo del día, decido cuánto trabajo de fuerza hacer en el gimnasio y cuándo conviene combinar fuerza explosiva y pliometría, por ejemplo, con saltos. Para tomar esa decisión me interesa tanto lo que se hace adentro como la calidad con la que quiero que el futbolista entrene afuera.</p>\n<p>El mismo problema aparece si jugás con amigos, trabajás todo el día y llegás al club con el tiempo justo. Antes de acomodar las pesas y la carrera en la hora que te queda, elegí qué querés mejorar.</p>\n<h3>Qué cambia cuando empezás por las pesas</h3>\n<p>Si tu prioridad es ganar fuerza en las piernas, hay una buena razón para arrancar por ahí. <a href=\"https://doi.org/10.1007/s40279-017-0784-1\" target=\"_blank\" rel=\"noopener noreferrer\">Lee Eddens y sus colegas</a> reunieron diez estudios en adultos sanos que combinaron fuerza y resistencia en una misma sesión durante al menos cinco semanas. Compararon los dos órdenes posibles.</p>\n<p>En promedio, quienes hicieron primero las pesas mejoraron más la fuerza dinámica de las piernas. Pensá en la carga que podés mover al levantarte de una sentadilla. Para la capacidad aeróbica máxima, en cambio, la revisión no encontró una ventaja clara de empezar por una tarea u otra.</p>\n<p>Hay una diferencia entre preguntar cuánto peso vas a poder mover después de varias semanas y preguntar cómo vas a correr hoy cuando salgas del gimnasio. Esos estudios ayudan a responder la primera pregunta. Para la segunda, hace falta mirar la sesión.</p>\n<h3>¿Y qué pasó cuando lo probaron con futbolistas?</h3>\n<p><a href=\"https://doi.org/10.1055/s-0033-1334969\" target=\"_blank\" rel=\"noopener noreferrer\">McGawley y Andersson</a> estudiaron a 18 futbolistas profesionales y semiprofesionales durante cinco semanas de pretemporada. Tres veces por semana, nueve hacían primero carreras de alta intensidad y después fuerza y potencia. Los otros nueve invertían el orden.</p>\n<p>Al terminar, el conjunto de los jugadores había mejorado en pruebas de diez metros, sprints repetidos, agilidad y resistencia intermitente. Los investigadores no detectaron diferencias claras en las mejoras entre los dos grupos.</p>\n<p>¿Entonces da lo mismo? Con nueve jugadores por grupo y cinco semanas de trabajo, sería apresurado afirmarlo. También sería un error prometerle a un futbolista que va a ganar esos primeros diez metros por el solo hecho de levantar pesas antes de correr.</p>\n<h3>Dos maneras de preparar la salida al campo</h3>\n<p>Hay otro dato que me interesa cuando toca trabajar la explosividad. <a href=\"https://doi.org/10.1007/s40279-021-01587-7\" target=\"_blank\" rel=\"noopener noreferrer\">Schumann y colaboradores</a> analizaron 43 estudios con 1.090 adultos sanos. Esta vez la comparación fue entre hacer fuerza sola y hacer el mismo trabajo de fuerza sumando ejercicio aeróbico.</p>\n<p>Las mejoras de fuerza máxima y tamaño muscular fueron similares en promedio. En fuerza explosiva, la capacidad de producir fuerza rápidamente, la mejora fue menor al combinar ambos trabajos. Esa diferencia se observó con más claridad cuando se hacían en la misma sesión. El análisis no evaluó qué secuencia de saltos conviene usar antes de correr a máxima velocidad.</p>\n<p>Volvamos a los dos martes. Así podría resolverlos en la práctica.</p>\n<p><strong>Día de resistencia.</strong> Si el equipo tiene varios bloques de carrera, puedo empezar con ejercicios de fuerza que los jugadores ya conocen. Antes de sumar otra serie, reviso cuánto trabajo de piernas queda en el campo. Después miro si pudieron sostener el ritmo previsto hasta el último bloque.</p>\n<p><strong>Día de velocidad.</strong> Si la prioridad es correr a máxima velocidad, puedo elegir un bloque breve de fuerza explosiva y saltos con recuperación entre intentos. En la pista o en la cancha, distingo las salidas para trabajar la aceleración de los tramos lanzados, donde el jugador ya viene ganando velocidad antes de entrar en la zona que vamos a medir.</p>\n<p>Son dos ejemplos de planificación. La elección puede cambiar con la carga de la semana, los minutos jugados y la cercanía del próximo partido.</p>\n<h3>Si hoy tenés una hora</h3>\n<p>Si querés ganar fuerza y el trote es complementario, probá distribuir el tiempo en diez minutos de entrada en calor, treinta de fuerza y veinte de trote cómodo. Es un ejemplo para organizarte. Si hoy tenés que hacer pasadas rápidas con el equipo, revisá primero con tu preparador qué trabajo de gimnasio encaja en esa práctica.</p>\n<p>Cuando termines, anotá qué hiciste en el gimnasio y si pudiste cumplir el objetivo de campo. Si la última serie de pesas sale cada vez mejor pero nunca llegás al ritmo acordado en la cancha, ya tenés una pregunta para la próxima semana. ¿Qué pasa si recortás una serie y volvés a comparar?</p>\n<h3>Referencias científicas</h3>\n<p><a href=\"https://doi.org/10.1007/s40279-017-0784-1\" target=\"_blank\" rel=\"noopener noreferrer\">Eddens, van Someren y Howatson (2018). The Role of Intra-Session Exercise Sequence in the Interference Effect: A Systematic Review with Meta-Analysis. Sports Medicine.</a></p>\n<p><a href=\"https://doi.org/10.1055/s-0033-1334969\" target=\"_blank\" rel=\"noopener noreferrer\">McGawley y Andersson (2013). The Order of Concurrent Training Does Not Affect Soccer-Related Performance Adaptations. International Journal of Sports Medicine.</a></p>\n<p><a href=\"https://doi.org/10.1007/s40279-021-01587-7\" target=\"_blank\" rel=\"noopener noreferrer\">Schumann y colaboradores (2022). Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function: An Updated Systematic Review and Meta-Analysis. Sports Medicine.</a></p>","tag":"Fuerza y fútbol","key":"pesas-o-carrera","path":"Fútbol competitivo"};
 reads.rendimiento={"title":"¿Qué entrenar después de medir tu rendimiento?","lead":"Ganaste velocidad en los primeros diez metros, pero llegás tarde a la tercera pelota. ¿Qué conviene trabajar ahora? Compará tus pruebas y elegí una prioridad para la próxima semana.","body":"<h3>Una pelota dividida, dos preguntas</h3>\n<p>Para llegar primero a una pelota cercana importa cómo acelerás. Para volver a hacerlo después de varias jugadas también importa cómo repetís el esfuerzo. Un solo tiempo no responde las dos preguntas. Empezá por la acción que querés mejorar en la cancha.</p>\n<h3>1. Compará dos registros</h3>\n<p>Repetí el calentamiento, el descanso, la superficie y el método de medición. Usá el mismo criterio para los dos días, por ejemplo el mejor de tres intentos. Si cambiaste de cronómetro manual a fotocélulas, empezá una serie nueva.</p>\n<form class=\"lcEval\" data-eval=\"pair\">\n<label>Prueba<select name=\"metric\"><option>10 m desde parado (s)</option><option>10 m lanzados (s)</option><option>Salto con contramovimiento · CMJ (cm)</option><option>Salto desde pausa · SJ (cm)</option><option>Salto horizontal (cm)</option><option>Fuerza relativa (kg/kg)</option><option>Fuerza reactiva · RSI (m/s)</option></select></label>\n<p class=\"lcHint\">Usá la misma posición de salida y el mismo criterio para activar el reloj.</p>\n<div class=\"lcFields\"><label>Anterior<input type=\"number\" step=\"any\" min=\"0.001\" inputmode=\"decimal\" required name=\"old\"></label><label>Actual<input type=\"number\" step=\"any\" min=\"0.001\" inputmode=\"decimal\" required name=\"now\"></label></div>\n<button type=\"submit\">Comparar registros</button><button type=\"button\" data-example>Probar ejemplo</button><output aria-live=\"polite\"></output></form>\n<p>Si pasás de 1,80 a 1,74 s en 10 m, tardaste un 3,33 % menos. Esa diferencia describe dos intentos. Para atribuirla al entrenamiento, repetí la prueba y comparala con la variación que solés tener de un día a otro.</p>\n<h3>2. ¿Podés sostener tu velocidad?</h3>\n<p>Si ya hiciste esta prueba con tu preparador, cargá los seis tiempos en orden. Cada repetición cubre 20 m de ida y 20 m de vuelta, con 20 s de recuperación entre repeticiones. El giro también influye en el resultado.</p>\n<form class=\"lcEval\" data-eval=\"six\"><div class=\"lcFields lcSix\"></div><button type=\"submit\">Analizar los seis tiempos</button><button type=\"button\" data-example>Probar ejemplo</button><output aria-live=\"polite\"></output></form>\n<p>El descenso porcentual se calcula como (tiempo medio ÷ mejor tiempo − 1) × 100. Mirá primero el mejor tiempo y el promedio. El porcentaje es más variable y puede bajar simplemente porque arrancaste más lento. No usaría un 3 % como frontera entre niveles.</p>\n<h3>3. Qué nos dice la evidencia</h3>\n<p>En una <a href=\"https://pubmed.ncbi.nlm.nih.gov/28301441/\" target=\"_blank\" rel=\"noopener\">muestra de futbolistas de élite</a>, el promedio en 10 m fue de 1,72 s. Una <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11467003/\" target=\"_blank\" rel=\"noopener\">revisión de fuerza y potencia</a> encontró medias de CMJ entre 33,6 y 57,2 cm en 54 estudios de profesionales adultos varones. Son medias de grupos, no requisitos para jugar ni metas para chicos de 11 a 14 años.</p>\n<p>La <a href=\"https://pubmed.ncbi.nlm.nih.gov/18415931/\" target=\"_blank\" rel=\"noopener\">prueba de seis sprints</a> se estudió en fútbol. Una <a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220982\" target=\"_blank\" rel=\"noopener\">revisión de las pruebas de velocidad</a> explica por qué conviene interpretar con cautela la pérdida porcentual.</p>\n<h3>4. Del resultado al entrenamiento</h3>\n<p><strong>Si te cuesta arrancar.</strong> Si en varias mediciones empeoran los 10 m desde parado y se mantienen los lanzados, revisá la salida. En una sesión en la que llegues descansado, practicá aceleraciones breves con recuperación completa. Filmá los primeros apoyos y revisá la dirección del empuje.</p>\n<p><strong>Si ganás fuerza y el salto sigue igual.</strong> Revisá primero si cambiaste la profundidad o el uso de brazos. Si el patrón se repite, conversá con tu preparador sobre combinar la fuerza con saltos de calidad y aterrizajes controlados. Hay evidencia sobre <a href=\"https://pubmed.ncbi.nlm.nih.gov/31810063/\" target=\"_blank\" rel=\"noopener\">pliometría en futbolistas adultos</a>, con efectos que varían según la prueba.</p>\n<p><strong>Si llegás primero una vez y después te cuesta repetir.</strong> Si tu mejor tiempo se mantiene y el promedio empeora, revisá el descanso, la carga de partidos y cómo frenás en el giro. Si descartás fatiga acumulada y el problema persiste, trabajá secuencias cortas de esfuerzos repetidos dentro de la semana, ajustando las pausas con tu preparador.</p>\n<p><strong>Cerrá el ciclo.</strong> Elegí una situación de juego, anotá qué vas a cambiar y fijá una fecha para volver a medir en condiciones comparables. Además del cronómetro, mirá si ahora llegás a esa tercera pelota. Ese es el dato que le da sentido al trabajo.</p>\r\n","tag":"Rendimiento deportivo","path":"Fútbol competitivo","key":"rendimiento"};
-Object.assign(reads,{"primeros-metros":{"key":"primeros-metros","title":"¿Te ganan en la salida o cuando ya estás corriendo?","tag":"Velocidad","path":"Fútbol competitivo","body":"<h3>Dos formas de recorrer diez metros</h3><p>Si salís desde quieto, el reloj incluye lo que tardás en acelerar. Si ya venís corriendo cuando cruzás la primera marca, medís un tramo lanzado. Hacerlo en un segundo equivale a 36 km/h de promedio en ese tramo. La velocidad máxima instantánea es otra medición.</p><p>En un grupo de futbolistas de élite, la media desde la salida fue de 1,72 ± 0,09 segundos en 10 m. Antes de compararte, mirá cuándo arrancó el reloj. Una fotocélula y un amigo con el celular pueden contar historias distintas.</p><h3>Cómo lo llevamos al campo</h3><p>Imaginá que jugás de lateral. Llegás bien cuando perseguís al extremo, pero perdés el primer paso cuando cambia de dirección. Primero observamos si tardás en leer el pase. Después comparamos salidas con una señal conocida y con una señal inesperada.</p><p>Si también te cuesta arrancar con la señal conocida, en un día de velocidad hacemos primero un bloque breve de fuerza explosiva y saltos de baja dosis. En cancha ensayamos salidas de cinco metros con pausa completa. Si lo que se demora es la lectura, usamos la pelota y un compañero que decide hacia dónde jugar.</p><h3>Volvé a mirar la primera jugada</h3><p>Repetí la salida con el mismo piso, calzado, señal y sistema de cronometraje. ¿Acortaste la distancia al rival antes del segundo apoyo? Esa observación complementa el tiempo.</p><p><a href=\"#rutinas\" data-example-cotte=\"2\">Ver sesión de ejemplo · Fútbol competitivo →</a></p><h3>Fuentes</h3><p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pubmed.ncbi.nlm.nih.gov/28301441/\">Aceleración en futbolistas de élite</a> · <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220982\">Pruebas de velocidad en fútbol · PLOS ONE</a></p>","lead":"Llegás tarde a una pelota a cinco metros, pero alcanzás al rival si la cancha se abre. ¿Qué parte de la carrera entrenamos el martes?"},"salto-y-potencia":{"key":"salto-y-potencia","title":"Saltaste menos hoy. ¿Hay que cambiar la sesión?","tag":"Potencia","path":"Fútbol competitivo","body":"<h3>Lo que esconde un número</h3><p>En el salto con contramovimiento (CMJ) bajás y subís sin pausa. En el salto desde sentadilla (SJ) salís de una posición sostenida. Si una vez usaste los brazos y otra dejaste las manos en la cintura, cambiaste la prueba.</p><p>Una revisión de 54 estudios encontró medias de CMJ de 33,6 a 57,2 cm en futbolistas profesionales adultos varones. Son promedios de grupos. Usar 60 cm como requisito para jugar en primera deja afuera buena parte de lo que se observa en cancha.</p><h3>El jueves del ejemplo</h3><p>Revisamos juntos la entrada en calor, el dispositivo, la posición de los brazos y el momento de la semana. Si todo coincide, preguntamos por sueño, molestias y minutos jugados. Una diferencia de tres centímetros aislada todavía puede ser variación habitual.</p><p>Si además las piernas se sienten pesadas y las caídas pierden control, reducimos los contactos de pliometría y practicamos aterrizajes sencillos. Si el salto vuelve a tu rango habitual y estás recuperado, mantenemos el trabajo explosivo previsto antes del campo.</p><h3>Qué anotar en la próxima medición</h3><p>Guardá los intentos y usá siempre el mismo criterio para resumirlos. Si el profe mide fuerza reactiva con un salto desde un cajón, registrá también la altura del cajón, el tiempo de contacto y la fórmula utilizada. Un índice suelto no permite comparar protocolos.</p><p><a href=\"#rutinas\" data-example-cotte=\"2\">Ver sesión de ejemplo · Fútbol competitivo →</a></p><h3>Fuentes</h3><p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11467003/\">Fuerza y potencia en el fútbol masculino de élite · Sports Medicine</a></p>","lead":"El lunes saltaste 38 cm. El jueves, después de dos prácticas intensas, llegaste a 35. Antes de agregar saltos, revisemos cómo llegaste a la prueba."},"fuerza-relativa":{"key":"fuerza-relativa","title":"¿Tenés que levantar el doble de tu peso?","tag":"Fuerza","path":"Fuerza y hábitos","body":"<h3>La cuenta es fácil. La comparación merece cuidado</h3><p>Dividí la carga externa por tu peso. En este ejemplo movés 1 vez tu peso en sentadilla y 1,5 en hip thrust. Son cargas de trabajo. Para interpretarlas faltan las repeticiones, el recorrido y cuánto esfuerzo te quedó disponible.</p><p>El banco sostiene parte del cuerpo en el hip thrust. En la sentadilla sostenés la barra de pie y la profundidad cambia la dificultad. El peso muerto, a su vez, puede empezar desde el piso o desde bloques. Cada variante merece su propio registro.</p><h3>Tu próxima sesión de fuerza</h3><p>Imaginá que venís dos veces por semana y querés subir escaleras con más confianza. El martes completás dos series de seis sentadillas con 40 kg y sentís que podrías hacer tres más. El viernes probamos una subida a un escalón estable y miramos si los dos lados responden igual.</p><p>Si la semana siguiente completás una repetición más con el mismo peso, profundidad y margen, anotamos ese avance. Si acortaste el recorrido para llegar, mantenemos la carga y recuperamos primero el gesto. Los kilos del ejemplo son ilustrativos.</p><h3>¿Qué cambió fuera del gimnasio?</h3><p>Compará la misma escalera después de unas semanas. Registrá si necesitás menos apoyo o terminás con más aire. Si tu objetivo es deportivo, elegimos otra tarea, como sostener el apoyo al frenar antes de cambiar de dirección.</p><p><a href=\"#rutinas\" data-example-cotte=\"0\">Ver sesión de ejemplo · Fuerza y hábitos →</a></p><h3>Fuentes</h3><p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11467003/\">Fuerza y potencia en el fútbol masculino de élite · Sports Medicine</a> · <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://acsm.org/resistance-training-guidelines-update-2026/\">Fuerza en adultos · ACSM</a></p>","lead":"Pesás 70 kg y hacés sentadilla con 70. En hip thrust movés 105. ¿Ese 50 % de diferencia dice algo sobre qué ejercicio te falta entrenar?"},"energia-para-entrenar":{"key":"energia-para-entrenar","title":"¿Te falta fuerza o llegás sin energía al gimnasio?","tag":"Nutrición","path":"Fuerza y hábitos","body":"<h3>Lo primero que te preguntaría</h3><p>¿Cómo venís durmiendo? ¿Cambió tu horario de comidas? ¿Sumaste kilómetros o partidos? El cansancio puede tener varias causas. Un porcentaje de grasa corporal por sí solo no explica cómo te sentís.</p><p>La UEFA reconoce que no hay un único valor ideal para todos los futbolistas. La disponibilidad energética tiene que ver con la energía que queda para las funciones del organismo después del gasto del ejercicio. Puede ser insuficiente en personas de distintos tamaños corporales.</p><h3>Una semana que podemos observar</h3><p>Durante tres sesiones registrá a qué hora comiste por última vez, cómo dormiste y cuánta energía sentiste al empezar y al terminar. Imaginá que los martes podés merendar y los jueves salís de una reunión directo al gimnasio. Esa diferencia nos da una pregunta concreta para trabajar.</p><p>En el gimnasio revisamos las pausas y el volumen. Si la técnica se deteriora, recortamos la última serie. Para organizar qué comer y en qué cantidad, llevá ese registro a un profesional de nutrición. Podemos acompañarte para que lo acordado encaje con tus entrenamientos.</p><h3>Cuándo pedir ayuda</h3><p>Si el cansancio persiste, aparecen lesiones repetidas o cambios menstruales, consultá a un profesional de salud. En menores priorizamos crecimiento, bienestar y acompañamiento familiar. Evitamos proponer metas de grasa corporal.</p><p><a href=\"#rutinas\" data-example-cotte=\"0\">Ver sesión de ejemplo · Fuerza y hábitos →</a></p><h3>Fuentes</h3><p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://bjsm.bmj.com/content/55/8/416\">Nutrición en el fútbol de élite · UEFA</a> · <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pubmed.ncbi.nlm.nih.gov/37752011/\">Disponibilidad energética y deporte · COI</a></p>","lead":"Salís del trabajo a las seis, entrenás a las siete y desde el almuerzo solo tomaste mate. Hace dos semanas que la última serie se te hace cuesta arriba."},"repetir-sprints":{"key":"repetir-sprints","title":"Ganás la primera pelota. ¿Y la tercera?","tag":"Resistencia","path":"Deporte amateur","body":"<h3>Seis tiempos cuentan más que un récord</h3><p>Una prueba estudiada en fútbol utiliza seis esfuerzos de 40 metros con 20 segundos de recuperación entre ellos. En la versión de ida y vuelta corrés 20 metros, girás y volvés. Ese giro también exige frenar y volver a acelerar. Hacer 40 metros en línea recta cambia la tarea.</p><p>Tomemos un ejemplo ficticio en segundos. Hacés 7,0 · 7,1 · 7,2 · 7,3 · 7,4 · 7,5. Tu mejor tiempo es 7,0, tu promedio es 7,25 y el total suma 43,5. El promedio supera al mejor en un 3,6 % aproximadamente.</p><h3>Qué cambiaría en tu entrenamiento</h3><p>Si repetís la prueba y conservás el mejor tiempo, pero el promedio baja y los giros siguen limpios, mejoraste el conjunto de esfuerzos. Si el porcentaje baja porque arrancaste más lento, miramos de nuevo los seis tiempos. Los índices de caída pueden variar bastante entre mediciones.</p><p>Si jugás una vez por semana, empezamos mirando cuándo te cuesta volver. Si frenás con pasos desordenados, practicamos desaceleraciones controladas. Si el giro sale bien pero te cuesta sostener las vueltas, ajustamos la fuerza previa y sumamos desplazamientos cortos con recuperación planificada en el día de resistencia.</p><h3>Qué llevar al próximo partido</h3><p>Elegí tres jugadas seguidas y anotá si lograste volver a tu posición. La prueba máxima queda para una evaluación supervisada. Antes de sumarla, revisamos tu preparación y la carga semanal.</p><p><a href=\"#rutinas\" data-example-cotte=\"1\">Ver sesión de ejemplo · Deporte amateur →</a></p><h3>Fuentes</h3><p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pubmed.ncbi.nlm.nih.gov/18415931/\">Prueba de sprints repetidos · Impellizzeri y cols.</a> · <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220982\">Pruebas de velocidad en fútbol · PLOS ONE</a></p>","lead":"El domingo llegaste primero al pase largo. Volviste a defender y, cuando tocó salir otra vez, sentiste que te quedabas sin piernas."}});
-document.addEventListener('click',event=>{
- const link=event.target.closest('[data-example-cotte]');
- if(!link)return;
- event.preventDefault();
- dialog.close();
- const section=document.getElementById('rutinas');
- const tab=section.querySelector('[data-path="'+link.dataset.exampleCotte+'"]');
- if(tab){tab.click();tab.focus({preventScroll:true})}
- location.hash='rutinas';
- section.scrollIntoView({block:'start'});
-});
+Object.assign(reads,{"primeros-metros":{"key":"primeros-metros","title":"¿Te ganan en la salida o cuando ya estás corriendo?","tag":"Velocidad","path":"Fútbol competitivo","body":"<h3>Dos formas de recorrer diez metros</h3><p>Si salís desde quieto, el reloj incluye lo que tardás en acelerar. Si ya venís corriendo cuando cruzás la primera marca, medís un tramo lanzado. Hacerlo en un segundo equivale a 36 km/h de promedio en ese tramo. La velocidad máxima instantánea es otra medición.</p><p>En un grupo de futbolistas de élite, la media desde la salida fue de 1,72 ± 0,09 segundos en 10 m. Antes de compararte, mirá cuándo arrancó el reloj. Una fotocélula y un amigo con el celular pueden contar historias distintas.</p><h3>Cómo lo llevamos al campo</h3><p>Imaginá que jugás de lateral. Llegás bien cuando perseguís al extremo, pero perdés el primer paso cuando cambia de dirección. Primero observamos si tardás en leer el pase. Después comparamos salidas con una señal conocida y con una señal inesperada.</p><p>Si también te cuesta arrancar con la señal conocida, en un día de velocidad hacemos primero un bloque breve de fuerza explosiva y saltos de baja dosis. En cancha ensayamos salidas de cinco metros con pausa completa. Si lo que se demora es la lectura, usamos la pelota y un compañero que decide hacia dónde jugar.</p><h3>Volvé a mirar la primera jugada</h3><p>Repetí la salida con el mismo piso, calzado, señal y sistema de cronometraje. ¿Acortaste la distancia al rival antes del segundo apoyo? Esa observación complementa el tiempo.</p><h3>Fuentes</h3><p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pubmed.ncbi.nlm.nih.gov/28301441/\">Aceleración en futbolistas de élite</a> · <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220982\">Pruebas de velocidad en fútbol · PLOS ONE</a></p>","lead":"Llegás tarde a una pelota a cinco metros, pero alcanzás al rival si la cancha se abre. ¿Qué parte de la carrera entrenamos el martes?"},"salto-y-potencia":{"key":"salto-y-potencia","title":"Saltaste menos hoy. ¿Hay que cambiar la sesión?","tag":"Potencia","path":"Fútbol competitivo","body":"<h3>Lo que esconde un número</h3><p>En el salto con contramovimiento (CMJ) bajás y subís sin pausa. En el salto desde sentadilla (SJ) salís de una posición sostenida. Si una vez usaste los brazos y otra dejaste las manos en la cintura, cambiaste la prueba.</p><p>Una revisión de 54 estudios encontró medias de CMJ de 33,6 a 57,2 cm en futbolistas profesionales adultos varones. Son promedios de grupos. Usar 60 cm como requisito para jugar en primera deja afuera buena parte de lo que se observa en cancha.</p><h3>El jueves del ejemplo</h3><p>Revisamos juntos la entrada en calor, el dispositivo, la posición de los brazos y el momento de la semana. Si todo coincide, preguntamos por sueño, molestias y minutos jugados. Una diferencia de tres centímetros aislada todavía puede ser variación habitual.</p><p>Si además las piernas se sienten pesadas y las caídas pierden control, reducimos los contactos de pliometría y practicamos aterrizajes sencillos. Si el salto vuelve a tu rango habitual y estás recuperado, mantenemos el trabajo explosivo previsto antes del campo.</p><h3>Qué anotar en la próxima medición</h3><p>Guardá los intentos y usá siempre el mismo criterio para resumirlos. Si el profe mide fuerza reactiva con un salto desde un cajón, registrá también la altura del cajón, el tiempo de contacto y la fórmula utilizada. Un índice suelto no permite comparar protocolos.</p><h3>Fuentes</h3><p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11467003/\">Fuerza y potencia en el fútbol masculino de élite · Sports Medicine</a></p>","lead":"El lunes saltaste 38 cm. El jueves, después de dos prácticas intensas, llegaste a 35. Antes de agregar saltos, revisemos cómo llegaste a la prueba."},"fuerza-relativa":{"key":"fuerza-relativa","title":"¿Tenés que levantar el doble de tu peso?","tag":"Fuerza","path":"Fuerza y hábitos","body":"<h3>La cuenta es fácil. La comparación merece cuidado</h3><p>Dividí la carga externa por tu peso. En este ejemplo movés 1 vez tu peso en sentadilla y 1,5 en hip thrust. Son cargas de trabajo. Para interpretarlas faltan las repeticiones, el recorrido y cuánto esfuerzo te quedó disponible.</p><p>El banco sostiene parte del cuerpo en el hip thrust. En la sentadilla sostenés la barra de pie y la profundidad cambia la dificultad. El peso muerto, a su vez, puede empezar desde el piso o desde bloques. Cada variante merece su propio registro.</p><h3>Tu próxima sesión de fuerza</h3><p>Imaginá que venís dos veces por semana y querés subir escaleras con más confianza. El martes completás dos series de seis sentadillas con 40 kg y sentís que podrías hacer tres más. El viernes probamos una subida a un escalón estable y miramos si los dos lados responden igual.</p><p>Si la semana siguiente completás una repetición más con el mismo peso, profundidad y margen, anotamos ese avance. Si acortaste el recorrido para llegar, mantenemos la carga y recuperamos primero el gesto. Los kilos del ejemplo son ilustrativos.</p><h3>¿Qué cambió fuera del gimnasio?</h3><p>Compará la misma escalera después de unas semanas. Registrá si necesitás menos apoyo o terminás con más aire. Si tu objetivo es deportivo, elegimos otra tarea, como sostener el apoyo al frenar antes de cambiar de dirección.</p><h3>Fuentes</h3><p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11467003/\">Fuerza y potencia en el fútbol masculino de élite · Sports Medicine</a> · <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://acsm.org/resistance-training-guidelines-update-2026/\">Fuerza en adultos · ACSM</a></p>","lead":"Pesás 70 kg y hacés sentadilla con 70. En hip thrust movés 105. ¿Ese 50 % de diferencia dice algo sobre qué ejercicio te falta entrenar?"},"energia-para-entrenar":{"key":"energia-para-entrenar","title":"¿Te falta fuerza o llegás sin energía al gimnasio?","tag":"Nutrición","path":"Fuerza y hábitos","body":"<h3>Lo primero que te preguntaría</h3><p>¿Cómo venís durmiendo? ¿Cambió tu horario de comidas? ¿Sumaste kilómetros o partidos? El cansancio puede tener varias causas. Un porcentaje de grasa corporal por sí solo no explica cómo te sentís.</p><p>La UEFA reconoce que no hay un único valor ideal para todos los futbolistas. La disponibilidad energética tiene que ver con la energía que queda para las funciones del organismo después del gasto del ejercicio. Puede ser insuficiente en personas de distintos tamaños corporales.</p><h3>Una semana que podemos observar</h3><p>Durante tres sesiones registrá a qué hora comiste por última vez, cómo dormiste y cuánta energía sentiste al empezar y al terminar. Imaginá que los martes podés merendar y los jueves salís de una reunión directo al gimnasio. Esa diferencia nos da una pregunta concreta para trabajar.</p><p>En el gimnasio revisamos las pausas y el volumen. Si la técnica se deteriora, recortamos la última serie. Para organizar qué comer y en qué cantidad, llevá ese registro a un profesional de nutrición. Podemos acompañarte para que lo acordado encaje con tus entrenamientos.</p><h3>Cuándo pedir ayuda</h3><p>Si el cansancio persiste, aparecen lesiones repetidas o cambios menstruales, consultá a un profesional de salud. En menores priorizamos crecimiento, bienestar y acompañamiento familiar. Evitamos proponer metas de grasa corporal.</p><h3>Fuentes</h3><p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://bjsm.bmj.com/content/55/8/416\">Nutrición en el fútbol de élite · UEFA</a> · <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pubmed.ncbi.nlm.nih.gov/37752011/\">Disponibilidad energética y deporte · COI</a></p>","lead":"Salís del trabajo a las seis, entrenás a las siete y desde el almuerzo solo tomaste mate. Hace dos semanas que la última serie se te hace cuesta arriba."},"repetir-sprints":{"key":"repetir-sprints","title":"Ganás la primera pelota. ¿Y la tercera?","tag":"Resistencia","path":"Deporte amateur","body":"<h3>Seis tiempos cuentan más que un récord</h3><p>Una prueba estudiada en fútbol utiliza seis esfuerzos de 40 metros con 20 segundos de recuperación entre ellos. En la versión de ida y vuelta corrés 20 metros, girás y volvés. Ese giro también exige frenar y volver a acelerar. Hacer 40 metros en línea recta cambia la tarea.</p><p>Tomemos un ejemplo ficticio en segundos. Hacés 7,0 · 7,1 · 7,2 · 7,3 · 7,4 · 7,5. Tu mejor tiempo es 7,0, tu promedio es 7,25 y el total suma 43,5. El promedio supera al mejor en un 3,6 % aproximadamente.</p><h3>Qué cambiaría en tu entrenamiento</h3><p>Si repetís la prueba y conservás el mejor tiempo, pero el promedio baja y los giros siguen limpios, mejoraste el conjunto de esfuerzos. Si el porcentaje baja porque arrancaste más lento, miramos de nuevo los seis tiempos. Los índices de caída pueden variar bastante entre mediciones.</p><p>Si jugás una vez por semana, empezamos mirando cuándo te cuesta volver. Si frenás con pasos desordenados, practicamos desaceleraciones controladas. Si el giro sale bien pero te cuesta sostener las vueltas, ajustamos la fuerza previa y sumamos desplazamientos cortos con recuperación planificada en el día de resistencia.</p><h3>Qué llevar al próximo partido</h3><p>Elegí tres jugadas seguidas y anotá si lograste volver a tu posición. La prueba máxima queda para una evaluación supervisada. Antes de sumarla, revisamos tu preparación y la carga semanal.</p><h3>Fuentes</h3><p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pubmed.ncbi.nlm.nih.gov/18415931/\">Prueba de sprints repetidos · Impellizzeri y cols.</a> · <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0220982\">Pruebas de velocidad en fútbol · PLOS ONE</a></p>","lead":"El domingo llegaste primero al pase largo. Volviste a defender y, cuando tocó salir otra vez, sentiste que te quedabas sin piernas."}});
 const lcEdition=(()=>{
  let lang='es'
  try{lang=localStorage.getItem('lcLang')||'es'}catch{}
@@ -3390,153 +3316,7 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 </script>
-  <script>(()=>{
-// La biblioteca se pide una vez, solo al entrar a su ruta.
-const section=document.querySelector('#biblioteca')
-const msg=document.createElement('div')
-msg.className='wrap';msg.setAttribute('role','status');msg.hidden=true;section.prepend(msg)
-const content=msg.nextElementSibling
-const label=(es,en,pt)=>document.documentElement.lang.startsWith('en')?en:document.documentElement.lang.startsWith('pt')?pt:es
-let state='idle'
-function load(){
- if(state!=='idle'||location.hash!=='#biblioteca')return
- state='loading'
- if(content)content.hidden=true
- msg.hidden=false;msg.textContent=label('Cargando ejercicios…','Loading exercises…','Carregando exercícios…')
- const file=document.createElement('script')
- file.src='./biblioteca.js'
- file.onerror=()=>{
-  state='idle';file.remove()
-  const btn=document.createElement('button');btn.type='button';btn.id='libRetry';btn.className='button'
-  btn.textContent=label('Volver a intentar','Try again','Tentar novamente')
-  btn.onclick=load
-  msg.textContent=label('No se pudo cargar la biblioteca. ','Could not load the library. ','Não foi possível carregar a biblioteca. ')
-  msg.append(btn)
- }
- file.onload=()=>{if(state==='loading')file.onerror()}
- document.head.append(file)
-}
-window.lcLibraryData=libraryData=>{
- if(state!=='loading')return
- 
-const root=document.querySelector('#biblioteca'),q=s=>root.querySelector(s),all=s=>[...root.querySelectorAll(s)];
-const {entries,refs}=libraryData;
-const aliases={"Sentadilla y prensa":["Squat and leg press","Agachamento e leg press"],"Extensión de rodilla":["Knee extension","Extensão de joelho"],"Zancada y escalón":["Lunge and step-up","Avanço e subida no degrau"],"Bisagra":["Hip hinge","Dobradiça de quadril"],"Aducción de cadera":["Hip adduction","Adução de quadril"],"Pie y tobillo":["Foot and ankle","Pé e tornozelo"],"Flexión plantar":["Plantar flexion","Flexão plantar"],"Puente y extensión de cadera":["Bridge and hip extension","Ponte e extensão de quadril"],"Flexores de rodilla":["Knee flexors","Flexores de joelho"],"Lanzamiento":["Throw","Arremesso"],"Remo":["Row","Remada"],"Hombro y escápula":["Shoulder and scapula","Ombro e escápula"],"Carrera y aceleración":["Running and acceleration","Corrida e aceleração"],"Tracción vertical":["Vertical pull","Puxada vertical"],"Antiextensión":["Anti-extension","Antiextensão"],"Empuje horizontal":["Horizontal push","Empurrar na horizontal"],"Apertura o cruce":["Fly or crossover","Crucifixo ou crossover"],"Empuje elevado":["Overhead press","Desenvolvimento"],"Fondos":["Dips","Paralelas"],"Tronco":["Trunk","Tronco"],"Rotación y diagonales":["Rotation and diagonals","Rotação e diagonais"],"Estabilidad en apoyo":["Stability in support","Estabilidade no apoio"],"Antirrotación":["Anti-rotation","Antirrotação"],"Control lateral del tronco":["Lateral trunk control","Controle lateral do tronco"],"Transporte":["Carry","Transporte de carga"],"Flexores de cadera":["Hip flexors","Flexores de quadril"],"Agarre y muñeca":["Grip and wrist","Preensão e punho"],"Cuello":["Neck","Pescoço"],"Movilidad y flexibilidad":["Mobility and flexibility","Mobilidade e flexibilidade"],"Levantamientos derivados":["Weightlifting derivatives","Derivados do levantamento de peso"],"Producción de fuerza isométrica":["Isometric force","Força isométrica"],"Coordinación de carrera":["Running coordination","Coordenação de corrida"],"Tirón isométrico":["Isometric pull","Puxada isométrica"],"Flexión de codo":["Elbow flexion","Flexão de cotovelo"],"Extensión de codo":["Elbow extension","Extensão de cotovelo"],"Salto y rebote":["Jump and rebound","Salto e rebote"],"Acondicionamiento":["Conditioning","Condicionamento"],"Empuje por precisar":["Push to review","Empurrar a revisar"],"Recepción":["Landing","Aterrissagem"],"Frenada":["Braking","Frenagem"],"Abducción y control pélvico":["Abduction and pelvic control","Abdução e controle pélvico"],"Cambio de dirección":["Change of direction","Mudança de direção"],"Juego y reacción":["Play and reaction","Jogo e reação"],"Evaluación":["Assessment","Avaliação"],"Trabajo de isquiotibiales":["Hamstring work","Trabalho de isquiotibiais"],"Activación y coordinación general":["Activation and coordination","Ativação e coordenação"],"Tracción por precisar":["Pull to review","Puxada a revisar"],"Mancuernas":["Dumbbells","Halteres"],"Barra":["Barbell","Barra"],"Bandas":["Bands","Elásticos"],"Polea":["Cable","Polia"],"TRX":["TRX","TRX"],"Banco":["Bench","Banco"],"Cajón":["Box","Caixa"],"Pelota":["Ball","Bola"],"Sin carga externa":["No external load","Sem carga externa"],"Trineo":["Sled","Trenó"]};
-let language='es';try{language=localStorage.getItem('lcLang')||'es'}catch{}
-Object.assign(aliases,{Soga:['Jump rope','Corda'],'Pesa rusa':['Kettlebell','Kettlebell'],Minivallas:['Mini hurdles','Minibarreiras'],Escalera:['Agility ladder','Escada'],GHD:['GHD','GHD']})
-for(const x of entries){
- x.alias=[x.n,...(x.langs||[]),x.p,...aliases[x.p],...x.k.flatMap(k=>aliases[k])].join(' ');
- if(language==='en'||language==='pt-BR'){const idx=language==='en'?0:1;if(x.langs){x.n=x.langs[idx];x.f=(x.functionLabels||aliases[x.p])[idx];x.a=x.n;x.l=idx?'Conforme a execução':'Varies by execution'}x.p=aliases[x.p][idx];x.k=x.k.map(k=>aliases[k][idx])}
-}
-const by=new Map(entries.map(x=>[x.id,x])), norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const title=x=>esc(x.n[0]+x.n.slice(1).toLowerCase().replace(/\b(trx|rdl|cmj|cod|ghd|iso)\b/g,v=>v.toUpperCase()));
-const templates=[
- ['Volver a moverte','Tres gestos para conversar sobre una vuelta al entrenamiento. Compará apoyos y amplitudes.','Fuerza y hábitos',['LC0033','LC0048','LC0309']],
- ['Fuerza con mancuernas','Bisagra, tracción y empuje. Revisá qué equipamiento pide cada variante.','Deporte amateur',['LC0119','LC0212','LC0303']],
- ['Del gesto a la cancha','Compará una tarea con apoyo, una de carrera y un cambio de dirección. El ángulo y la velocidad de entrada se evalúan por separado.','Fútbol competitivo',['LC0551','LC0877','LC0912']]
-];
-for(const x of entries)x.search=norm([x.id,x.n,x.alias,x.p,x.f,x.a,...x.k].join(' '));
-for(const [s,key,label] of [['#pattern','p','Patrón'],['#purpose','f','Objetivo'],['#equip','k','Material']]){
- const sel=q(s);sel.add(new Option(label,''));for(const t of [...new Set(entries.flatMap(x=>x[key]))].sort((a,b)=>a.localeCompare(b,'es')))sel.add(new Option(t,t));
-}
-let page=0,current=entries[0],tab='find',plan=[],backup=null;
-const storage='lc18-local-plan';
-try{const list=JSON.parse(localStorage.getItem(storage));if(Array.isArray(list))plan=list.filter(x=>x&&by.has(x.id))}catch{}
-function matches(){
- const words=norm(q('#query').value).trim().split(/\s+/),h=q('#host').value;
- const rows=entries.filter(x=>words.every(w=>x.search.includes(w))&&(!q('#pattern').value||x.p===q('#pattern').value)&&(!q('#purpose').value||x.f===q('#purpose').value)&&(!q('#equip').value||x.k.includes(q('#equip').value))&&(!h||(h==='Sin video directo'?!x.v.length:x.v.some(v=>v[0]===h))));
- const max=Math.max(1,Math.ceil(rows.length/6));page=Math.min(page,max-1);
- q('#count').textContent=rows.length+' de '+entries.length+' ejercicios';
- q('#matches').innerHTML=rows.slice(page*6,page*6+6).map(x=>row(x)).join('')||'<p>Sin coincidencias. Probá con menos filtros o con el código LC.</p>';
- q('#prev').disabled=!page;q('#next').disabled=page===max-1;q('#page').textContent=(page+1)+' / '+max;
-}
-function row(x){return `<button class="librow" data-show="${x.id}" aria-current="${current.id===x.id}"><span>${title(x)}<small>${esc(x.p)} · ${x.v.length?x.v.length>1?x.v.length+' videos':x.v[0][0]:'Sin video directo'}</small></span><i aria-hidden="true">${x.v.length?'▷':'→'}</i></button>`}
-for(const e of all('#find input,#find select'))e.oninput=()=>{page=0;matches()};
-q('#clean').onclick=()=>{all('#find input,#find select').forEach(e=>e.value='');page=0;matches()};
-q('#prev').onclick=()=>{page--;matches()};q('#next').onclick=()=>{page++;matches()};
-const mobile=()=>matchMedia('(max-width:820px)').matches;
-function listFocus(){q('.libside').scrollIntoView({block:'start'});q('[data-view="'+tab+'"]').focus({preventScroll:true})}
-function view(x,i=0,scroll=false){
- current=x;
- const [provider,code]=x.v[i]||[];
- q('#viewer').innerHTML=`<div class="libline"><small>${x.id} · ${esc(x.p)}</small><button class="returnlist">↑ Volver</button></div>
- <h3>${title(x)}</h3>
- ${x.v.length>1?'<select id="variant" aria-label="Elegir referencia">'+x.v.map(([p],j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>Video '+(j+1)+' · '+p+'</option>').join('')+'</select>':''}
- <div id="screen"><svg viewBox="0 0 560 315" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="linesLC" width="38" height="38" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)"><path d="M0 0V38" stroke="#385342" stroke-width="1"/></pattern></defs><rect width="560" height="315" fill="url(#linesLC)"/><g fill="none" stroke="#a5c88b" opacity=".38"><circle cx="280" cy="158" r="117"/><circle cx="280" cy="158" r="137" stroke-dasharray="2 7"/><path d="M20 158H114 M446 158H540 M280 0V62 M280 253V315"/></g></svg>
- ${provider?'<button id="play"><b aria-hidden="true">▶</b>Ver video · '+provider+'</button>':'<p>Esta ficha todavía no tiene un video directo.</p>'}</div>
- <p id="mediaNote" role="status">${provider?'Al abrir el visor se conecta con '+provider+'. La reproducción depende de los permisos del video.':''}</p>
- <div class="libline"><button id="add" class="libcta"></button><button id="stop" hidden>Cerrar visor ×</button></div>
- <p><strong>${esc(x.f)}</strong> · ${esc(x.a)}.</p>
- <small>Plano orientativo · ${esc(x.l)}<br>Material según el nombre · ${x.k.join(', ')||'A confirmar'}</small>
- ${x.seconds?'<small>YouTube · '+x.seconds+' s</small>':`<details><summary>Evidencia y límites · ${x.s.length} fuentes</summary><p>Clasificación provisional por ${esc(x.c.toLowerCase())}. Los estudios describen esta familia o variantes afines. No verifican esta grabación ni determinan tu dosis.</p>${x.s.map(k=>'<a target="_blank" rel="noopener noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/'+k+'/">'+esc(refs[k])+' ↗</a>').join('')}</details>`}`;
- q('.returnlist').onclick=listFocus;
- if(q('#variant'))q('#variant').onchange=e=>view(x,+e.target.value);
- if(provider)q('#play').onclick=()=>{document.querySelector('#stPlayer iframe')?.nextElementSibling?.click();
- const frame=document.createElement('iframe');frame.title='Video · '+x.n;frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
- frame.src='https://www.youtube-nocookie.com/embed/'+code+'?playsinline=1&autoplay=1';
- q('#screen').replaceChildren(frame);q('#stop').hidden=false;
- q('#mediaNote').textContent=location.protocol==='file:'?'Para reproducir desde tu PC, abrí la versión con servidor local.':'Si el autor bloqueó la reproducción, cerrá el visor y probá otra referencia.';
- };
- q('#stop').onclick=()=>view(x,i);
- q('#add').onclick=()=>{if(plan.some(r=>r.id===x.id)){switchTab('plan');listFocus()}else append([x.id])};
- highlight();
- if(scroll&&mobile()){q('#viewer').focus({preventScroll:true});q('#viewer').scrollIntoView({block:'start'})}
-}
-function highlight(){
- for(const b of all('[data-show]'))b.setAttribute('aria-current',String(b.dataset.show===current.id));
- q('#add').textContent=plan.some(r=>r.id===current.id)?'Ver en mi sesión ✓':'+ Sumar a mi sesión';
-}
-q('#sets').innerHTML=templates.map(([name,desc,path,ids],i)=>`<div class="block"><small>0${i+1} / ${path}</small><h3>${name}</h3><p>${desc}</p>${ids.map(id=>row(by.get(id))).join('')}<div class="libline"><button class="libcta" data-load="${i}">Sumar a mi sesión</button><button data-contact="${path}">Consultar ↗</button></div></div>`).join('');
-function switchTab(t){
- tab=t;
- for(const b of all('[data-view]')){q('#'+b.dataset.view).hidden=t!==b.dataset.view;b.setAttribute('aria-pressed',String(b.dataset.view===t))}
- if(t==='plan')renderPlan();
-}
-function persist(){
- try{localStorage.setItem(storage,JSON.stringify(plan));q('#saved').textContent='Guardado en este navegador. Descargá una copia para conservarla.'}catch{q('#saved').textContent='Guardado solo en memoria. Descargá tu sesión antes de salir.'}
-}
-function append(ids){
- const fresh=ids.filter(id=>!plan.some(r=>r.id===id));
- if(fresh.length){backup=structuredClone(plan);plan.push(...fresh.map(id=>({id,block:'Principal',mode:'Repeticiones'})));persist()}
- renderPlan();
-}
-function renderPlan(){
- q('#nplan').textContent=plan.length;q('#saveplan').disabled=!plan.length;q('#undo').hidden=!backup;
- q('#queue').innerHTML=plan.map((r,i)=>{
- const field=(k,t,opts)=>'<label>'+t+(opts?'<select data-key="'+k+'">'+opts.map(v=>'<option '+(r[k]===v?'selected':'')+'>'+v+'</option>').join('')+'</select>':'<input type="number" min="0" step="any" placeholder="—" data-key="'+k+'" value="'+esc(r[k]??'')+'">')+'</label>';
- return `<div class="block" data-index="${i}">${row(by.get(r.id))}<div class="dose">${field('block','Bloque',['Preparación','Principal','Complemento','Cierre'])+field('mode','Medida',['Repeticiones','Segundos','Reps por lado'])+field('series','Series')+field('amount',r.mode==='Segundos'?'Segundos':r.mode==='Reps por lado'?'Reps por lado':'Repeticiones')+field('kg','Carga (kg)')+field('pause','Pausa (s)')}</div>
- <div class="libline"><button data-move="-1" ${!i?'disabled':''}>↑ Subir</button><button data-move="1" ${i===plan.length-1?'disabled':''}>↓ Bajar</button><button data-move="0">Quitar</button></div></div>`;
- }).join('')||'<p>Tu sesión está vacía. Sumá ejercicios individuales o elegí un ejemplo.</p>';
- highlight();
-}
-q('#queue').oninput=e=>{
- const k=e.target.dataset.key;if(!k)return;
- const r=plan[+e.target.closest('[data-index]').dataset.index];
- if(!e.target.validity.valid){e.target.value=''}
- r[k]=e.target.value;if(k==='mode'){delete r.amount;renderPlan()}persist()
-};
-q('#undo').onclick=()=>{plan=backup;backup=null;persist();renderPlan()};
-q('#saveplan').onclick=()=>{
- const a=document.createElement('a');a.download='Mi-sesion-Luis-Cotte.txt';
- const txt=plan.map((r,i)=>[i+1+'. '+r.block+' · '+r.id+' · '+by.get(r.id).n,'Series '+(r.series||'—')+' · '+r.mode+' '+(r.amount||'—')+' · kg '+(r.kg||'—')+' · Pausa (s) '+(r.pause||'—')].join('\n')).join('\n\n');
- a.href=URL.createObjectURL(new Blob(['LUIS COTTÉ / Borrador para revisar con tu entrenador\n\n'+txt],{type:'text/plain;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
-};
-root.addEventListener('click',e=>{
- const b=e.target.closest('button');if(!b)return;
- const d=b.dataset;
- if(d.view)switchTab(d.view);
- if(d.show)view(by.get(d.show),0,true);
- if(d.load!==undefined){append(templates[d.load][3]);switchTab('plan');listFocus()}
- if(d.move!==undefined){const i=+b.closest('[data-index]').dataset.index;backup=structuredClone(plan);const [r]=plan.splice(i,1);if(+d.move)plan.splice(i+Number(d.move),0,r);persist();renderPlan()}
-});
-matches();view(current);renderPlan();switchTab('find');
-
- state='ready';msg.hidden=true;if(content)content.hidden=false
- removeEventListener('hashchange',load)
-}
-addEventListener('hashchange',load)
-load()
-})();</script><script>(()=>{
+<script>(()=>{
 const pick=document.querySelector('#language');
 let lang='es';
 try{lang=localStorage.getItem('lcLang')||lang}catch{}
@@ -3550,7 +3330,7 @@ el('.hero .kicker').textContent=t('Strength · Habits · Football','Força · H�
 el('#claim').innerHTML=t('Performance <br><em>takes planning.</em>','Desempenho <br><em>não se improvisa.</em>');
 el('.hero-copy p').textContent=t('I’m Luis Cotté, a strength and conditioning coach. I build personal training plans around your goals, equipment and schedule.','Sou Luis Cotté, preparador físico. Crio treinos personalizados de acordo com seus objetivos, equipamentos e horários.');
 el('.hero .button').textContent=t('Explore plans ↗','Ver planos ↗');
-el('.hero .more').textContent=t('Exercise library →','Biblioteca →');
+el('.hero .more').textContent=t('Read the blog →','Ler o blog →');
 el('.nav .button').textContent=t('Get in touch','Fale comigo');
 el('.discover').href='#performance';
 const names=pt?['Força e hábitos','Esporte amador','Futebol competitivo','Nutrição e recuperação']:['Strength and habits','Recreational sport','Competitive football','Nutrition and recovery'];
@@ -3561,10 +3341,10 @@ el('#performance .section-head p').textContent=t('Choose your goal and tell me w
 el('.performance-intro .eyebrow').textContent=t('One to one','Individual');
 el('.performance-intro h3').textContent=t('A plan that adapts to you.','Um plano que acompanha você.');
 el('.performance-intro p').textContent=t('We review your starting point and adjust exercises and loads as you progress.','Avaliamos seu ponto de partida e ajustamos exercícios e cargas conforme você evolui.');
-el('.performance-intro a').href='#biblioteca';el('.performance-intro a').textContent=t('Explore exercises ↓','Ver exercícios ↓');
+el('.performance-intro a').textContent=t('See a sample day ↓','Ver um dia de exemplo ↓');
 document.querySelectorAll('.service').forEach((b,i)=>{b.querySelector('h3').textContent=names[i];b.querySelector('p').textContent=desc[i]});
 document.querySelectorAll('.method,.worlds,#rutinas').forEach(b=>b.style.display='none');
-document.querySelectorAll('#navlinks a').forEach((a,i)=>{a.textContent=[t('Plans','Planos'),t('Library','Biblioteca'),'Blog',t('Lab','Lab'),t('Explore','Explorar'),t('About','Sobre')][i]});
+document.querySelectorAll('#navlinks a').forEach((a,i)=>{a.textContent=[t('Plans','Planos'),'Blog',t('Explore','Explorar'),t('About','Sobre')][i]});
 document.querySelectorAll('main>section:not(.hero):not(#performance):not(#biblioteca),footer').forEach(s=>s.lang='es');
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-contact]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();
@@ -3579,72 +3359,6 @@ document.addEventListener('click',e=>{
  el('#globalForm').onsubmit=ev=>{ev.preventDefault();el('#globalOut').hidden=false;el('#globalText').value=t('Hi Luis! I’m interested in ','Olá, Luis! Tenho interesse em ')+el('#globalGoal').value+'. '+el('#globalDays').value+' · '+el('#globalPlace').value+'. '+t('What are your rates and availability?','Quais são os valores e horários disponíveis?');el('#globalText').focus()};
  el('#globalCopy').onclick=async()=>{try{await navigator.clipboard.writeText(el('#globalText').value);el('#globalCopy').textContent=t('Copied','Copiado')}catch{el('#globalText').select()}};
 },true);
-const pairs=`Biblioteca de movimiento|Movement library|Biblioteca de movimentos
-Laboratorio de entrenamiento · V2.7.9 privada|Training lab · Private V2.7.9|Laboratório de treino · V2.7.9 privada
-Buscá un ejercicio, mirá el video y sumalo a tu sesión. Las fichas están en revisión técnica y científica.|Browse exercises and build a session. Exercise names and technical notes are in Spanish. Review is pending.|Veja os vídeos e monte seu treino. Nomes e notas técnicas em espanhol. Revisão pendente.
-Buscar por ejercicio, función o código…|Search in Spanish or by code…|Busque em espanhol ou por código…
-Ejercicios|Exercises|Exercícios
-Rutinas|Routines|Rotinas
-Mi sesión|My session|Meu treino
-Patrón|Pattern|Padrão
-Objetivo|Goal|Objetivo
-Material|Equipment|Equipamento
-Todos los videos|All sources|Todas as fontes
-Sin video directo|No direct video|Sem vídeo direto
-Limpiar filtros|Clear filters|Limpar filtros
-← Anterior|← Previous|← Anterior
-Siguiente →|Next →|Próximo →
-↑ Volver|↑ Back|↑ Voltar
-Ver video ·|Play video ·|Ver vídeo ·
-Esta ficha todavía no tiene un video directo.|No direct video yet.|Sem vídeo direto por enquanto.
-+ Sumar a mi sesión|+ Add to session|+ Adicionar ao treino
-Ver en mi sesión ✓|View session ✓|Ver treino ✓
-Cerrar visor ×|Close player ×|Fechar vídeo ×
-Sumar a mi sesión|Add to session|Adicionar ao treino
-Consultar ↗|Ask Luis ↗|Consultar ↗
-Consultar con Luis ↗|Ask Luis ↗|Falar com Luis ↗
-Volver a moverte|Getting started again|Volta ao treino
-Fuerza con mancuernas|Dumbbell strength|Força com halteres
-Del gesto a la cancha|From drills to the pitch|Do exercício ao campo
-Tres gestos para conversar sobre una vuelta al entrenamiento. Compará apoyos y amplitudes.|Explore three movements. Compare support and range of motion.|Compare os apoios e a amplitude de três movimentos.
-Bisagra, tracción y empuje. Revisá qué equipamiento pide cada variante.|Hinge, pull and push. Check the equipment for each variation.|Dobradiça de quadril, puxada e empurrada. Confira o material de cada variação.
-Compará una tarea con apoyo, una de carrera y un cambio de dirección. El ángulo y la velocidad de entrada se evalúan por separado.|Compare a wall drill, running and a change of direction. Consider both angle and approach speed.|Compare apoio na parede, corrida e mudança de direção. Observe o ângulo e a velocidade de entrada.
-Usá los valores acordados con tu entrenador. Los campos vacíos quedan sin definir.|Use values agreed with your coach. Blank fields are unspecified.|Use os valores combinados com seu treinador. Campos vazios ficam sem definição.
-Tu sesión está vacía. Sumá ejercicios individuales o elegí un ejemplo.|Add individual exercises or choose a routine.|Adicione exercícios ou escolha uma rotina.
-Descargar sesión ↓|Download session ↓|Baixar treino ↓
-Deshacer cambio|Undo change|Desfazer alteração
-Bloque|Block|Bloco
-Medida|Unit|Unidade
-Series|Sets|Séries
-Repeticiones|Reps|Repetições
-Reps por lado|Reps per side|Repetições por lado
-Segundos|Seconds|Segundos
-Preparación|Warm-up|Preparação
-Principal|Main|Principal
-Complemento|Accessory|Complementar
-Cierre|Finish|Final
-Carga (kg)|Load (kg)|Carga (kg)
-Pausa (s)|Rest (s)|Pausa (s)
-↑ Subir|↑ Up|↑ Subir
-↓ Bajar|↓ Down|↓ Descer
-Quitar|Remove|Remover
-Guardado en este navegador. Descargá una copia para conservarla.|Saved in this browser. Download a copy to keep it.|Salvo neste navegador. Baixe uma cópia para guardar.
-Uso interno · Las fuentes contextualizan cada familia. Falta contrastar los videos con las fichas y recibir el dictamen de Claude. El material se infiere del nombre. Las rutinas son ejemplos para explorar, sin dosis prescritas.|Internal review only. References cover movement families. Videos and classifications await review. Examples are not individual training prescriptions.|Uso interno. As referências tratam de famílias de movimentos. Vídeos e classificações aguardam revisão. Os exemplos não são prescrições individuais.`;
-const dictionary=new Map(pairs.split('\n').map(row=>{const [s,a,b]=row.split('|');return [s,t(a,b)]}));
-const lib=el('#biblioteca');el('#query').placeholder=dictionary.get(el('#query').placeholder);
-function localize(n){
- if(n.nodeType===1){if(n.tagName==='OPTION'&&!n.hasAttribute('value'))n.value=n.textContent;for(const child of n.childNodes)localize(child);return}
- if(n.nodeType!==3)return;
- const s=n.data.trim();if(!s)return;
- let v=dictionary.get(s);
- if(/^\d+ de \d+ ejercicios$/.test(s))v=s.replace(' de ',t(' of ',' de ')).replace('ejercicios',t('exercises','exercícios'));
- if(s.startsWith('Ver video · '))v=s.replace('Ver video ·',dictionary.get('Ver video ·'));
- if(s.startsWith('Al abrir el visor'))v=t('Opening the player connects to the provider. Playback depends on permissions.','O player se conecta ao provedor. A reprodução depende das permissões.');
- if(s.startsWith('Evidencia y límites'))v=t('Research and limitations','Evidências e limites');
- if(s.startsWith('Clasificación provisional'))v=t('These studies cover related movements. They do not validate this video or prescribe a dose.','Os estudos abordam movimentos relacionados. Não validam o vídeo nem prescrevem uma dose.');
- if(v&&v!==s)n.data=n.data.replace(s,v)
-}
-localize(lib);new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(localize))).observe(lib,{childList:true,subtree:true});
 })();
 </script><script>(()=>{
 const phone='5491123017942';
@@ -3705,7 +3419,7 @@ const labels=tr('Inicio|Planes|Blog|Sobre mí|Rutinas|Biblioteca|Mi semana|Entre
 const keys=['inicio','performance','journal','sobre-mi','rutinas','biblioteca','alumno','entrenador','lab','explore','projects','newsletter'];
 const link=i=>'<a href="#'+keys[i]+'">'+labels[i]+'</a>';
 document.querySelector('.nav .button').addEventListener('click',e=>{e.stopPropagation();document.querySelector('#guideButton').click()});const directory=tr('Secciones','Sections','Seções');
-nav.innerHTML=[0,1,2,3].map(link).join('')+'<a href="https://luiscottepf.vercel.app/cuenta">'+tr('Mi entrenamiento','My training','Meu treino')+'</a>'+'<button id="directory" aria-expanded="false" aria-controls="allAreas">'+directory+' ⌄</button><div id="allAreas" hidden>'+[4,5,8,9,10].map(link).join('')+'</div>';
+nav.innerHTML=[0,1,2,3].map(link).join('')+'<a href="https://luiscottepf.vercel.app/cuenta">'+tr('Mi entrenamiento','My training','Meu treino')+'</a>'+'<button id="directory" aria-expanded="false" aria-controls="allAreas">'+directory+' ⌄</button><div id="allAreas" hidden>'+[9,10].map(link).join('')+'</div>';
 const button=document.querySelector('#directory'),areas=document.querySelector('#allAreas');
 function open(v){button.setAttribute('aria-expanded',String(v));areas.hidden=!v}
 button.onclick=()=>open(areas.hidden);
@@ -3720,12 +3434,12 @@ hero.querySelector('.hero-copy p').textContent=tr('Soy Luis Cotté, preparador f
 footer.innerHTML='<div class="wrap miniFooter"><a href="#inicio">Luis Cotté</a><button data-contact>'+tr('Contacto','Contact','Contato')+'</button></div>';
 const home=document.createElement('div');home.id='homeFeatures';hero.after(home);
 const toolsHome=tr(['Velocidad','Sudoración','Carga de sesión','Gasto en reposo'],['Speed','Sweat rate','Session load','Resting energy use'],['Velocidade','Sudorese','Carga da sessão','Gasto em repouso']);
-const stepsHome=`<div id="howSteps"><div class="wrap"><div class="howHead"><h2>${tr('Empezar es simple','Getting started is simple','Começar é simples')}</h2><button type="button" class="lcHeroQuiz" data-quiz="pasos">${tr('Encontrá tu plan','Find your plan','Encontre seu plano')} →</button></div><ol><li><b>1</b><span><strong>${tr('Elegí tu plan','Choose your plan','Escolha seu plano')}</strong>${tr('Si dudás, el test te recomienda uno en 1 minuto.','Not sure? The quiz suggests one in 1 minute.','Na dúvida, o teste sugere um em 1 minuto.')}</span></li><li><b>2</b><span><strong>${tr('Escribime por WhatsApp','Message me on WhatsApp','Fale comigo pelo WhatsApp')}</strong>${tr('Resolvemos tus dudas. Todavía no pagás nada.','We sort out your questions. You don’t pay anything yet.','Tiramos suas dúvidas. Você ainda não paga nada.')}</span></li><li><b>3</b><span><strong>${tr('Creá tu cuenta y completá la encuesta','Create your account and fill in the survey','Crie sua conta e responda ao questionário')}</strong>${tr('Tu objetivo, tu nivel, tus días y lo que tenés para entrenar.','Your goal, level, days and equipment.','Seu objetivo, nível, dias e o que você tem para treinar.')}</span></li><li><b>4</b><span><strong>${tr('Coordinamos el pago y empezás','We arrange payment and you start','Combinamos o pagamento e você começa')}</strong>${tr('Reviso tu caso, apruebo tu plan y lo seguís en la app, sesión por sesión.','I review your case, approve your plan and you follow it in the app, session by session.','Reviso seu caso, aprovo seu plano e você segue no app, sessão por sessão.')}</span></li></ol><nav class="howGo" aria-label="${tr('Cómo seguir','Next steps','Como continuar')}"><a href="#performance">${tr('Ver planes','See plans','Ver planos')}</a><a href="#rutinas">${tr('Probar con ejemplos','Try the examples','Ver exemplos')}</a><a href="https://luiscottepf.vercel.app/cuenta">${tr('Ya soy alumno','I’m already a student','Já sou aluno')}</a></nav></div></div>`;
+const stepsHome=`<div id="howSteps"><div class="wrap"><div class="howHead"><h2>${tr('Empezar es simple','Getting started is simple','Começar é simples')}</h2><button type="button" class="lcHeroQuiz" data-quiz="pasos">${tr('Encontrá tu plan','Find your plan','Encontre seu plano')} →</button></div><ol><li><b>1</b><span><strong>${tr('Elegí tu plan','Choose your plan','Escolha seu plano')}</strong>${tr('Si dudás, el test te recomienda uno en 1 minuto.','Not sure? The quiz suggests one in 1 minute.','Na dúvida, o teste sugere um em 1 minuto.')}</span></li><li><b>2</b><span><strong>${tr('Escribime por WhatsApp','Message me on WhatsApp','Fale comigo pelo WhatsApp')}</strong>${tr('Resolvemos tus dudas. Todavía no pagás nada.','We sort out your questions. You don’t pay anything yet.','Tiramos suas dúvidas. Você ainda não paga nada.')}</span></li><li><b>3</b><span><strong>${tr('Creá tu cuenta y completá la encuesta','Create your account and fill in the survey','Crie sua conta e responda ao questionário')}</strong>${tr('Tu objetivo, tu nivel, tus días y lo que tenés para entrenar.','Your goal, level, days and equipment.','Seu objetivo, nível, dias e o que você tem para treinar.')}</span></li><li><b>4</b><span><strong>${tr('Coordinamos el pago y empezás','We arrange payment and you start','Combinamos o pagamento e você começa')}</strong>${tr('Reviso tu caso, apruebo tu plan y lo seguís en la app, sesión por sesión.','I review your case, approve your plan and you follow it in the app, session by session.','Reviso seu caso, aprovo seu plano e você segue no app, sessão por sessão.')}</span></li></ol><nav class="howGo" aria-label="${tr('Cómo seguir','Next steps','Como continuar')}"><a href="#performance">${tr('Ver planes','See plans','Ver planos')}</a><a href="https://luiscottepf.vercel.app/cuenta">${tr('Ya soy alumno','I’m already a student','Já sou aluno')}</a></nav></div></div>`;
 const featureList=['rendimiento','pesas-o-carrera','carga-de-sesion'].map((id,i)=>{
  const item=reads[id],art=document.querySelector('#articlegrid [data-read="'+id+'"] .article-img').outerHTML;
  return '<button data-read="'+id+'" class="story" lang="es">'+art+'<div><small>'+item.tag+'</small><h3>'+item.title+'</h3>'+(i?'':'<p>'+item.lead+'</p>')+'</div></button>'
 }).join('');
-home.innerHTML=`${stepsHome}<div id="quickMeasures"><a class="accessLC" href="https://luiscottepf.vercel.app/cuenta">${tr('Mi entrenamiento · Iniciar sesión','My training · Log in','Meu treino · Entrar')} ↗</a><div class="wrap"><a href="#lab">${tr('Mediciones','Tools','Medições')}</a>${['speed','hydration','load','bmr'].map((id,i)=>'<button data-tool="'+id+'">'+toolsHome[i]+'</button>').join('')}</div></div>
+home.innerHTML=`${stepsHome}<div id="quickMeasures"><a class="accessLC" href="https://luiscottepf.vercel.app/cuenta">${tr('Mi entrenamiento · Iniciar sesión','My training · Log in','Meu treino · Entrar')} ↗</a></div>
 <div class="wrap editorial"><div class="homeBio"><span class="eyebrow">${labels[3]}</span><h2>Luis Cotté</h2><p>${tr('Soy preparador físico, director técnico y periodista deportivo. Trabajo en Ferro Carril Oeste y en un centro de entrenamiento especializado en el alto rendimiento.','I’m a strength and conditioning coach, football coach and sports journalist. I work at Ferro Carril Oeste and at a training center specializing in high performance.','Sou preparador físico, treinador de futebol e jornalista esportivo. Trabalho no Ferro Carril Oeste e em um centro de treinamento especializado em alto rendimento.')}</p><a href="#sobre-mi">${tr('Conocé mi trayectoria','My story','Minha trajetória')}</a></div><div class="edTop"><h2>${tr('Lecturas del mes','This month’s reads','Leituras do mês')}</h2><a href="#journal">${tr('Todo el blog','All articles','Ver blog')}</a></div><div class="stories">${featureList}</div>
 <div class="bottomPair"><div class="swsHeading"><h2>Soccer World Stadiums</h2><a href="#explore">${tr('Ver galería','View gallery','Ver galeria')} ↗</a></div><p class="swsIntroCopy">${tr('Soccer World Stadiums es mi hobby artístico. Combino mi pasión por el fútbol con la fotografía aérea. Cuando el dron se eleva, aparecen las tribunas, las calles y el barrio que le da identidad a cada cancha.','Soccer World Stadiums is my creative hobby. It brings together my passion for football and aerial photography. As my drone rises, the stands, streets and neighbourhood that give each ground its identity come into view.','Soccer World Stadiums é meu hobby artístico. Uno minha paixão pelo futebol à fotografia aérea. Quando o drone sobe, aparecem as arquibancadas, as ruas e o bairro que dá identidade a cada estádio.')}</p><div class="swsCols"><div><div class="wallTop"><h3>${tr('Maracaná desde el aire','Maracanã from above','Maracanã visto do alto')}</h3></div><div id="homeMovie"></div></div><div id="wallPick" aria-live="polite"></div></div></div></div>`;
 const movie=home.querySelector('#homeMovie');
@@ -3744,7 +3458,7 @@ function route(){if(['#alumno','#entrenador'].includes(location.hash)){location.
  if(key.startsWith('leer-'))key='journal';
  if(key==='sws-channel')key='explore';
  if(key.startsWith('plan-'))key='performance'; // Enlace directo a un plan, desde Cuenta (27/12/2026).
- if(!keys.includes(key))key='inicio';
+ if(['biblioteca','lab'].includes(key)||!keys.includes(key))key='inicio'; // Privado (29/12/2026, Luis): la biblioteca y las calculadoras viven en la app.
  home.hidden=key!=='inicio';if(home.hidden&&movie.querySelector('iframe'))resetMovie();const need=['biblioteca','alumno','entrenador'].includes(key);
  if(need&&!started){
  started=true;
@@ -3777,11 +3491,11 @@ nav.addEventListener('click',e=>{if(e.target.closest('a')){open(false);window.sc
 document.querySelector('#dialog').addEventListener('close',()=>{if(location.hash==='#inicio'||location.hash==='#rutinas')route()});window.addEventListener('hashchange',route);route();
 })();
 
-</script><script>if(['speed','load','hydration','bmr'].includes(location.search.slice(1)))calculator(location.search.slice(1))</script><script>(()=>{
+</script><script>(()=>{
 const q=s=>document.querySelector(s),lang=q('#language').value,i=lang==='en'?1:lang.startsWith('pt')?2:0,t=(...a)=>a[i]
 const btn=q('.nav .button'),nav=q('#navlinks'),access=q('#navlinks a[href="https://luiscottepf.vercel.app/cuenta"]'),directory=q('#directory')
 access.textContent=t('Iniciar sesión','Sign in','Entrar');access.title=t('Iniciar sesión o registrarse','Sign in or register','Entrar ou cadastrar-se')
-directory.textContent=t('Recursos','Resources','Recursos')+' ⌄'
+directory.style.setProperty('display','none','important')
 q('.menu-toggle').setAttribute('aria-label',t('Menú','Menu','Menu'))
 q('.accessLC')?.remove()
 document.addEventListener('click',e=>{if(!e.target.closest('.nav'))setMenu(false)})
@@ -3795,7 +3509,7 @@ new MutationObserver(()=>{
  if(button&&button.textContent!==askLabel)button.textContent=askLabel
 }).observe(q('#dialog'),{subtree:true,childList:true})
 const sections=[...q('#allAreas').children]
-for(const [index,label] of [[0,t('Entrenamiento','Training','Treino')],[3,t('Proyectos y novedades','Projects and news','Projetos e novidades')]]){
+for(const [index,label] of [[0,t('Proyectos y novedades','Projects and news','Projetos e novidades')]]){
  const title=document.createElement('small');title.textContent=label;sections[index].before(title)
 }
 q('.hero .kicker').textContent=t('Fuerza · Resistencia · Potencia · Nutrición','Strength · Endurance · Power · Nutrition','Força · Resistência · Potência · Nutrição')
@@ -3821,14 +3535,13 @@ box.className='offers'
 goals.push(t('Pre temporada','Preseason','Pré-temporada'))
 original.push('Pre temporada')
 examples.push(t('Con la fecha de tu primera competencia en mente, organizamos la fuerza, la velocidad y la resistencia según tu deporte y las semanas que tenés para prepararte.','We plan strength, speed and endurance around your sport and the time left before your first competition.','Planejamos força, velocidade e resistência de acordo com seu esporte e o tempo até a primeira competição.'))
-box.innerHTML=`<div class="goalRow">${[4,0,5,1,2,3,6].map(j=>'<button data-goal="'+j+'">'+goals[j]+'</button>').join('')}</div><p id="example" aria-live="polite"></p><div class="pair">${[1,2].map(n=>`<article><span class="eyebrow">${n===1?t('Para entrenar por tu cuenta','Self-directed','Para treinar por conta própria'):t('Revisión cada dos semanas','Review every two weeks','Revisão a cada duas semanas')}</span><h3>${modes[n]}</h3><p>${n===1?t('Recibís una rutina según tus días, nivel y material. Te preparo cuatro semanas con ejercicios, series, repeticiones y descansos.','Get a routine for your schedule, level and equipment. Week one lists exercises, sets, reps and rests.','Receba uma rotina para seus horários, nível e equipamento. A primeira semana inclui exercícios, séries, repetições e pausas.'):t('Empezás con la misma planificación y registrás tus sesiones. Me contás qué pudiste hacer y cómo te sentiste.','Start with a custom routine and log your sessions. We review loads, how you felt and what to adjust.','Comece com um plano individual e registre suas sessões. Revemos cargas, sensações e ajustes no plano.')}</p><p>${n===1?t('Podés consultar dudas de la entrega por WhatsApp. Las revisiones posteriores se acuerdan aparte.','Ask questions about your plan on WhatsApp. Further reviews are arranged separately.','Tire dúvidas sobre a entrega pelo WhatsApp. Revisões posteriores são combinadas à parte.'):t('Cada dos semanas revisamos tus registros y cada tres ajustamos la rutina. Entre revisiones, podés escribirme por la plataforma.','Every two weeks we review your training logs, and every three we adjust your routine. Message me on the platform between reviews.','A cada duas semanas revisamos seus registros e a cada três ajustamos o treino. Entre as revisões, você pode me escrever pela plataforma.')}</p><div class="priceLine">${prices[n-1]||''}</div><button class="button dark" data-mode="${n}" aria-label="${t('Consultar precio','Ask for pricing','Consultar preço')} · ${modes[n]}">${prices[n-1]?t('Quiero empezar','Get started','Quero começar'):t('Consultar precio','Ask for pricing','Consultar preço')}</button></article>`).join('')}</div><div class="choices"><button data-mode="0">${modes[0]}</button><button data-mode="3">${modes[3]}</button><a href="#rutinas">${t('Ver una sesión de ejemplo','Sample session','Ver exemplo')} →</a></div>`
+box.innerHTML=`<div class="goalRow">${[4,0,5,1,2,3,6].map(j=>'<button data-goal="'+j+'">'+goals[j]+'</button>').join('')}</div><p id="example" aria-live="polite"></p><div class="pair">${[1,2].map(n=>`<article><span class="eyebrow">${n===1?t('Para entrenar por tu cuenta','Self-directed','Para treinar por conta própria'):t('Revisión cada dos semanas','Review every two weeks','Revisão a cada duas semanas')}</span><h3>${modes[n]}</h3><p>${n===1?t('Recibís una rutina según tus días, nivel y material. Te preparo cuatro semanas con ejercicios, series, repeticiones y descansos.','Get a routine for your schedule, level and equipment. Week one lists exercises, sets, reps and rests.','Receba uma rotina para seus horários, nível e equipamento. A primeira semana inclui exercícios, séries, repetições e pausas.'):t('Empezás con la misma planificación y registrás tus sesiones. Me contás qué pudiste hacer y cómo te sentiste.','Start with a custom routine and log your sessions. We review loads, how you felt and what to adjust.','Comece com um plano individual e registre suas sessões. Revemos cargas, sensações e ajustes no plano.')}</p><p>${n===1?t('Podés consultar dudas de la entrega por WhatsApp. Las revisiones posteriores se acuerdan aparte.','Ask questions about your plan on WhatsApp. Further reviews are arranged separately.','Tire dúvidas sobre a entrega pelo WhatsApp. Revisões posteriores são combinadas à parte.'):t('Cada dos semanas revisamos tus registros y cada tres ajustamos la rutina. Entre revisiones, podés escribirme por la plataforma.','Every two weeks we review your training logs, and every three we adjust your routine. Message me on the platform between reviews.','A cada duas semanas revisamos seus registros e a cada três ajustamos o treino. Entre as revisões, você pode me escrever pela plataforma.')}</p><div class="priceLine">${prices[n-1]||''}</div><button class="button dark" data-mode="${n}" aria-label="${t('Consultar precio','Ask for pricing','Consultar preço')} · ${modes[n]}">${prices[n-1]?t('Quiero empezar','Get started','Quero começar'):t('Consultar precio','Ask for pricing','Consultar preço')}</button></article>`).join('')}</div><div class="choices"><button data-mode="0">${modes[0]}</button><button data-mode="3">${modes[3]}</button><a href="#journal">${t('Leer el blog','Read the blog','Ler o blog')}</a></div>`
 const rememberKey='lc-goal-273'
 let goal=4,mode=0,days=0,channel='wa',chosen=false
 function pick(n){goal=n;box.querySelectorAll('[data-goal]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.goal===n));q('#example').textContent=examples[n];box.dispatchEvent(new CustomEvent('lcgoal',{detail:n}))
- if(n!==3)choose(n>3?n-1:n)
  const sample=box.querySelector('.choices a')
- sample.href=n===3?'#journal':'#rutinas'
- sample.textContent=n===3?t('Leer el blog','Read the blog','Ler o blog'):t('Ver una sesión de ejemplo','Sample session','Ver exemplo')}
+ choose(n>3?n-1:n);sample.href=n===3?'#journal':'#rutinas'
+ sample.textContent=n===3?t('Leer el blog','Read the blog','Ler o blog'):t('Ver un día de ejemplo','See a sample day','Ver um dia de exemplo')}
 try{const sel=JSON.parse(sessionStorage.getItem(rememberKey));if(sel){[goal,mode,days,channel,chosen]=sel}}catch{}
 function remember(){refreshLinks();try{sessionStorage.setItem(rememberKey,JSON.stringify([goal,mode,days,channel,chosen]))}catch{}}
 pick(goal)
@@ -3943,7 +3656,6 @@ window.addEventListener('click',e=>{
  const label=key?tr('Hablemos de tu resultado','Discuss your result','Vamos falar do resultado'):tr('Entrená conmigo','Train with me','Treine comigo')
  return `<aside class="talkLC"><div><small>LUIS COTTÉ · WHATSAPP</small><p>${copy[key||'general']}</p></div><a target="_blank" rel="noopener noreferrer" href="https://wa.me/5491123017942?text=${encodeURIComponent(message)}">${label}</a></aside>`
 }
-document.querySelector('#lab .section-head').insertAdjacentHTML('afterend',talkToLuis())
 </script><script>(()=>{
 const q=s=>document.querySelector(s),lang=q('#language').value,tr=(a,b,c)=>lang==='en'?b:lang==='pt-BR'?c:a
 const hero=q('.hero'),grid=q('.hero-grid'),copy=q('.hero-copy'),cover=q('.hero .cover')
@@ -3957,6 +3669,7 @@ const stories=[
 stories.unshift(stories.splice(1,1)[0])
 labels.unshift(labels.splice(2,1)[0])
 labels.unshift(labels.splice(1,1)[0])
+stories.shift();labels.splice(1,1) // Sin calculadoras: son de la app.
 const lcPhotos=[['colon','Colón'],['quilmes','Quilmes'],['tecnica',''],['invierno',''],['practica','']]
 try{
  const nav=performance.getEntriesByType('navigation')[0]
@@ -3986,15 +3699,15 @@ function recommend(){
   for(let i=queue.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[queue[i],queue[j]]=[queue[j],queue[i]]}
   if(queue[0]===lastNote)queue.push(queue.shift())
  }
- const id=lastNote=queue.shift(),article=reads[id],panel=panels[2]
+ const id=lastNote=queue.shift(),article=reads[id],panel=panels[1]
  try{localStorage.setItem('lc-last-feature',id);localStorage.setItem('lc-feature-queue',JSON.stringify(queue))}catch{}
  panel.querySelector('.kicker').textContent='Blog · '+article.tag
  panel.querySelector('h2').textContent=article.title
  panel.querySelector('p').textContent=article.lead
  panel.querySelector('.main275').href='#leer-'+id
  const art=all.find(el=>el.dataset.read===id).querySelector('.article-img')
- photos[2].replaceChildren(...Array.from(art.children,c=>c.cloneNode(true)))
- photos[2].dataset.article=id
+ photos[1].replaceChildren(...Array.from(art.children,c=>c.cloneNode(true)))
+ photos[1].dataset.article=id
 }
 
 const panels=[copy],photos=[cover]
@@ -4009,31 +3722,63 @@ controls.innerHTML=`<button class="play"></button><button class="prev" aria-labe
 hero.append(controls)
 const dots=[...controls.querySelectorAll('[data-slide]')],play=controls.querySelector('.play')
 let current=0
-let paused=true,inside=false,visible=true,timer
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)')
+let paused=reducedMotion.matches||!!navigator.connection?.saveData,inside=false,visible=false,timer
+const film=document.createElement('video')
+film.className='cover'
+film.muted=film.defaultMuted=film.playsInline=film.loop=true
+film.preload='none'
+film.setAttribute('aria-hidden','true')
+cover.after(film)
+let filmFailed=false,trying=false,photoTurn=false
+function displayFilm(on){
+ film.classList.toggle('ready',on)
+ cover.classList.toggle('filming',on)
+}
+function syncFilm(){
+ const active=current===0&&!photoTurn&&visible&&!document.hidden&&!hero.hidden&&!document.querySelector('dialog[open]')
+ if(!active||paused||filmFailed){
+  film.pause()
+  if(!active||filmFailed)displayFilm(false)
+  return
+ }
+ if(!film.hasAttribute('src'))film.src='./entrenamiento-campo.mp4'
+ if(film.paused&&!trying){
+  trying=true
+  film.play().catch(()=>displayFilm(false)).finally(()=>{trying=false})
+ }
+}
+film.onplaying=()=>displayFilm(current===0&&!photoTurn&&visible&&!document.hidden)
+film.onerror=()=>{filmFailed=true;displayFilm(false)}
+reducedMotion.addEventListener('change',e=>{if(e.matches){paused=true;displayFilm(false);schedule()}})
 function schedule(){
  clearTimeout(timer)
+ syncFilm()
  play.textContent=paused?'▶':'Ⅱ';play.setAttribute('aria-label',paused?tr('Reproducir','Play','Reproduzir'):tr('Pausar','Pause','Pausar'))
- if(!paused&&!inside&&visible&&!document.hidden&&!hero.hidden&&!document.querySelector('dialog[open]'))timer=setTimeout(()=>show(current+1),9000)
+ if(!paused&&!inside&&visible&&!document.hidden&&!hero.hidden&&!document.querySelector('dialog[open]'))timer=setTimeout(()=>show(current+1,true),9000)
 }
-function show(n){
- const prior=current;current=(n+4)%4;if(current===2&&prior!==2)recommend()
+function show(n,automatic=false){
+ const prior=current;current=(n+3)%3;if(current===1&&prior!==1)recommend()
+ if(current===0)photoTurn=automatic&&!photoTurn
+ if(prior===0&&current!==0&&film.readyState)film.currentTime=0
  const photo=photos[current];if(photo.dataset.src&&!photo.hasAttribute('src'))photo.src=photo.dataset.src
  panels.forEach((el,i)=>{el.inert=i!==current;el.setAttribute('aria-hidden',i!==current);el.classList.toggle('off',i!==current);photos[i].classList.toggle('off',i!==current);dots[i].setAttribute('aria-pressed',current===i)})
  hero.dataset.scene=current;schedule()
 }
-function move(n){paused=true;show(n)}
+function move(n){paused=(n+3)%3!==0||reducedMotion.matches||!!navigator.connection?.saveData;show(n)}
 dots.forEach((b,i)=>{b.setAttribute("aria-label",labels[i]);b.onclick=()=>move(i)})
 play.onclick=()=>{paused=!paused;inside=false;schedule()}
 controls.querySelector('.prev').onclick=()=>move(current-1)
 controls.querySelector('.next').onclick=()=>move(current+1)
 hero.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(current+(e.key==='ArrowRight'?1:-1));dots[current].focus()}})
 hero.addEventListener('focusin',e=>{if(e.target!==play){paused=true;schedule()}})
-hero.addEventListener('pointermove',e=>{if(!inside&&e.pointerType==='mouse'){inside=true;schedule()}})
-hero.addEventListener('pointerleave',()=>{inside=false;schedule()})
+controls.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){inside=true;schedule()}})
+controls.addEventListener('pointerleave',()=>{inside=false;schedule()})
 let touch
 hero.addEventListener('touchstart',e=>{touch=e.touches[0]},{passive:true})
 hero.addEventListener('touchend',e=>{if(!touch)return;const dx=e.changedTouches[0].clientX-touch.clientX,dy=e.changedTouches[0].clientY-touch.clientY;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)move(current+(dx<0?1:-1));touch=null},{passive:true})
 new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;schedule()}).observe(hero)
+document.addEventListener('toggle',e=>{if(e.target.tagName==='DIALOG')schedule()},true)
 document.addEventListener('visibilitychange',schedule)
 window.addEventListener('hashchange',schedule)
 show(current)
