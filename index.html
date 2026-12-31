@@ -2340,7 +2340,21 @@ body:has(#lcOrder[open]){overflow:hidden}
 @media(max-width:760px){.lcShelves{grid-template-columns:1fr}#inicio .hero[data-scene="1"] .sliderNav{top:min(53vw,280px)}#inicio .hero[data-scene="1"] .hero-grid{padding-top:calc(min(53vw,280px) + 58px);align-items:start}}
 @media(min-width:761px){#inicio .extra.noteCopy h2,#inicio .hero .extra.noteCopy p{max-width:40vw}}
 </style>
-</head>
+<style>
+#contacto .miniFooter{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;border-top:1px solid #ffffff40}
+#contacto .footLogo img{display:block;width:min(208px,68vw);height:auto}
+#contacto .footLinks{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+#contacto .footLinks a,#contacto .footLinks button{display:inline-flex;align-items:center;min-height:44px;font-size:15px;color:white;margin:0}
+#contacto .footLinks button{padding:10px 19px;border-radius:24px;background:#d1f04d;color:#101914;font-weight:750}
+@media(max-width:550px){#contacto .footLinks{width:100%}#contacto .footLinks button{width:100%;justify-content:center}}
+</style><style>
+@media(max-width:760px){
+ #inicio .hero[data-scene="0"]:has(video.vertical) .sliderNav{top:calc(min(106vw,535px) + 6px)}
+ #inicio>.hero[data-scene="0"]:has(video.vertical) .hero-grid{padding-top:calc(min(106vw,535px) + 62px)}
+}
+@media(min-width:761px) and (max-width:1000px){#inicio .hero video.cover.vertical{width:42%;right:1%}}
+#inicio .hero video.cover.vertical{object-fit:contain;object-position:center;mask-image:none;-webkit-mask-image:none;filter:none}
+</style></head>
   <body>
     <a class="skip" href="#inicio">Saltar al contenido</a>
     <header class="top">
@@ -3431,7 +3445,8 @@ toggle.addEventListener('click',()=>open(false));
 hero.querySelector('.discover').remove();
 const blog=hero.querySelector('.more');blog.href='#journal';blog.textContent=tr('Leer el blog','Read the blog','Ler o blog');
 hero.querySelector('.hero-copy p').textContent=tr('Soy Luis Cotté, preparador físico. Diseño tu entrenamiento según tus objetivos y el tiempo que tenés.','I’m Luis Cotté, a strength and conditioning coach. I build training plans around your goals and schedule.','Sou Luis Cotté, preparador físico. Crio treinos de acordo com seus objetivos e horários.');
-footer.innerHTML='<div class="wrap miniFooter"><a href="#inicio">Luis Cotté</a><button data-contact>'+tr('Contacto','Contact','Contato')+'</button></div>';
+const mark=footer.querySelector('img')?.outerHTML||'Luis Cotté'
+footer.innerHTML='<div class="wrap miniFooter"><a class="footLogo" href="#inicio">'+mark+'</a><div class="footLinks"><a href="https://www.instagram.com/cotte_luis/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.tiktok.com/@cotte_luis" target="_blank" rel="noopener noreferrer">TikTok ↗</a><button data-contact>'+tr('Contactame','Contact me','Fale comigo')+' ↗</button></div></div>';
 const home=document.createElement('div');home.id='homeFeatures';hero.after(home);
 const toolsHome=tr(['Velocidad','Sudoración','Carga de sesión','Gasto en reposo'],['Speed','Sweat rate','Session load','Resting energy use'],['Velocidade','Sudorese','Carga da sessão','Gasto em repouso']);
 const stepsHome=`<div id="howSteps"><div class="wrap"><div class="howHead"><h2>${tr('Empezar es simple','Getting started is simple','Começar é simples')}</h2><button type="button" class="lcHeroQuiz" data-quiz="pasos">${tr('Encontrá tu plan','Find your plan','Encontre seu plano')} →</button></div><ol><li><b>1</b><span><strong>${tr('Elegí tu plan','Choose your plan','Escolha seu plano')}</strong>${tr('Si dudás, el test te recomienda uno en 1 minuto.','Not sure? The quiz suggests one in 1 minute.','Na dúvida, o teste sugere um em 1 minuto.')}</span></li><li><b>2</b><span><strong>${tr('Escribime por WhatsApp','Message me on WhatsApp','Fale comigo pelo WhatsApp')}</strong>${tr('Resolvemos tus dudas. Todavía no pagás nada.','We sort out your questions. You don’t pay anything yet.','Tiramos suas dúvidas. Você ainda não paga nada.')}</span></li><li><b>3</b><span><strong>${tr('Creá tu cuenta y completá la encuesta','Create your account and fill in the survey','Crie sua conta e responda ao questionário')}</strong>${tr('Tu objetivo, tu nivel, tus días y lo que tenés para entrenar.','Your goal, level, days and equipment.','Seu objetivo, nível, dias e o que você tem para treinar.')}</span></li><li><b>4</b><span><strong>${tr('Coordinamos el pago y empezás','We arrange payment and you start','Combinamos o pagamento e você começa')}</strong>${tr('Reviso tu caso, apruebo tu plan y lo seguís en la app, sesión por sesión.','I review your case, approve your plan and you follow it in the app, session by session.','Reviso seu caso, aprovo seu plano e você segue no app, sessão por sessão.')}</span></li></ol><nav class="howGo" aria-label="${tr('Cómo seguir','Next steps','Como continuar')}"><a href="#performance">${tr('Ver planes','See plans','Ver planos')}</a><a href="https://luiscottepf.vercel.app/cuenta">${tr('Ya soy alumno','I’m already a student','Já sou aluno')}</a></nav></div></div>`;
@@ -3732,9 +3747,20 @@ film.muted=film.defaultMuted=film.playsInline=film.loop=true
 film.preload='none'
 film.setAttribute('aria-hidden','true')
 cover.after(film)
-// La portada alterna video y foto en cada visita y en cada vuelta (pedido de Luis, 30/12/2026). Se guarda lo último que se mostró; la primera vez va el video.
-let filmFailed=false,trying=false,started=false,photoTurn=true
-try{photoTurn=localStorage.getItem('lcPortada')!=='video'}catch{}
+// Un solo archivo por visita. Al volver al panel de entrenamiento sigue el mismo.
+const filmsHome=['./entrenamiento-campo.mp4','./portada-DQKpkU0knaO.mp4','./portada-DcUi7Z8tv0y.mp4']
+let clipIndex=0,filmFailed=false,trying=false,started=false,photoTurn=true
+function selectFilm(){
+ const key='lcPortadaSiguiente'
+ try{
+  const next=Number(localStorage.getItem(key))
+  if(Number.isInteger(next)&&next>=0&&next<filmsHome.length)clipIndex=next
+  localStorage.setItem(key,String((clipIndex+1)%filmsHome.length))
+ }catch{}
+ film.classList.toggle('vertical',clipIndex!==0)
+ film.src=filmsHome[clipIndex]
+}
+// Primera vista con video. La foto sigue disponible sin reproducción automática.
 function displayFilm(on){
  film.classList.toggle('ready',on)
  cover.classList.toggle('filming',on)
@@ -3746,7 +3772,7 @@ function syncFilm(){
   if(!active||filmFailed)displayFilm(false)
   return
  }
- if(!film.hasAttribute('src'))film.src='./entrenamiento-campo.mp4'
+ if(!film.hasAttribute('src'))selectFilm()
  if(film.paused&&!trying){
   trying=true
   film.play().catch(()=>displayFilm(false)).finally(()=>{trying=false})
@@ -3759,11 +3785,11 @@ function schedule(){
  clearTimeout(timer)
  syncFilm()
  play.textContent=paused?'▶':'Ⅱ';play.setAttribute('aria-label',paused?tr('Reproducir','Play','Reproduzir'):tr('Pausar','Pause','Pausar'))
- if(!paused&&!inside&&visible&&!document.hidden&&!hero.hidden&&!document.querySelector('dialog[open]'))timer=setTimeout(()=>show(current+1),9000)
+ if(!paused&&!inside&&visible&&!document.hidden&&!hero.hidden&&!document.querySelector('dialog[open]'))timer=setTimeout(()=>{if(current===0&&!photoTurn&&!filmFailed){photoTurn=true;schedule()}else show(current+1)},current===0&&photoTurn?4000:9000)
 }
 function show(n){
  const prior=current;current=(n+3)%3;if(current===1&&prior!==1)recommend()
- if(current===0&&(prior!==0||!started)){photoTurn=!photoTurn;try{localStorage.setItem('lcPortada',photoTurn?'foto':'video')}catch{}}
+ if(current===0&&(prior!==0||!started)){photoTurn=false;if(started){filmFailed=false;displayFilm(false)}}
  started=true
  if(prior===0&&current!==0&&film.readyState)film.currentTime=0
  const photo=photos[current];if(photo.dataset.src&&!photo.hasAttribute('src'))photo.src=photo.dataset.src
